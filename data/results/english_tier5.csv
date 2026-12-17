@@ -1,0 +1,482 @@
+version,match_no,date,date_raw,home,score,away,competition,venue,extra,source_page
+english_tier5,1,1979-08-18,18/8/1979,Maidstone United,2-0,Scarborough,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,2,1979-08-22,22/8/1979,Yeovil Town,3-0,Maidstone United,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,3,1979-08-25,25/8/1979,Yeovil Town,0-0,Boston United,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,4,1979-09-01,1/9/1979,Telford United,0-3,Yeovil Town,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,5,1979-09-04,4/9/1979,Maidstone United,0-1,Yeovil Town,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,6,1979-09-08,8/9/1979,Yeovil Town,1-1,Northwich Victoria,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,7,1979-09-22,22/9/1979,Yeovil Town,3-2,Altrincham,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,8,1979-10-13,13/10/1979,Scarborough,0-0,Yeovil Town,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,9,1979-10-17,17/10/1979,Yeovil Town,1-1,Kettering Town,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,10,1979-10-27,27/10/1979,Wealdstone,5-0,Yeovil Town,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,11,1979-11-10,10/11/1979,Boston United,0-0,Wealdstone,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,12,1979-11-13,13/11/1979,Wealdstone,0-0,Bangor City,,"Lower Mead, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,13,1979-12-01,1/12/1979,Wealdstone,2-4,Scarborough,,"Lower Mead, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,14,1979-12-08,8/12/1979,Scarborough,1-2,Telford United,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,15,1979-12-15,15/12/1979,Telford United,1-3,Wealdstone,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,16,1979-12-26,26/12/1979,Barnet,1-3,Wealdstone,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,17,1979-12-29,29/12/1979,Barrow,1-0,Wealdstone,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,18,1980-01-19,19/1/1980,Barrow,1-2,Kettering Town,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,19,1980-01-23,23/1/1980,Boston United,1-0,Kettering Town,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,20,1980-01-26,26/1/1980,Bangor City,2-0,Boston United,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,21,1980-01-29,29/1/1980,Bangor City,1-1,Kettering Town,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,22,1980-02-16,16/2/1980,Bangor City,1-0,Wealdstone,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,23,1980-02-23,23/2/1980,Scarborough,0-0,Bangor City,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,24,1980-03-01,1/3/1980,Bangor City,1-2,Gravesend & Northfleet,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,24,1980-03-08,8/3/1980,Gravesend & Northfleet,1-2,Telford United,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,25,1980-03-15,15/3/1980,Telford United,3-3,Weymouth,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,26,1980-03-22,22/3/1980,Yeovil Town,0-2,Telford United,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,27,1980-03-24,24/3/1980,Telford United,1-2,Barnet,,"Buck Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,28,1980-03-29,29/3/1980,Barnet,0-0,Worcestor City,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,29,1980-04-04,4/4/1980,Barnet,0-2,Northwich Victoria,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,30,1980-04-05,5/4/1980,Maidstone United,3-4,Northwich Victoria,,"Athletic Ground, Madistone",,tier_5_eufcc_1979-1990.html
+english_tier5,31,1980-04-12,12/4/1980,Northwich Victoria,0-1,Yeovil Town,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,32,1980-04-16,16/4/1980,Yeovil Town,0-1,Barrow,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,33,1980-04-19,19/4/1980,Barrow,1-0,Nuneaton Borough,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,34,1980-04-20,20/4/1980,Barrow,0-1,Boston United,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,35,1980-04-22,22/4/1980,Maidstone United,1-0,Boston United,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,36,1980-04-26,26/4/1980,Maidstone United,6-0,Bath City,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,37,1980-04-30,30/4/1980,Gravesend & Northfleet,1-0,Maidstone United,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,38,1980-05-03,3/5/1980,Gravesend & Northfleet,0-2,Altrincham,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,39,1980-08-16,16/8/1980,Stafford Rangers,1-3,Altrincham,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,40,1980-08-23,23/8/1980,Altrincham,0-3,Nuneaton Borough,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,41,1980-08-30,30/8/1980,Nuneaton Borough,3-2,Bangor City,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,42,1980-09-06,6/9/1980,Kettering Town,3-0,Nuneaton Borough,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,43,1980-09-13,13/9/1980,Kettering Town,3-0,AP Leamington,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,44,1980-09-20,20/9/1980,Wealdstone,1-1,Kettering Town,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,45,1980-09-27,27/9/1980,Kettering Town,2-2,Bath City,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,46,1980-10-04,4/10/1980,Gravesend & Northfleet,1-0,Kettering Town,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,47,1980-10-07,7/10/1980,Gravesend & Northfleet,0-2,Barnet,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,48,1980-10-11,11/10/1980,Northwich Victoria,4-1,Barnet,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,49,1980-10-25,25/10/1980,Northwich Victoria,4-0,Gravesend & Northfleet,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,50,1980-11-03,3/11/1980,Bath City,0-0,Northwich Victoria,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,51,1980-11-08,8/11/1980,Northwich Victoria,1-1,Kettering Town,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,52,1980-11-15,15/11/1980,Altrincham,1-1,Northwich Victoria,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,53,1980-12-06,6/12/1980,Telford United,1-3,Northwich Victoria,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,54,1980-12-13,13/12/1980,Northwich Victoria,2-0,AP Leamington,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,55,1980-12-15,15/12/1980,Northwich Victoria,3-1,Boston United,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,56,1980-12-20,20/12/1980,Northwich Victoria,2-1,Bangor City,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,57,1980-12-26,26/12/1980,Northwich Victoria,0-0,Barrow,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,58,1980-12-27,27/12/1980,Frickley Athletic,0-1,Northwich Victoria,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,59,1981-01-01,1/1/1981,Barrow,2-1,Northwich Victoria,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,60,1981-01-17,17/1/1981,Barrow,0-2,AP Leamington,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,61,1981-01-24,24/1/1981,AP Leamington,1-0,Bangor City,,"The Windmill Ground, Leamington Spa",,tier_5_eufcc_1979-1990.html
+english_tier5,62,1981-01-31,31/1/1981,AP Leamington,1-1,Wealdstone,,"The Windmill Ground, Leamington Spa",,tier_5_eufcc_1979-1990.html
+english_tier5,63,1981-02-14,14/2/1981,Frickley Athletic,0-0,AP Leamington,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,64,1981-02-21,21/2/1981,AP Leamington,3-3,Kettering Town,,"The Windmill Ground, Leamington Spa",,tier_5_eufcc_1979-1990.html
+english_tier5,65,1981-03-07,7/3/1981,Bath City,5-0,AP Leamington,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,66,1981-03-14,14/3/1981,Northwich Victoria,3-1,Bath City,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,67,1981-03-18,18/3/1981,Northwich Victoria,0-1,Scarborough,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,68,1981-03-21,21/3/1981,Gravesend & Northfleet,1-1,Scarborough,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,69,1981-03-28,28/3/1981,Scarborough,1-2,Maidstone United,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,70,1981-03-29,29/3/1981,Maidstone United,4-0,Northwich Victoria,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,71,1981-04-04,4/4/1981,Maidstone United,2-1,AP Leamington,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,72,1981-04-06,6/4/1981,Maidstone United,4-1,Barnet,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,73,1981-04-11,11/4/1981,Northwich Victoria,2-1,Maidstone United,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,74,1981-04-18,18/4/1981,Stafford Rangers,2-0,Northwich Victoria,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,75,1981-04-20,20/4/1981,Barrow,5-1,Stafford Rangers,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,76,1981-04-25,25/4/1981,Barrow,0-0,Bath City,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,77,1981-04-28,28/4/1981,Wealdstone,2-0,Barrow,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,78,1981-05-02,2/5/1981,Wealdstone,1-2,AP Leamington,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,79,1981-08-15,15/8/1981,Barrow,4-2,AP Leamington,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,80,1981-08-22,22/8/1981,Gravesend & Northfleet,3-1,Barrow,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,81,1981-08-29,29/8/1981,Stafford Rangers,1-0,Gravesend & Northfleet,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,82,1981-09-05,5/9/1981,Weymouth,1-1,Stafford Rangers,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,83,1981-09-12,12/9/1981,Stafford Rangers,1-1,Maidstone United,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,84,1981-09-19,19/9/1981,Dagenham,2-2,Stafford Rangers,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,85,1981-09-22,22/9/1981,Stafford Rangers,0-1,Runcorn,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,86,1981-09-26,26/9/1981,Boston United,0-1,Runcorn,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,87,1981-10-10,10/10/1981,Runcorn,3-1,Weymouth,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,88,1981-10-12,12/10/1981,Altrincham,2-2,Runcorn,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,89,1981-10-24,24/10/1981,Kettering Town,0-0,Runcorn,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,90,1981-11-03,3/11/1981,Runcorn,5-1,Bath City,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,91,1981-11-07,7/11/1981,Runcorn,2-0,Scarborough,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,92,1981-11-10,10/11/1981,Gravesend & Northfleet,2-4,Runcorn,,"Stonebridge Road Stadium, Northfleet",,tier_5_eufcc_1979-1990.html
+english_tier5,93,1981-11-14,14/11/1981,Runcorn,3-0,AP Leamington,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,94,1981-11-28,28/11/1981,Worcestor City,0-1,Runcorn,,"Victoria Ground, Worcestor",,tier_5_eufcc_1979-1990.html
+english_tier5,95,1981-12-05,5/12/1981,Runcorn,1-0,Dagenham,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,96,1982-01-01,1/1/1982,Northwich Victoria,1-1,Runcorn,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,97,1982-01-23,23/1/1982,Dagenham,0-1,Runcorn,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,98,1982-01-26,26/1/1982,Runcorn,2-0,Enfield,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,99,1982-01-30,30/1/1982,Bath City,0-2,Runcorn,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,100,1982-02-02,2/2/1982,Runcorn,1-0,Frickley Athletic,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,101,1982-02-13,13/2/1982,Enfield,2-0,Runcorn,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,102,1982-02-17,17/2/1982,Yeovil Town,1-2,Enfield,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,103,1982-02-20,20/2/1982,Scarborough,1-4,Enfield,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,104,1982-03-06,6/3/1982,Stafford Rangers,0-1,Enfield,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,105,1982-03-16,16/3/1982,Trowbridge Town,2-2,Enfield,,"Axe and Cleaver Lane, Woodmarsh, Trowbridge",,tier_5_eufcc_1979-1990.html
+english_tier5,106,1982-03-22,22/3/1982,Enfield,3-2,Maidstone United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,107,1982-03-24,24/3/1982,Telford United,0-0,Enfield,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,108,1982-03-27,27/3/1982,Enfield,2-1,Trowbridge Town,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,109,1982-04-02,2/4/1982,Enfield,1-1,Altrincham,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,110,1982-04-03,3/4/1982,Boston United,1-0,Enfield,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,111,1982-04-10,10/4/1982,Boston United,3-2,Worcestor City,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,112,1982-04-17,17/4/1982,Frickley Athletic,4-1,Boston United,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,113,1982-04-22,22/4/1982,Frickley Athletic,2-2,Enfield,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,114,1982-04-26,26/4/1982,Altrincham,1-1,Frickley Athletic,,"Moss Rose, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,115,1982-05-01,1/5/1982,Frickley Athletic,0-1,Weymouth,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,116,1982-08-14,14/8/1982,Weymouth,1-1,Barrow,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,117,1982-08-17,17/8/1982,Trowbridge Town,0-0,Weymouth,,"Axe and Cleaver Lane, Woodmarsh, Trowbridge",,tier_5_eufcc_1979-1990.html
+english_tier5,118,1982-08-21,21/8/1982,Frickley Athletic,1-2,Weymouth,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,119,1982-08-28,28/8/1982,Weymouth,1-3,Barnet,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,120,1982-09-02,2/9/1982,Northwich Victoria,1-0,Barnet,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,121,1982-09-04,4/9/1982,Northwich Victoria,1-1,Weymouth,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,122,1982-09-08,8/9/1982,Frickley Athletic,0-0,Northwich Victoria,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,123,1982-09-11,11/9/1982,Wealdstone,2-1,Northwich Victoria,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,124,1982-09-25,25/9/1982,Telford United,0-0,Wealdstone,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,125,1982-10-09,9/10/1982,Wealdstone,2-0,Worcestor City,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,126,1982-10-23,23/10/1982,Wealdstone,3-2,Stafford Rangers,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,127,1982-11-06,6/11/1982,Frickley Athletic,2-2,Wealdstone,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,128,1982-11-08,8/11/1982,Nuneaton Borough,1-1,Wealdstone,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,129,1982-11-13,13/11/1982,Wealdstone,2-4,Weymouth,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,130,1982-11-27,27/11/1982,Dagenham,1-2,Weymouth,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,131,1982-12-04,4/12/1982,Weymouth,2-0,Scarborough,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,132,1982-12-18,18/12/1982,Weymouth,2-1,Bangor City,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,133,1982-12-27,27/12/1982,Yeovil Town,0-2,Weymouth,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,134,1983-01-03,3/1/1983,Weymouth,1-0,Bath City,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,135,1983-01-22,22/1/1983,Weymouth,0-0,Stafford Rangers,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,136,1983-01-29,29/1/1983,Runcorn,1-0,Weymouth,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,137,1983-02-05,5/2/1983,Runcorn,3-2,Trowbridge Town,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,138,1983-02-19,19/2/1983,Runcorn,1-0,Bath City,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,139,1983-02-26,26/2/1983,Runcorn,2-0,Barnet,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,140,1983-03-05,5/3/1983,Yeovil Town,1-1,Runcorn,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,141,1983-03-12,12/3/1983,Stafford Rangers,0-1,Runcorn,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,142,1983-03-15,15/3/1983,Runcorn,1-1,Maidstone United,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,143,1983-03-19,19/3/1983,Runcorn,4-1,Stafford Rangers,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,144,1983-03-26,26/3/1983,Telford United,4-0,Runcorn,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,145,1983-03-29,29/3/1983,Barrow,0-5,Telford United,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,146,1983-04-02,2/4/1983,Telford United,3-0,Northwich Victoria,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,147,1983-04-04,4/4/1983,Telford United,2-0,Worcestor City,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,148,1983-04-19,19/4/1983,Wealdstone,2-0,Telford United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,149,1983-04-23,23/4/1983,Wealdstone,2-2,Scarborough,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,150,1983-04-30,30/4/1983,Boston United,0-0,Wealdstone,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,151,1983-05-02,2/5/1983,Northwich Victoria,3-3,Wealdstone,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,152,1983-05-04,4/5/1983,Wealdstone,4-0,Kettering Town,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,153,1983-08-20,20/8/1983,Gateshead,1-1,Wealdstone,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,154,1983-08-23,23/8/1983,Wealdstone,1-0,Yeovil Town,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,155,1983-08-27,27/8/1983,Wealdstone,2-0,Kidderminster Harriers,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,156,1983-08-30,30/8/1983,Trowbridhge Town,1-2,Wealdstone,,"Axe and Cleaver Lane, Woodmarsh, Trowbridge",,tier_5_eufcc_1979-1990.html
+english_tier5,157,1983-09-03,3/9/1983,Telford United,0-1,Wealdstone,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,158,1983-09-10,10/9/1983,Wealdstone,5-0,Bangor City,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,159,1983-09-20,20/9/1983,Bath City,0-0,Wealdstone,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,160,1983-09-24,24/9/1983,Wealdstone,3-1,Altrincham,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,161,1983-09-28,28/9/1983,Yeovil Town,0-0,Wealdstone,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,162,1983-10-08,8/10/1983,Wealdstone,0-0,Boston United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,163,1983-10-22,22/10/1983,Weymouth,0-4,Wealdstone,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,164,1983-11-12,12/11/1983,Dagenham,1-0,Wealdstone,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,165,1983-11-26,26/11/1983,Dagenham,0-2,Altrincham,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,166,1983-12-03,3/12/1983,Altrincham,3-0,Boston United,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,167,1983-12-26,26/12/1983,Altrincham,2-1,Bangor City,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,168,1983-12-31,31/12/1983,Northwich Victoria,1-1,Altrincham,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,169,1984-01-07,7/1/1984,Altrincham,0-1,Nuneaton Borough,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,170,1984-01-28,28/1/1984,Kettering Town,3-4,Nuneaton Borough,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,171,1984-01-30,30/1/1984,Bangor City,1-2,Nuneaton Borough,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,172,1984-02-11,11/2/1984,Scarborough,1-0,Nuneaton Borough,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,173,1984-02-18,18/2/1984,Trowbridge Town,1-0,Scarborough,,"Axe and Cleaver Lane, Woodmarsh, Trowbridge",,tier_5_eufcc_1979-1990.html
+english_tier5,174,1984-02-25,25/2/1984,Kettering Town,3-2,Trowbridge Town,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,175,1984-03-03,3/3/1984,Kettering Town,4-1,Telford United,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,176,1984-03-05,5/3/1984,Kidderminster Harriers,3-1,Kettering Town,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,177,1984-03-10,10/3/1984,Bangor City,1-2,Kidderminster Harriers,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,178,1984-03-13,13/3/1984,Frickley Athletic,0-2,Kidderminster Harriers,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,179,1984-03-21,21/3/1984,Maidstone United,3-1,Kidderminster Harriers,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,180,1984-03-24,24/3/1984,Bangor City,0-2,Maidstone United,,"Farrar Road, Bangor",,tier_5_eufcc_1979-1990.html
+english_tier5,181,1984-03-31,31/3/1984,Maidstone United,1-1,Runcorn,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,182,1984-04-04,4/4/1984,Maidstone United,1-1,Worcestor City,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,183,1984-04-07,7/4/1984,Maidstone United,4-1,Trowbridge Town,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,184,1984-04-11,11/4/1984,Maidstone United,1-0,Gateshead,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,185,1984-04-14,14/4/1984,Enfield,0-3,Maidstone United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,186,1984-04-16,16/4/1984,Worcestor City,3-0,Maidstone United,,"Victoria Ground, Worcestor",,tier_5_eufcc_1979-1990.html
+english_tier5,187,1984-04-18,18/4/1984,Dagenham,0-1,Worcestor City,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,188,1984-04-23,23/4/1984,Worcestor City,1-3,Enfield,,"Victoria Ground, Worcestor",,tier_5_eufcc_1979-1990.html
+english_tier5,189,1984-04-26,26/4/1984,Enfield,2-1,Scarborough,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,190,1984-04-28,28/4/1984,Nuneaton Borough,4-0,Enfield,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,191,1984-04-30,30/4/1984,Nuneaton Borough,2-2,Maidstone United,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,192,1984-05-04,4/5/1984,Runcorn,0-1,Nuneaton Borough,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,193,1984-08-18,18/8/1984,Nuneaton Borough,0-0,Bath City,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,194,1984-08-21,21/8/1984,Enfield,1-0,Nuneaton Borough,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,195,1984-08-25,25/8/1984,Enfield,3-3,Altrincham,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,196,1984-08-27,27/8/1984,Barnet,3-2,Enfield,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,197,1984-09-01,1/9/1984,Scarborough,1-1,Barnet,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,198,1984-09-04,4/9/1984,Barnet,1-1,Nuneaton Borough,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,199,1984-09-08,8/9/1984,Barnet,1-0,Altrincham,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,200,1984-09-12,12/9/1984,Maidstone United,1-0,Barnet,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,201,1984-09-15,15/9/1984,Maidstone United,3-0,Kettering Town,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,202,1984-09-17,17/9/1984,Dagenham,4-1,Maidstone United,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,203,1984-09-22,22/9/1984,Kidderminster Harriers,5-1,Dagenham,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,204,1984-09-24,24/9/1984,Kidderminster Harriers,3-0,Yeovil Town,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,205,1984-10-06,6/10/1984,Kidderminster Harriers,1-4,Barnet,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,206,1984-10-13,13/10/1984,Barnet,4-1,Yeovil Town,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,207,1984-10-20,20/10/1984,Frickley Athletic,3-1,Barnet,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,208,1984-11-03,3/11/1984,Frickley Athletic,3-0,Kettering Town,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,209,1984-11-21,21/11/1984,Scarborough,1-2,Frickley Athletic,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,210,1984-11-24,24/11/1984,Frickley Athletic,1-2,Telford United,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,211,1984-11-27,27/11/1984,Telford United,2-1,Nuneaton Borough,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,212,1984-12-01,1/12/1984,Telford United,3-1,Barrow,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,213,1984-12-15,15/12/1984,Bath City,2-1,Telford United,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,214,1984-12-22,22/12/1984,Maidstone United,2-0,Bath City,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,215,1984-12-26,26/12/1984,Dartford,1-1,Maidstone United,,"Watling Street, Dartford",,tier_5_eufcc_1979-1990.html
+english_tier5,216,1984-12-29,29/12/1984,Wealdstone,1-1,Maidstone United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,217,1985-01-01,1/1/1985,Maidstone United,2-1,Dartford,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,218,1985-01-05,5/1/1985,Worcestor City,1-1,Maidstone United,,"Victoria Ground, Worcestor",,tier_5_eufcc_1979-1990.html
+english_tier5,219,1985-02-16,16/2/1985,Gateshead,2-1,Maidstone United,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,220,1985-02-23,23/2/1985,Gateshead,3-1,Scarborough,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,221,1985-03-02,2/3/1985,Gateshead,1-1,Yeovil Town,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,222,1985-03-09,9/3/1985,Gateshead,0-0,Dartford,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,223,1985-03-16,16/3/1985,Yeovil Town,0-4,Gateshead,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,224,1985-03-20,20/3/1985,Gateshead,1-2,Barrow,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,225,1985-03-23,23/3/1985,Barrow,1-0,Barnet,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,226,1985-03-30,30/3/1985,Weymouth,3-1,Barrow,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,227,1985-04-01,1/4/1985,Dagenham,2-2,Weymouth,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,228,1985-04-06,6/4/1985,Barnet,0-0,Weymouth,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,229,1985-04-13,13/4/1985,Weymouth,1-0,Northwich Victoria,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,230,1985-04-15,15/4/1985,Bath City,2-1,Weymouth,,"Twerton Park, Bath",,tier_5_eufcc_1979-1990.html
+english_tier5,231,1985-04-20,20/4/1985,Scarborough,2-0,Bath City,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,232,1985-04-27,27/4/1985,Scarborough,0-0,Weymouth,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,233,1985-05-04,4/5/1985,Maidstone United,2-2,Scarborough,,"Victoria Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,234,1985-08-24,24/8/1985,Scarborough,1-1,Dartford,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,235,1985-08-26,26/8/1985,Scarborough,2-1,Nuneaton Borough,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,236,1985-08-31,31/8/1985,Maidstone United,1-1,Scarborough,,"Victoria Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,237,1985-09-04,4/9/1985,Scarborough,3-1,Barrow,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,238,1985-09-09,9/9/1985,Barrow,2-4,Scarborough,,"Holker Street, Barrow-in-Furness",,tier_5_eufcc_1979-1990.html
+english_tier5,239,1985-09-14,14/9/1985,Scarborough,2-1,Dagenham,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,240,1985-09-18,18/9/1985,Scarborough,1-0,Altincham,,"Athletic Ground, Scarborough",,tier_5_eufcc_1979-1990.html
+english_tier5,241,1985-09-21,21/9/1985,Weymouth,4-1,Scarborough,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,242,1985-09-28,28/9/1985,Telford United,4-1,Weymouth,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,243,1985-10-05,5/10/1985,Enfield,4-0,Telford United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,244,1985-10-07,7/10/1985,Dagenham,0-2,Enfield,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,245,1985-10-12,12/10/1985,Wealdstone,2-4,Enfield,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,246,1985-10-15,15/10/1985,Enfield,3-0,Boston United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,247,1985-10-19,19/10/1985,Enfield,3-1,Bath City,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,248,1985-10-30,30/10/1985,Weymouth,2-2,Enfield,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,249,1985-11-20,20/11/1985,Runcorn,1-1,Enfield,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,250,1985-11-30,30/11/1985,Enfield,1-1,Altrincham,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,251,1985-12-01,1/12/1985,Barnet,0-1,Enfield,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,252,1985-12-02,2/12/1985,Nuneaton Borough,1-5,Enfield,,"Manor Park, Nuneaton",,tier_5_eufcc_1979-1990.html
+english_tier5,253,1985-12-07,7/12/1985,Kidderminster Harriers,1-2,Enfield,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,254,1985-12-11,11/12/1985,Maidstone United,3-3,Enfield,,"Victoria Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,255,1985-12-14,14/12/1985,Enfield,4-4,Weymouth,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,256,1986-01-04,4/1/1986,Enfield,3-1,Stafford Rangers,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,257,1986-01-11,11/1/1986,Enfield,2-2,Kidderminster Harriers,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,258,1986-01-25,25/1/1986,Enfield,2-3,Wycombe Wanderers,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,259,1986-02-01,1/2/1986,Wycombe Wanderers,2-1,Scarborough,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,260,1986-02-05,5/2/1986,Weymouth,1-1,Wycombe Wanderers,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,261,1986-02-15,15/2/1986,Boston United,1-1,Wycombe Wanderers,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,262,1986-03-08,8/3/1986,Frickley Athletic,2-2,Wycombe Wanderers,,"Westfield Lane, Frickley",,tier_5_eufcc_1979-1990.html
+english_tier5,263,1986-03-15,15/3/1986,Wycombe Wanderers,2-0,Barnet,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,265,1986-03-22,22/3/1986,Wycombe Wanderers,1-2,Telford United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,266,1986-03-29,29/3/1986,Telford United,4-0,Northwich Victoria,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,267,1986-03-31,31/3/1986,Northwich Victoria,0-1,Telford United,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,268,1986-04-07,7/4/1986,Dagenham,1-4,Telford United,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,269,1986-04-12,12/4/1986,Wealdstone,1-1,Telford United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,270,1986-04-15,15/4/1986,Telford United,3-0,Cheltenham Town,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,271,1986-04-19,19/4/1986,Barnet,1-2,Telford United,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,272,1986-04-22,22/4/1986,Telford United,3-1,Wycombe Wanderers,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,273,1986-04-26,26/4/1986,Telford United,2-2,Enfield,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,274,1986-05-03,3/5/1986,Telford United,1-1,Nuneaton Borough,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,275,1986-08-16,16/8/1986,Sutton United,2-2,Telford United,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,276,1986-08-19,19/8/1986,Telford United,3-1,Cheltenham Town,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,277,1986-08-23,23/8/1986,Telford United,2-1,Gateshead,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,278,1986-08-27,27/8/1986,Boston United,2-3,Telford United,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,279,1986-08-30,30/8/1986,Weymouth,3-0,Telford United,,"Recreation Ground, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,280,1986-09-03,3/9/1986,Cheltenham Town,2-0,Weymouth,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,281,1986-09-06,6/9/1986,Cheltenham Town,0-1,Wealdstone,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,282,1986-09-09,9/9/1986,Wealdstone,2-1,Sutton United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,283,1986-09-13,13/9/1986,Wealdstone,0-2,Altrincham,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,284,1986-09-20,20/9/1986,Altrincham,2-1,Weymouth,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,285,1986-09-23,23/9/1986,Altrincham,1-0,Scarborough,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,286,1986-09-27,27/9/1986,Maidstone United,3-0,Altrincham,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,287,1986-09-30,30/9/1986,Enfield,0-1,Maidstone United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,288,1986-10-04,4/10/1986,Kettering Town,1-2,Maidstone United,,"Rockingham Road, Kettering",,tier_5_eufcc_1979-1990.html
+english_tier5,289,1986-10-08,8/10/1986,Maidstone United,0-2,Enfield,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,290,1986-10-11,11/10/1986,Enfield,0-2,Altrincham,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,291,1986-10-18,18/10/1986,Altrincham,2-0,Cheltenham Town,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,292,1986-10-25,25/10/1986,Telford United,4-0,Altrincham,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,293,1986-11-01,1/11/1986,Welling United,1-3,Telford United,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,294,1986-11-08,8/11/1986,Telford United,4-2,Bath City,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,295,1986-11-29,29/11/1986,Telford United,5-2,Boston United,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,296,1986-12-13,13/12/1986,Telford United,0-2,Dagenham,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,297,1986-12-26,26/12/1986,Dagenham,1-1,Welling United,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,298,1987-01-01,1/1/1987,Welling United,1-0,Dagenham,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,299,1987-01-03,3/1/1987,Boston United,4-3,Welling United,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,300,1987-01-10,10/1/1987,Sutton United,3-1,Boston United,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,301,1987-01-31,31/1/1987,Telford United,0-2,Sutton United,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,302,1987-02-14,14/2/1987,Sutton United,2-1,Northwich Victoria,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,303,1987-03-02,2/3/1987,Kidderminster Harriers,0-0,Sutton United,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,304,1987-03-07,7/3/1987,Sutton United,1-1,Runcorn,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,305,1987-03-11,11/3/1987,Welling United,3-1,Sutton United,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,306,1987-03-14,14/3/1987,Northwich Victoria,2-1,Welling United,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,307,1987-03-21,21/3/1987,Northwich Victoria,1-2,Nuneaton Borough,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,308,1987-03-25,25/3/1987,Gateshead,3-2,Nuneaton Borough,,"Gateshead International Stadium, Gateshead",,tier_5_eufcc_1979-1990.html
+english_tier5,309,1987-03-28,28/3/1987,Wealdstone,2-2,Gateshead,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,310,1987-04-01,1/4/1987,Maidstone United,3-0,Gateshead,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,311,1987-04-08,8/4/1987,Maidstone United,2-0,Nuneaton Borough,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,312,1987-04-11,11/4/1987,Maidstone United,1-1,Cheltenham Town,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,313,1987-04-18,18/4/1987,Dagenham,0-2,Maidstone United,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,314,1987-04-20,20/4/1987,Welling United,2-2,Maidstone United,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,315,1987-04-25,25/4/1987,Maidstone United,5-2,Northwich Victoria,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,316,1987-04-30,30/4/1987,Maidstone United,0-0,Telford United,,"Athletic Ground, Maidstone",,tier_5_eufcc_1979-1990.html
+english_tier5,317,1987-05-02,2/5/1987,Altrincham,4-0,Maidstone United,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,318,1987-08-22,22/8/1987,Dagenham,3-2,Altrincham,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,319,1987-08-26,26/8/1987,Welling United,6-1,Dagenham,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,320,1987-08-29,29/8/1987,Stafford Rangers,2-0,Welling United,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,321,1987-08-31,31/8/1987,Northwich Victoria,1-1,Stafford Rangers,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,322,1987-09-05,5/9/1987,Stafford Rangers,1-4,Lincoln City,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,323,1987-09-08,8/9/1987,Altrincham,0-0,Lincoln City,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,324,1987-09-19,19/9/1987,Lincoln City,4-0,Enfield,,"Sincil Bank, Lincoln",,tier_5_eufcc_1979-1990.html
+english_tier5,325,1987-09-22,22/9/1987,Runcorn,4-1,Lincoln City,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,326,1987-09-26,26/9/1987,Runcorn,1-0,Wealdstone,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,327,1987-09-29,29/9/1987,Altrncham,2-0,Runcorn,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,328,1987-10-03,3/10/1987,Fisher Athletic,3-2,Altrincham,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,329,1987-10-17,17/10/1987,Fisher Athletic,1-2,Stafford Rangers,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,330,1987-10-20,20/10/1987,Stafford Rangers,2-2,Cheltenham Town,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,331,1987-10-24,24/10/1987,Stafford Rangers,3-0,Wycombe Wanderers,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,332,1987-10-31,31/10/1987,Stafford Rangers,5-2,Wealdstone,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,333,1987-11-07,7/11/1987,Dagenham,2-4,Stafford Rangers,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,334,1987-11-14,14/11/1987,Weymouth,2-0,Stafford Rangers,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,335,1987-11-21,21/11/1987,Lincoln City,0-0,Weymouth,,"Sincil Bank, Lincoln",,tier_5_eufcc_1979-1990.html
+english_tier5,336,1987-11-28,28/11/1987,Weymouth,0-0,Wycombe Wanderers,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,337,1987-12-05,5/12/1987,Wealdstone,0-2,Weymouth,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,338,1987-12-12,12/12/1987,Weymouth,1-0,Dagenham,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,339,1987-12-26,26/12/1987,Weymouth,3-1,Bath City,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,340,1987-12-28,28/12/1987,Cheltenham Town,2-1,Weymouth,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,341,1988-01-02,2/1/1988,Cheltenham Town,5-1,Dagenham,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,342,1988-01-09,9/1/1988,Barnet,1-1,Cheltenham Town,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,343,1988-01-16,16/1/1988,Wycombe Wanderers,5-3,Cheltenham Town,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,344,1988-02-06,6/2/1988,Wycombe Wanderers,1-0,Wealdstone,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,345,1988-02-13,13/2/1988,Dagenham,2-1,Wycombe Wanderers,,"Victoria Ground, Dagenham",,tier_5_eufcc_1979-1990.html
+english_tier5,346,1988-02-20,20/2/1988,Northwich Victoria,1-0,Dagenham,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,347,1988-02-27,27/2/1988,Stafford Rangers,3-0,Northwich Victoria,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,348,1988-03-05,5/3/1988,Sutton United,2-0,Stafford Rangers,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,349,1988-03-12,12/3/1988,Sutton United,3-1,Bath City,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,350,1988-03-19,19/3/1988,Northwich Victoria,1-4,Sutton United,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,351,1988-03-22,22/3/1988,Sutton United,3-3,Enfield,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,352,1988-03-26,26/3/1988,Stafford Rangers,2-0,Sutton United,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,353,1988-03-29,29/3/1988,Wealdstone,4-2,Stafford Rangers,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,354,1988-04-02,2/4/1988,Kidderminster Harriers,2-1,Wealdstone,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,355,1988-04-04,4/4/1988,Cheltenham Town,2-2,Kidderminster Harriers,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,356,1988-04-09,9/4/1988,Kidderminster Harriers,2-2,Sutton United,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,357,1988-04-16,16/4/1988,Fisher Athletic,3-1,Kidderminster Harriers,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,358,1988-04-23,23/4/1988,Wealdstone,2-1,Fisher Athletic,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,359,1988-05-02,2/5/1988,Northwich Victoria,0-0,Wealdstone,,"Drill Field, Northwich",,tier_5_eufcc_1979-1990.html
+english_tier5,360,1988-05-05,5/5/1988,Wealdstone,1-3,Maidstone United,,"Lower Mead, Wealdstone",,tier_5_eufcc_1979-1990.html
+english_tier5,361,1988-08-20,20/8/1988,Cheltenham Town,0-4,Maidstone United,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,362,1988-08-23,23/8/1988,Wycombe Wanderers,2-3,Maidstone United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,363,1988-08-27,27/8/1988,Maidstone United,7-2,Altrincham,,"Watling Street, Dartford",,tier_5_eufcc_1979-1990.html
+english_tier5,364,1988-08-29,29/8/1988,Maidstone United,2-2,Runcorn,,"Watling Street, Dartford",,tier_5_eufcc_1979-1990.html
+english_tier5,365,1988-09-02,2/9/1988,Boston United,1-4,Maidstone United,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,366,1988-09-07,7/9/1988,Maidstone United,3-0,Welling United,,"Watling Street, Dartford",,tier_5_eufcc_1979-1990.html
+english_tier5,367,1988-09-10,10/9/1988,Maidstone United,0-3,Kidderminster Harriers,,"Watlng Street, Dartford",,tier_5_eufcc_1979-1990.html
+english_tier5,368,1988-09-12,12/9/1988,Kidderminster Harriers,1-1,Kettering Town,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,369,1988-09-17,17/9/1988,Runcorn,1-3,Kidderminster Harriers,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,370,1988-09-20,20/9/1988,Aylesbury United,1-5,Kidderminster Harriers,,"Buckingham Road, Aylesbury",,tier_5_eufcc_1979-1990.html
+english_tier5,371,1988-09-26,26/9/1988,Kidderminster Harriers,3-2,Cheltenham Town,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,372,1988-10-01,1/10/1988,Enfield,1-3,Kidderminster Harriers,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,373,1988-10-08,8/10/1988,Weymouth,3-0,Kidderminster Harriers,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,374,1988-10-11,11/10/1988,Weymouth,0-3,Wycombe Wanderers,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,375,1988-10-22,22/10/1988,Wycombe Wanderers,1-0,Telford United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,376,1988-11-05,5/11/1988,Boston United,0-1,Wycombe Wanderers,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,377,1988-11-08,8/11/1988,Wycombe Wanderers,3-2,Enfield,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,378,1988-11-12,12/11/1988,Wycombe Wanderers,2-2,Sutton United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,379,1988-11-19,19/11/1988,Kidderminster Harriers,2-0,Wycombe Wanderers,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,380,1988-11-28,28/11/1988,Welling United,0-1,Kidderminster Harriers,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,381,1988-12-10,10/12/1988,Kidderminster Harriers,0-1,Macclesfield Town,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,382,1988-12-17,17/12/1988,Welling United,2-0,Macclesfield Town,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,383,1988-12-26,26/12/1988,Fisher Athletic,1-3,Welling United,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,384,1988-12-31,31/12/1988,Cheltenham Town,1-1,Welling United,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,385,1989-01-02,2/1/1989,Welling United,3-1,Fisher Athletic,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,386,1989-01-21,21/1/1989,Welling United,4-0,Runcorn,,"Park View Road, Welling",,tier_5_eufcc_1979-1990.html
+english_tier5,387,1989-01-28,28/1/1989,Weymouth,1-0,Welling United,,"Wessex Stadium, Weymouth",,tier_5_eufcc_1979-1990.html
+english_tier5,388,1989-02-11,11/2/1989,Boston United,2-0,Weymouth,,"York Street, Boston",,tier_5_eufcc_1979-1990.html
+english_tier5,389,1989-02-14,14/2/1989,Barnet,0-0,Boston United,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,390,1989-03-04,4/3/1989,Sutton United,0-0,Boston United,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,391,1989-03-18,18/3/1989,Wycombe Wanderers,2-1,Boston United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,392,1989-03-25,25/3/1989,Telford United,1-2,Wycombe Wanderers,,"Bucks Head, Telford",,tier_5_eufcc_1979-1990.html
+english_tier5,393,1989-03-27,27/3/1989,Wycombe Wanderers,1-1,Macclesfield Town,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,394,1989-04-01,1/4/1989,Cheltenham Town,0-1,Wycombe Wanderers,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,395,1989-04-08,8/4/1989,Wycombe Wanderers,0-1,Kettering Town,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,396,1989-04-15,15/4/1989,Cheltenham Town,2-1,Kettering Town,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,397,1989-04-19,19/4/1989,Cheltenham Town,3-0,Macclesfield Town,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,398,1989-04-22,22/4/1989,Aylesbury United,0-0,Cheltenham Town,,"Buckingham Road, Aylesbury",,tier_5_eufcc_1979-1990.html
+english_tier5,399,1989-04-29,29/4/1989,Cheltenham Town,2-2,Fisher Athletic,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,400,1989-05-06,6/5/1989,Altrincham,0-1,Cheltenham Town,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,401,1989-08-26,26/8/1989,Cheltenham Town,0-0,Fisher Athletic,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,402,1989-08-28,28/8/1989,Barnet,4-0,Cheltenham Town,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,403,1989-09-02,2/9/1989,Barnet,5-0,Chorley,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,404,1989-09-05,5/9/1989,Sutton United,1-3,Barnet,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,405,1989-09-09,9/9/1989,Merthyr Tydfil,2-1,Barnet,,"Penydarren Park, Merthyr",,tier_5_eufcc_1979-1990.html
+english_tier5,406,1989-09-16,16/9/1989,Runcorn,1-0,Merthyr Tydfil,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,407,1989-09-19,19/9/1989,Runcorn,2-0,Macclesfield Town,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,408,1989-09-23,23/9/1989,Barnet,2-2,Runcorn,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,409,1989-09-26,26/9/1989,Stafford Rangers,1-1,Runcorn,,"Marston Road, Stafford",,tier_5_eufcc_1979-1990.html
+english_tier5,410,1989-10-03,3/10/1989,Runcorn,0-0,Altrincham,,"Canal Street, Runcorn",,tier_5_eufcc_1979-1990.html
+english_tier5,411,1989-10-07,7/10/1989,Wycombe Wanderers,5-0,Runcorn,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,412,1989-10-21,21/10/1989,Wycombe Wanderers,1-1,Telford United,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,413,1989-11-04,4/11/1989,Chorley,1-0,Wycombe Wanderers,,"Victory Park, Chorley",,tier_5_eufcc_1979-1990.html
+english_tier5,414,1989-11-11,11/11/1989,Sutton United,3-0,Chorley,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,415,1989-11-25,25/11/1989,Kidderminster Harriers,2-2,Sutton United,,"Aggborough, Kidderminster",,tier_5_eufcc_1979-1990.html
+english_tier5,416,1989-12-02,2/12/1989,Sutton United,3-1,Yeovil Town,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,417,1989-12-16,16/12/1989,Enfield,2-3,Sutton United,,"Southbury Road, Enfield",,tier_5_eufcc_1979-1990.html
+english_tier5,418,1989-12-26,26/12/1989,Sutton United,1-2,Wycombe Wanderers,,"Gander Green Lane, Sutton",,tier_5_eufcc_1979-1990.html
+english_tier5,419,1989-12-30,30/12/1989,Wycombe Wanderers,0-4,Cheltenham Town,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,420,1990-01-01,1/1/1990,Cheltenham Town,0-2,Merthyr Tydfil,,"Whaddon Road, Cheltenham",,tier_5_eufcc_1979-1990.html
+english_tier5,421,1990-01-06,6/1/1990,Merthyr Tydfil,1-1,Northwich Victoria,,"Penydarren Park, Merthyr",,tier_5_eufcc_1979-1990.html
+english_tier5,422,1990-01-27,27/1/1990,Merthyr Tydfil,1-0,Chorley,,"Penydarren Park, Merthyr",,tier_5_eufcc_1979-1990.html
+english_tier5,423,1990-01-31,31/1/1990,Yeovil Town,3-1,Merthyr Tydfil,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,424,1990-02-10,10/2/1990,Yeovil Town,1-1,Cheltenham Town,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,425,1990-02-17,17/2/1990,Yeovil Town,0-0,Stafford Rangers,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,426,1990-03-03,3/3/1990,Yeovil Town,2-2,Barrow,,"Huish, Yeovil",,tier_5_eufcc_1979-1990.html
+english_tier5,427,1990-03-10,10/3/1990,Darlington,1-0,Yeovil Town,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,428,1990-03-20,20/3/1990,Altrincham,0-1,Darlington,,"Moss Lane, Altrincham",,tier_5_eufcc_1979-1990.html
+english_tier5,429,1990-03-24,24/3/1990,Darlington,0-0,Merthyr Tydfil,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,430,1990-03-31,31/3/1990,Barnet,0-2,Darlington,,"Underhill, Barnet",,tier_5_eufcc_1979-1990.html
+english_tier5,431,1990-04-03,3/4/1990,Darlington,1-1,Macclesfield Town,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,432,1990-04-07,7/4/1990,Darlington,1-1,Farnborough Town,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,433,1990-04-09,9/4/1990,Darlington,1-0,Welling United,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,434,1990-04-14,14/4/1990,Darlington,0-1,Wycombe Wanderers,,"Feethams, Darlington",,tier_5_eufcc_1979-1990.html
+english_tier5,435,1990-04-21,21/4/1990,Wycombe Wanderers,1-0,Farnborough Town,,"Loakes Park, High Wycombe",,tier_5_eufcc_1979-1990.html
+english_tier5,436,1990-04-23,23/4/1990,Fisher Athletic,3-1,Wycombe Wanderers,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,437,1990-04-28,28/4/1990,Fisher Athletic,3-1,Kettering Town,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,438,1990-05-03,3/5/1990,Fisher Athletic,3-0,Barrow,,"Surrey Docks Stadium, London",,tier_5_eufcc_1979-1990.html
+english_tier5,439,1990-05-05,5/5/1990,Merthyr Tydfil,1-4,Fisher Athletic,,"Penydarren Park, Merthyr",,tier_5_eufcc_1979-1990.html
+english_tier5,740,2012-08-10,10/8/2012,Hereford United,2-1,Macclesfield Town,,"Edgar Street, Hereford",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,741,2012-08-14,14/8/2012,Tamworth,2-2,Hereford United,,"The Lamb Ground, Tamworth",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,742,2012-08-18,18/8/2012,Alfreton Town,0-3,Hereford United,,"North Street, Alfreton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,743,2012-08-25,25/8/2012,Hereford United,4-2,Ebbsfleet United,,"Edgar Street, Hereford",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,744,2012-08-28,28/8/2012,Newport County AFC,2-0,Hereford United,,"Newport Stadium, Newport",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,745,2012-09-01,1/9/2012,Wrexham,2-0,Newport County AFC,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,746,2012-09-04,4/9/2012,Wrexham,2-0,Hyde,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,747,2012-09-08,8/9/2012,Cambridge United,1-4,Wrexham,,"Abbey Stadium, Cambridge",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,748,2012-09-15,15/9/2012,Luton Town,0-0,Wrexham,,"Kenilworth Road, Luton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,749,2012-09-22,22/9/2012,Wrexham,0-0,Dartford,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,750,2012-09-25,25/9/2012,Wrexham,3-0,Barrow,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,751,2012-09-29,29/9/2012,Nuneaton Town,0-0,Wrexham,,"Liberty Way, Nuneaton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,752,2012-10-06,6/10/2012,Wrexham,2-1,Forest Green Rovers,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,753,2012-10-10,10/10/2012,Stockport County,2-3,Wrexham,,"Edgeley Park, Stockport",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,754,2012-10-13,13/10/2012,Wrexham,2-4,Lincoln City,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,755,2012-10-27,27/10/2012,Lincoln City,3-3,Stockport County,,"Sincil Bank, Lincoln",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,756,2012-11-06,6/11/2012,Lincoln City,3-0,Braintree Town,,"Sincil Bank, Lincoln",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,757,2012-11-10,10/11/2012,Barrow,1-2,Lincoln City,,"Holker Street, Barrow-in-Furness",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,758,2012-11-17,17/11/2012,Lincoln City,3-2,Hereford United,,"Sincil Bank, Lincoln",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,759,2012-12-04,4/12/2012,Lincoln City,0-2,Woking,,"Sincil Bank, Lincoln",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,760,2012-12-08,8/12/2012,Woking,1-0,Stockport County,,"Kingfield Stadium, Woking",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,761,2012-12-26,26/12/2012,Luton Town,3-1,Woking,,"Kenilworth Road, Luton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,762,2013-01-01,1/1/2013,Woking,3-1,Luton Town,,"Kingfield Stadium, Woking",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,763,2013-01-13,13/1/2013,Woking,1-0,Ebbsfleet United,,"Kingfield Stadium, Woking",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,764,2013-02-02,2/2/2013,Woking,2-1,Hyde,,"Kingfield Stadium, Woking",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,765,2013-02-09,9/2/2013,Alfreton Town,0-3,Woking,,"North Street, Alfreton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,766,2013-02-16,16/2/2013,Woking,1-3,Newport County AFC,,"Kingfield Stadium, Woking",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,767,2013-02-23,23/2/2013,Newport County AFC,2-1,AFC Telford United,,"Newport Stadium, Newport",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,768,2013-03-02,2/3/2013,Hyde,0-1,Newport County AFC,,"Ewen Fields, Hyde",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,769,2013-03-05,5/3/2013,Hereford United,2-3,Newport County AFC,,"Edgar Street, Hereford",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,770,2013-03-09,9/3/2013,Ebbsfleet United,1-1,Newport County AFC,,"Stonebridge Road, Northfleet",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,771,2013-03-19,19/3/2013,Newport County AFC,1-2,Kidderminster Harriers,,"Newport Stadium, Newport",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,772,2013-03-23,23/3/2013,Southport,1-3,Kidderminster Harriers,,"Haig Avenue, Southport",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,773,2013-03-26,26/3/2013,Kidderminster Harriers,2-2,Woking,,"Aggborough, Kidderminster",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,774,2013-03-30,30/3/2013,Kidderminster Harriers,2-1,Braintree Town,,"Aggborough, Kidderminster",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,775,2013-04-01,1/4/2013,Luton Town,1-2,Kidderminster Harriers,,"Kenilworth Road, Luton",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,776,2013-04-06,6/4/2013,Kidderminster Harriers,3-0,Lincoln City,,"Aggborough, Kidderminster",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,777,2013-04-13,13/4/2013,Wrexham,1-2,Kidderminster Harriers,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,778,2013-04-20,20/4/2013,Kidderminster Harriers,4-0,Stockport County,,"Aggborough, Kidderminster",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,779,2013-04-23,23/4/2013,Wrexham,2-1,Kidderminster Harriers,,"Racecourse Ground, Wrexham",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,780,2013-04-28,28/4/2013,Kidderminster Harriers,1-3,Wrexham,,"Aggborough, Kidderminster",,eufcc_5th_tier_2000_-_2020.html
+english_tier5,781,2013-05-05,5/5/2013,Newport County AFC,2-0,Wrexham,,"Wembley Stadium, London",,eufcc_5th_tier_2000_-_2020.html

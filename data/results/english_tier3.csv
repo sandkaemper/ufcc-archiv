@@ -1,0 +1,1029 @@
+version,match_no,date,date_raw,home,score,away,competition,venue,extra,source_page
+english_tier3,1,1920-08-28,28/8/1920,Grimsby Town,2-0,Northampton Town,,"Blundell Park, Grimsby",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,2,1920-08-30,30/8/1920,Grimsby Town,2-0,Southend United,,"Blundell Park, Grimsby",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,3,1920-09-04,4/9/1920,Northampton Town,4-1,Grimsby Town,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,4,1920-09-06,6/9/1920,Northampton Town,0-3,Queen's Park Rangers,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,5,1920-09-11,11/9/1920,Queen's Park Rangers,2-0,Reading,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,6,1920-09-18,18/9/1920,Reading,0-0,Queen's Park Rangers,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,7,1920-09-25,25/9/1920,Queen's Park Rangers,4-1,Luton Town,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,8,1920-10-02,2/10/1920,Luton Town,2-1,Queen's Park Rangers,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,9,1920-10-09,9/10/1920,Luton Town,3-1,Grimsby Town,,"Keniworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,10,1920-10-16,16/10/1920,Grimsby Town,0-1,Luton Town,,"Blundell Park, Grimsby",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,11,1920-10-23,23/10/1920,Luton Town,3-2,Brighton & Hove Albion,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,12,1920-10-30,30/10/1920,Brighton & Hove Albion,1-1,Luton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,13,1920-11-06,6/11/1920,Luton Town,2-2,Crystal Palace,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,14,1920-11-13,13/11/1920,Crystal Palace,2-1,Luton Town,,"The Nest, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,15,1920-11-20,20/11/1920,Exeter City,1-1,Crystal Palace,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,16,1920-11-27,27/11/1920,Crystal Palace,2-1,Exeter City,,"The Nest, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,17,1920-12-04,4/12/1920,Swansea Town,0-0,Crystal Palace,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,18,1920-12-11,11/12/1920,Crystal Palace,0-1,Swansea Town,,"The Nest, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,19,1920-12-25,25/12/1920,Bristol Rovers,1-2,Swansea Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,20,1920-12-27,27/12/1920,Swansea Town,2-2,Bristol Rovers,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,21,1921-01-01,1/1/1921,Norwich City,1-1,Swansea Town,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,22,1921-01-15,15/1/1921,Southend United,1-2,Swansea Town,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,23,1921-01-22,22/1/1921,Swansea Town,2-0,Southend United,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,24,1921-02-05,5/2/1921,Brentford,1-2,Swansea Town,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,25,1921-02-12,12/2/1921,Merthyr Town,0-3,Swansea Town,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,26,1921-02-19,19/2/1921,Swansea Town,1-0,Merthyr Town,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,27,1921-02-26,26/2/1921,Plymouth Argyle,1-0,Swansea Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,28,1921-03-05,5/3/1921,Swansea Town,3-0,Plymouth Argyle,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,29,1921-03-12,12/3/1921,Exeter City,1-2,Swansea Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,30,1921-03-19,19/3/1921,Swansea Town,2-1,Exeter City,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,31,1921-03-25,25/3/1921,Swansea Town,2-1,Reading,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,32,1921-03-26,26/3/1921,Swansea Town,0-0,Millwall,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,33,1921-03-28,28/3/1921,Reading,1-3,Swansea Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,34,1921-04-02,2/4/1921,Millwall,0-2,Swansea Town,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,35,1921-04-09,9/4/1921,Newport County,1-1,Swansea Town,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,36,1921-04-16,16/4/1921,Swansea Town,1-2,Newport County,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,37,1921-04-23,23/4/1921,Luton Town,2-2,Newport County,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,38,1921-04-30,30/4/1921,Newport County,2-0,Luton Town,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,39,1921-05-02,2/5/1921,Southampton,0-0,Newport County,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,40,1921-05-07,7/5/1921,Newport County,0-0,Southampton,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,41,1921-08-27,27/8/1921,Reading,1-0,Newport County,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,42,1921-08-29,29/8/1921,Merthyr Town,2-0,Reading,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,43,1921-09-03,3/9/1921,Merthyr Town,2-0,Brentford,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,44,1921-09-07,7/9/1921,Reading,5-0,Merthyr Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,45,1921-09-10,10/9/1921,Reading,0-0,Northampton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,46,1921-09-17,17/9/1921,Northampton Town,2-1,Reading,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,47,1921-09-24,24/9/1921,Bristol Rovers,2-0,Northampton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,48,1921-10-01,1/10/1921,Northampton Town,2-2,Bristol Rovers,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,49,1921-10-08,8/10/1921,Bristol Rovers,1-1,Queen's Park Rangers,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,50,1921-10-15,15/10/1921,Queen's Park Rangers,1-2,Bristol Rovers,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,51,1921-10-22,22/10/1921,Bristol Rovers,2-0,Merthyr Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,52,1921-10-29,29/10/1921,Merthyr Town,0-2,Bristol Rovers,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,53,1921-11-05,5/11/1921,Norwich City,0-1,Bristol Rovers,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,54,1921-11-12,12/11/1921,Bristol Rovers,4-2,Norwich City,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,55,1921-11-19,19/11/1921,Bristol Rovers,2-0,Reading,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,56,1921-12-10,10/12/1921,Southampton,1-0,Bristol Rovers,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,57,1921-12-24,24/12/1921,Southampton,8-0,Northampton Town,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,58,1921-12-26,26/12/1921,Queen's Park Rangers,2-2,Southampton,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,59,1921-12-27,27/12/1921,Southampton,1-1,Queen's Park Rangers,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,60,1921-12-31,31/12/1921,Southampton,0-0,Brentford,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,61,1922-01-14,14/1/1922,Brentford,1-0,Southampton,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,62,1922-01-21,21/1/1922,Brentford,3-1,Plymouth Argyle,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,63,1922-01-28,28/1/1922,Plymouth Argyle,4-1,Brentford,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,64,1922-02-04,4/2/1922,Aberdare Athletic,0-0,Plymouth Argyle,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,65,1922-02-11,11/2/1922,Plymouth Argyle,3-0,Aberdare Athletic,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,66,1922-02-18,18/2/1922,Brighton & Hove Albion,1-1,Plymouth Argyle,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,67,1922-02-25,25/2/1922,Plymouth Argyle,3-1,Brighton & Hove Albion,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,68,1922-03-04,4/3/1922,Watford,0-1,Plymouth Argyle,,"Cassio Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,69,1922-03-11,11/3/1922,Plymouth Argyle,3-0,Watford,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,70,1922-03-18,18/3/1922,Plymouth Argyle,3-0,Charlton Athletic,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,71,1922-03-25,25/3/1922,Charlton Athletic,0-0,Plymouth Argyle,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,72,1922-04-01,1/4/1922,Plymouth Argyle,2-0,Northampton Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,73,1922-04-08,8/4/1922,Northampton Town,1-3,Plymouth Argyle,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,74,1922-04-14,14/4/1922,Millwall,1-1,Plymouth Argyle,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,75,1922-04-15,15/4/1922,Plymouth Argyle,1-0,Southampton,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,76,1922-04-17,17/4/1922,Plymouth Argyle,2-0,Millwall,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,77,1922-04-22,22/4/1922,Southampton,0-0,Plymouth Argyle,,"The Dell, Southampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,78,1922-04-29,29/4/1922,Plymouth Argyle,4-0,Queen's Park Rangers,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,79,1922-05-06,6/5/1922,Queen's Park Rangers,2-0,Plymouth Argyle,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,80,1922-08-26,26/8/1922,Queen's Park Rangers,1-2,Watford,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,81,1922-08-30,30/8/1922,Watford,0-0,Millwall,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,82,1922-09-02,2/9/1922,Watford,0-3,Queen's Park Rangers,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,83,1922-09-04,4/9/1922,Queen's Park Rangers,2-0,Norwich City,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,84,1922-09-09,9/9/1922,Queen's Park Rangers,2-1,Gillingham,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,85,1922-09-11,11/9/1922,Brentford,1-3,Queen's Park Rangers,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,86,1922-09-16,16/9/1922,Gillingham,0-1,Queen's Park Rangers,,"Priestfield Stadium, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,87,1922-09-23,23/9/1922,Queen's Park Rangers,0-0,Brighton & Hove Albion,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,88,1922-09-30,30/9/1922,Brighton & Hove Albion,2-0,Queen's Park Rangers,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,89,1922-10-07,7/10/1922,Brighton & Hove Albion,3-0,Gillingham,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,90,1922-10-14,14/10/1922,Gillingham,2-0,Brighton & Hove Albion,,"Priestfield Stadium, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,91,1922-10-21,21/10/1922,Gillingham,1-4,Watford,,"Priestfield Stadium, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,92,1922-10-28,28/10/1922,Watford,5-2,Gillingham,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,93,1922-11-04,4/11/1922,Watford,1-0,Reading,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,94,1922-11-11,11/11/1922,Reading,1-0,Watford,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,95,1922-11-18,18/11/1922,Brentford,1-1,Reading,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,96,1922-11-25,25/11/1922,Reading,1-0,Brentford,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,97,1922-12-09,9/12/1922,Reading,4-1,Norwich City,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,98,1922-12-16,16/12/1922,Reading,0-0,Northampton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,99,1922-12-23,23/12/1922,Northampton Town,5-0,Reading,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,100,1922-12-25,25/12/1922,Plymouth Argyle,1-0,Northampton Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,101,1922-12-26,26/12/1922,Northampton Town,1-0,Plymouth Argyle,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,102,1922-12-30,30/12/1922,Northampton Town,0-0,Brighton & Hove Albion,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,103,1923-01-06,6/1/1923,Brighton & Hove Albion,1-0,Northampton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,104,1923-01-20,20/1/1923,Brighton & Hove Albion,2-1,Bristol City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,105,1923-01-27,27/1/1923,Bristol City,3-1,Brighton & Hove Albion,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,106,1923-02-10,10/2/1923,Merthyr Town,0-1,Bristol City,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,107,1923-02-14,14/2/1923,Bristol City,3-0,Merthyr Town,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,108,1923-02-17,17/2/1923,Bristol City,1-1,Exeter City,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,109,1923-02-24,24/2/1923,Exeter City,0-0,Bristol City,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,110,1923-03-03,3/3/1923,Bristol City,1-0,Northampton Town,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,111,1923-03-10,10/3/1923,Northampton Town,2-1,Bristol City,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,112,1923-03-17,17/3/1923,Northampton Town,3-0,Portsmouth,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,113,1923-03-24,24/3/1923,Portsmouth,0-0,Northampton Town,,"Fratton Park, Portsmouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,114,1923-03-31,31/3/1923,Northampton Town,2-1,Millwall,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,115,1923-04-02,2/4/1923,Charlton Athletic,2-0,Northampton Town,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,116,1923-04-03,3/4/1923,Northampton Town,0-0,Charlton Athletic,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,117,1923-04-07,7/4/1923,Swansea Town,3-2,Charlton Athletic,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,118,1923-04-14,14/4/1923,Plymouth Argyle,2-0,Swansea Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,119,1923-04-18,18/4/1923,Plymouth Argyle,2-0,Gillingham,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,120,1923-04-21,21/4/1923,Swansea Town,1-1,Plymouth Argyle,,"Vetch Field, Swansea",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,121,1923-04-28,28/4/1923,Plymouth Argyle,1-0,Newport County,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,122,1923-05-02,2/5/1923,Plymouth Argyle,3-0,Brentford,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,123,1923-05-05,5/5/1923,Newport County,1-0,Plymouth Argyle,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,124,1923-08-25,25/8/1923,Newport County,2-0,Exeter City,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,125,1923-08-29,29/8/1923,Portsmouth,5-0,Newport County,,"Fratton Park, Portsmouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,126,1923-09-01,1/9/1923,Portsmouth,2-1,Plymouth Argyle,,"Fratton Park, Portsmouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,127,1923-09-06,6/9/1923,Newport County,2-1,Portsmouth,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,128,1923-09-08,8/9/1923,Newport County,5-0,Southend United,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,129,1923-09-12,12/9/1923,Queen's Park Rangers,0-3,Newport County,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,130,1923-09-15,15/9/1923,Southend United,2-0,Newport County,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,131,1923-09-19,19/9/1923,Southend United,0-1,Portsmouth,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,132,1923-09-22,22/9/1923,Portsmouth,3-0,Luton Town,,"Fratton Park, Portsmouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,133,1923-09-29,29/9/1923,Luton Town,4-1,Portsmouth,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,134,1923-10-06,6/10/1923,Exeter City,2-1,Luton Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,135,1923-10-13,13/10/1923,Luton Town,1-0,Exeter City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,136,1923-10-20,20/10/1923,Aberdare Athletic,0-1,Luton Town,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,137,1923-10-27,27/10/1923,Luton Town,1-0,Aberdare Athletic,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,138,1923-11-03,3/11/1923,Luton Town,0-0,Watford,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,139,1923-11-10,10/11/1923,Watford,0-0,Luton Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,140,1923-11-17,17/11/1923,Millwall,0-1,Luton Town,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,141,1923-11-24,24/11/1923,Luton Town,2-0,Millwall,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,142,1923-12-01,1/12/1923,Luton Town,6-2,Bournemouth & Boscombe Athletic,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,143,1923-12-08,8/12/1923,Bournemouth & Boscombe Athletic,2-3,Luton Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,144,1923-12-15,15/12/1923,Luton Town,2-0,Reading,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,145,1923-12-22,22/12/1923,Reading,0-1,Luton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,146,1923-12-25,25/12/1923,Luton Town,0-0,Brighton & Hove Albion,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,147,1923-12-26,26/12/1923,Brighton & Hove Albion,0-4,Luton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,148,1923-12-29,29/12/1923,Luton Town,4-4,Southend United,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,149,1924-01-05,5/1/1924,Southend United,1-1,Luton Town,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,150,1924-01-19,19/1/1924,Gillingham,0-0,Luton Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,151,1924-01-26,26/1/1924,Luton Town,1-1,Gillingham,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,152,1924-02-02,2/2/1924,Queen's Park Rangers,0-2,Luton Town,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,153,1924-02-09,9/2/1924,Luton Town,2-0,Queen's Park Rangers,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,154,1924-02-16,16/2/1924,Plymouth Argyle,0-0,Luton Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,155,1924-02-23,23/2/1924,Luton Town,0-2,Plymouth Argyle,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,156,1924-03-01,1/3/1924,Plymouth Argyle,2-1,Reading,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,157,1924-03-08,8/3/1924,Reading,1-2,Plymouth Argyle,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,158,1924-03-15,15/3/1924,Bournemouth & Boscombe Athletic,0-0,Plymouth Argyle,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,159,1924-03-22,22/3/1924,Plymouth Argyle,4-0,Bournemouth & Boscombe Athletic,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,160,1924-03-29,29/3/1924,Millwall,1-0,Plymouth Argyle,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,161,1924-04-05,5/4/1924,Plymouth Argyle,1-1,Millwall,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,162,1924-04-12,12/4/1924,Millwall,2-1,Newport County,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,163,1924-04-18,18/4/1924,Millwall,3-1,Exeter City,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,164,1924-04-19,19/4/1924,Newport County,2-1,Millwall,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,165,1924-04-21,21/4/1924,Newport County,4-1,Swansea Town,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,166,1924-04-22,22/4/1924,Newport County,3-2,Brentford,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,167,1924-04-26,26/4/1924,Aberdare Athletic,2-0,Newport County,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,168,1924-05-03,3/5/1924,Newport County,0-0,Aberdare Athletic,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,169,1924-08-30,30/8/1924,Aberdare Athletic,1-2,Bristol City,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,170,1924-09-01,1/9/1924,Bristol City,0-1,Exeter City,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,171,1924-09-06,6/9/1924,Merthyr Town,0-1,Exeter City,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,172,1924-09-08,8/9/1924,Luton Town,1-1,Exeter City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,173,1924-09-10,10/9/1924,Exeter City,0-2,Bristol City,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,174,1924-09-13,13/9/1924,Brentford,1-0,Bristol City,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,175,1924-09-15,15/9/1924,Brentford,2-0,Newport County,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,176,1924-09-20,20/9/1924,Swindon Town,2-0,Brentford,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,177,1924-09-24,24/9/1924,Swindon Town,3-0,Southend United,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,178,1924-09-27,27/9/1924,Millwall,1-2,Swindon Town,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,179,1924-10-04,4/10/1924,Swindon Town,4-1,Luton Town,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,180,1924-10-11,11/10/1924,Gillingham,1-1,Swindon Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,181,1924-10-18,18/10/1924,Swindon Town,4-0,Bournemouth & Boscombe Athletic,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,182,1924-10-25,25/10/1924,Exeter City,1-0,Swindon Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,183,1924-11-01,1/11/1924,Aberdare Athletic,3-1,Exeter City,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,184,1924-11-08,8/11/1924,Bristol Rovers,1-0,Aberdare Athletic,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,185,1924-11-15,15/11/1924,Norwich City,1-1,Bristol Rovers,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,186,1924-11-22,22/11/1924,Bristol Rovers,2-0,Brentford,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,187,1924-12-06,6/12/1924,Bristol Rovers,1-1,Luton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,188,1924-12-20,20/12/1924,Bristol Rovers,1-0,Bournemouth & Boscombe Athletic,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,189,1924-12-25,25/12/1924,Bristol Rovers,1-2,Brighton & Hove Albion,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,190,1924-12-26,26/12/1924,Brighton & Hove Albion,1-0,Bristol Rovers,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,191,1924-12-27,27/12/1924,Brighton & Hove Albion,4-1,Brentford,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,192,1925-01-03,3/1/1925,Millwall,1-1,Brighton & Hove Albion,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,193,1925-01-17,17/1/1925,Brighton & Hove Albion,2-1,Luton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,194,1925-01-24,24/1/1925,Gillingham,2-0,Brighton & Hove Albion,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,195,1925-01-31,31/1/1925,Plymouth Argyle,2-0,Gillingham,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,196,1925-02-07,7/2/1925,Bournemouth & Boscombe Athletic,0-1,Plymouth Argyle,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,197,1925-02-14,14/2/1925,Plymouth Argyle,1-0,Brighton & Hove Albion,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,198,1925-02-21,21/2/1925,Bristol Rovers,1-1,Plymouth Argyle,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,199,1925-02-28,28/2/1925,Plymouth Argyle,0-2,Newport County,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,200,1925-03-07,7/3/1925,Newport County,0-2,Bristol City,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,201,1925-03-14,14/3/1925,Bristol City,5-0,Southend United,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,202,1925-03-21,21/3/1925,Watford,1-0,Bristol City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,203,1925-03-28,28/3/1925,Swindon Town,0-1,Watford,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,204,1925-04-04,4/4/1925,Watford,0-0,Aberdare Athetlic,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,205,1925-04-10,10/4/1925,Watford,3-1,Merthyr Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,206,1925-04-11,11/4/1925,Watford,0-2,Norwich City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,207,1925-04-13,13/4/1925,Norwich City,0-0,Gillingham,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,208,1925-04-14,14/4/1925,Norwich City,0-1,Southend United,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,209,1925-04-18,18/4/1925,Southend United,1-0,Millwall,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,210,1925-04-25,25/4/1925,Luton Town,4-0,Southend United,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,211,1925-08-29,29/8/1925,Merthyr Town,2-1,Luton Town,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,212,1925-09-03,3/9/1925,Merthyr Town,0-0,Gillingham,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,213,1925-09-05,5/9/1925,Queen's Park Rangers,1-1,Merthyr Town,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,214,1925-09-12,12/9/1925,Methyr Town,2-3,Bristol Rovers,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,215,1925-09-16,16/9/1925,Swindon Town,4-2,Bristol Rovers,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,216,1925-09-19,19/9/1925,Swindon Town,0-2,Merthyr Town,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,217,1925-09-26,26/9/1925,Merthyr Town,3-1,Exeter City,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,218,1925-10-03,3/10/1925,Reading,1-1,Merthyr Town,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,219,1925-10-10,10/10/1925,Merthyr Town,0-2,Bournemouth & Boscombe Athletic,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,220,1925-10-17,17/10/1925,Bournemouth & Boscombe Athletic,1-2,Southend United,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,221,1925-10-24,24/10/1925,Southend United,1-2,Charlton Athletic,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,222,1925-10-31,31/10/1925,Charlton Athletic,1-0,Aberdare Athletic,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,223,1925-11-07,7/11/1925,Northampton Town,2-1,Charlton Athletic,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,224,1925-11-14,14/11/1925,Bristol Rovers,1-2,Northampton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,225,1925-11-21,21/11/1925,Northampton Town,2-0,Swindon Town,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,226,1925-12-05,5/12/1925,Northampton Town,0-1,Reading,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,227,1925-12-19,19/12/1925,Brentford,1-0,Reading,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,228,1925-12-25,25/12/1925,Millwall,2-1,Brentford,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,229,1925-12-26,26/12/1925,Brentford,2-0,Millwall,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,230,1925-12-28,28/12/1925,Exeter City,6-1,Brentford,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,231,1926-01-02,2/1/1926,Exeter City,3-2,Reading,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,232,1926-01-16,16/1/1926,Bournemouth & Boscombe Athletic,2-1,Exeter City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,233,1926-01-23,23/1/1926,Reading,5-2,Bournemouth & Boscombe Athletic,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,234,1926-01-30,30/1/1926,Charlton Athletic,1-2,Reading,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,235,1926-02-06,6/2/1926,Reading,1-0,Gillingham,,"Elm Park, Reading",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,236,1926-02-13,13/2/1926,Merthyr Town,5-2,Reading,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,237,1926-02-20,20/2/1926,Bournemouth & Boscombe Athletic,2-1,Merthyr Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,238,1926-02-24,24/2/1926,Bournemouth & Boscombe Athletic,0-3,Brighton & Hove Albion,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,239,1926-02-27,27/2/1926,Brighton & Hove Albion,2-0,Luton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,240,1926-03-06,6/3/1926,Queen's Park Rangers,0-2,Brighton & Hove Albion,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,241,1926-03-10,10/3/1926,Crystal Palace,2-1,Brighton & Hove Albion,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,242,1926-03-13,13/3/1926,Crystal Palace,3-0,Luton Town,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,243,1926-03-20,20/3/1926,Queen's Park Rangers,1-3,Crystal Palace,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,244,1926-03-24,24/3/1926,Bristol Rovers,3-1,Crystal Palace,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,245,1926-03-27,27/3/1926,Northampton Town,2-0,Bristol Rovers,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,246,1926-04-02,2/4/1926,Brighton & Hove Albion,2-2,Northampton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,247,1926-04-03,3/4/1926,Swindon Town,1-2,Northampton Town,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,248,1926-04-06,6/4/1926,Northampton Town,1-2,Brighton & Hove Albion,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,249,1926-04-10,10/4/1926,Brighton & Hove Albion,3-4,Bournemouth & Boscombe Athletic,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,250,1926-04-17,17/4/1926,Bournemouth & Boscombe Athletic,3-0,Aberdare Athletic,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,251,1926-04-21,21/4/1926,Bournemouth & Boscombe Athletic,2-2,Norwich City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,252,1926-04-24,24/4/1926,Bristol City,5-0,Bournemouth & Boscombe Athletic,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,253,1926-05-01,1/5/1926,Charlton Athletic,3-1,Bristol City,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,254,1926-08-28,28/8/1926,Watford,1-0,Charlton Athletic,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,255,1926-09-01,1/9/1926,Watford,1-0,Coventry City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,256,1926-09-04,4/9/1926,Bristol City,5-0,Watford,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,257,1926-09-09,9/9/1926,Newport County,0-0,Bristol City,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,258,1926-09-11,11/9/1926,Crystal Palace,4-2,Bristol City,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,259,1926-09-15,15/9/1926,Watford,1-2,Crystal Palace,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,260,1926-09-18,18/9/1926,Bournemouth & Boscombe Athletic,1-1,Crystal Palace,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,261,1926-09-25,25/9/1926,Crystal Palace,1-1,Plymouth Argyle,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,262,1926-10-02,2/10/1926,Newport County,2-1,Crystal Palace,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,263,1926-10-09,9/10/1926,Coventry City,3-1,Newport County,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,264,1926-10-16,16/10/1926,Coventry City,1-4,Millwall,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,265,1926-10-23,23/10/1926,Millwall,2-1,Queen's Park Rangers,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,266,1926-10-30,30/10/1926,Bristol City,4-1,Millwall,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,267,1926-11-06,6/11/1926,Brentford,3-0,Bristol City,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,268,1926-11-20,20/11/1926,Brentford,0-0,Plymouth Argyle,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,269,1926-12-04,4/12/1926,Brentford,1-4,Aberdare Athetlic,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,270,1926-12-11,11/12/1926,Aberdare Athletic,1-4,Swindon Town,,"Athletic Ground, Aberdare",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,271,1926-12-18,18/12/1926,Swindon Town,6-2,Queen's Park Rangers,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,272,1926-12-25,25/12/1926,Swindon Town,3-2,Merthyr Town,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,273,1926-12-27,27/12/1926,Merthyr Town,1-2,Swindon Town,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,274,1926-12-28,28/12/1926,Coventry City,1-3,Swindon Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,275,1927-01-01,1/1/1927,Exeter City,3-1,Swindon Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,276,1927-01-15,15/1/1927,Merthyr Town,3-3,Exeter City,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,277,1927-01-22,22/1/1927,Exeter City,2-0,Southend United,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,278,1927-01-29,29/1/1927,Luton Town,2-2,Exeter City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,279,1927-02-05,5/2/1927,Exeter City,1-0,Norwich City,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,280,1927-02-09,9/2/1927,Crystal Palace,1-0,Exeter City,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,281,1927-02-12,12/2/1927,Plymouth Argyle,7-1,Crystal Palace,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,282,1927-02-19,19/2/1927,Coventry City,3-3,Plymouth Argyle,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,283,1927-03-05,5/3/1927,Southend United,1-2,Plymouth Argyle,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,284,1927-03-12,12/3/1927,Plymouth Argyle,1-1,Merthyr Town,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,285,1927-03-19,19/3/1927,Swindon Town,1-2,Plymouth Argyle,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,286,1927-03-26,26/3/1927,Plymouth Argyle,3-2,Bristol Rovers,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,287,1927-04-02,2/4/1927,Millwall,1-3,Plymouth Argyle,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,288,1927-04-09,9/4/1927,Plymouth Argyle,2-1,Brentford,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,289,1927-04-15,15/4/1927,Plymouth Argyle,3-1,Charlton Athletic,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,290,1927-04-16,16/4/1927,Northampton Town,2-1,Plymouth Argyle,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,291,1927-04-18,18/4/1927,Southend United,2-0,Northampton Town,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,292,1927-04-19,19/4/1927,Northampton Town,2-1,Southend United,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,293,1927-04-30,30/4/1927,Northampton Town,2-1,Aberdare Athletic,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,294,1927-05-07,7/5/1927,Gillingham,1-2,Northampton Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,295,1927-08-27,27/8/1927,Northampton Town,5-2,Millwall,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,296,1927-08-29,29/8/1927,Brentford,3-0,Northampton Town,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,297,1927-09-03,3/9/1927,Brentford,2-1,Bournemouth & Boscombe Athletic,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,298,1927-09-05,5/9/1927,Northampton Town,3-2,Brentford,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,299,1927-09-10,10/9/1927,Northampton Town,5-0,Exeter City,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,300,1927-09-17,17/9/1927,Torquay United,1-5,Northampton Town,,"Plainmoor, Torquay",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,301,1927-09-24,24/9/1927,Northampton Town,4-2,Norwich City,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,302,1927-10-01,1/10/1927,Gillingham,1-3,Northampton Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,303,1927-10-08,8/10/1927,Southend United,2-0,Northampton Town,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,304,1927-10-15,15/10/1927,Coventry City,6-1,Southend United,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,305,1927-10-22,22/10/1927,Brentford,4-1,Coventry City,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,306,1927-10-29,29/10/1927,Newport County,3-0,Brentford,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,307,1927-11-05,5/11/1927,Bournemouth & Boscombe Athletic,0-0,Newport County,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,308,1927-11-12,12/11/1927,Newport County,1-3,Millwall,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,309,1927-11-19,19/11/1927,Millwall,9-1,Coventry City,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,310,1927-12-03,3/12/1927,Millwall,7-1,Walsall,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,311,1927-12-10,10/12/1927,Plymouth Argyle,3-2,Millwall,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,312,1927-12-17,17/12/1927,Millwall,2-0,Plymouth Argyle,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,313,1927-12-24,24/12/1927,Bristol Rovers,1-6,Millwall,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,314,1927-12-27,27/12/1927,Millwall,2-1,Norwich City,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,315,1927-12-31,31/12/1927,Millwall,3-0,Northampton Town,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,316,1928-01-07,7/1/1928,Southend United,0-1,Millwall,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,317,1928-01-21,21/1/1928,Millwall,6-0,Brightn & Hove Albion,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,318,1928-01-28,28/1/1928,Bournemouth & Boscombe Athletic,5-0,Millwall,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,319,1928-02-04,4/2/1928,Crystal Palace,6-1,Bournemouth & Boscombe Athletic,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,320,1928-02-11,11/2/1928,Brentford,2-1,Crystal Palace,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,321,1928-02-18,18/2/1928,Exeter City,0-1,Brentford,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,322,1928-02-25,25/2/1928,Brentford,1-2,Torquay United,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,323,1928-03-03,3/3/1928,Charlton Athletic,1-0,Torquay United,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,324,1928-03-10,10/3/1928,Exeter City,2-1,Charlton Athletic,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,325,1928-03-17,17/3/1928,Bristol Rovers,1-2,Exeter City,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,326,1928-03-22,22/3/1928,Newport County,1-0,Exeter City,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,327,1928-03-24,24/3/1928,Millwall,5-1,Newport County,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,328,1928-03-31,31/3/1928,Coventry City,0-3,Millwall,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,329,1928-04-06,6/4/1928,Millwall,2-0,Exeter City,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,330,1928-04-07,7/4/1928,Millwall,3-0,Merthyr Town,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,331,1928-04-09,9/4/1928,Exeter City,2-4,Millwall,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,332,1928-04-14,14/4/1928,Walsall,2-5,Millwall,,"Fellows Park, Walsall",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,333,1928-04-21,21/4/1928,Millwall,6-0,Gillingham,,"The Den, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,334,1928-04-25,25/4/1928,Gillingham,0-1,Millwall,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,335,1928-04-30,30/4/1928,Norwich City,2-0,Millwall,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,336,1928-05-03,3/5/1928,Queen's Park Rangers,0-0,Norwich City,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,337,1928-05-05,5/5/1928,Norwich City,0-0,Gillingham,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,338,1928-08-25,25/8/1928,Coventry City,3-0,Norwich City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,339,1928-08-27,27/8/1928,Coventry City,1-1,Watford,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,340,1928-09-01,1/9/1928,Brighton & Hove Albion,0-1,Coventry City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,341,1928-09-05,5/9/1928,Watford,4-2,Coventry City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,342,1928-09-08,8/9/1928,Torquay United,1-0,Watford,,"Plainmoor, Torquay",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,343,1928-09-15,15/9/1928,Walsall,1-0,Torquay United,,"Fellows Park, Walsall",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,344,1928-09-22,22/9/1928,Gillingham,1-4,Walsall,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,345,1928-09-29,29/9/1928,Walsall,1-1,Plymouth Argyle,,"Fellows Park, Walsall",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,346,1928-10-06,6/10/1928,Fulham,5-1,Walsall,,"Craven Cottage, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,347,1928-10-13,13/10/1928,Newport County,3-3,Fulham,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,348,1928-10-20,20/10/1928,Fulham,4-0,Merthyr Town,,"Craven Cottage, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,349,1928-10-27,27/10/1928,Southend United,0-1,Fulham,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,350,1928-11-03,3/11/1928,Fulham,0-0,Exeter City,,"Craven Cottage, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,351,1928-11-10,10/11/1928,Brighton & Hove Albion,2-0,Fulham,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,352,1928-11-17,17/11/1928,Queen's Park Rangers,3-2,Brighton & Hove Albion,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,353,1928-12-01,1/12/1928,Queen's Park Rangers,2-2,Charlton Athletic,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,354,1928-12-08,8/12/1928,Northampton Town,4-2,Queen's Park Rangers,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,355,1928-12-15,15/12/1928,Bristol Rovers,1-2,Northampton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,356,1928-12-22,22/12/1928,Northampton Town,3-0,Watford,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,357,1928-12-25,25/12/1928,Walsall,4-3,Northampton Town,,"Fellows Park, Walsall",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,358,1928-12-26,26/12/1928,Northampton Town,4-2,Walsall,,"County Ground, Northampton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,359,1928-12-29,29/12/1928,Charlton Athletic,3-1,Northampton Town,,"The Valley, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,360,1929-01-05,5/1/1929,Newport County,2-0,Charlton Athletic,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,361,1929-01-12,12/1/1929,Merthyr Town,2-1,Newport County,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,362,1929-01-19,19/1/1929,Merthyr Town,2-2,Brentford,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,363,1929-01-26,26/1/1929,Luton Town,2-0,Merthyr Town,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,364,1929-02-02,2/2/1929,Bournemouth & Boscombe Athletic,2-2,Luton Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,365,1929-02-09,9/2/1929,Luton Town,2-1,Brentford,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,366,1929-02-16,16/2/1929,Bristol Rovers,1-1,Luton Town,,"Eastville, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,367,1929-02-23,23/2/1929,Coventry City,1-1,Luton Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,368,1929-03-02,2/3/1929,Luton Town,2-2,Watford,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,369,1929-03-09,9/3/1929,Walsall,0-0,Luton Town,,"Fellows Park, Walsall",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,370,1929-03-11,11/3/1929,Luton Town,2-2,Plymouth Argyle,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,371,1929-03-16,16/3/1929,Luton Town,5-2,Newport County,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,372,1929-03-23,23/3/1929,Crystal Palace,3-0,Luton Town,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,373,1929-03-29,29/3/1929,Queen's Park Rangers,4-1,Crystal Palace,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,374,1929-03-30,30/3/1929,Brighton & Hove Albion,2-1,Queen's Park Rangers,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,375,1929-04-01,1/4/1929,Bournemouth & Boscombe Athletic,3-2,Brighton & Hove Albion,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,376,1929-04-06,6/4/1929,Crystal Palace,1-3,Bournemouth & Boscombe Athletic,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,377,1929-04-13,13/4/1929,Bournemouth & Boscombe Athletic,2-1,Swindon Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,378,1929-04-20,20/4/1929,Torquay United,4-1,Bournemouth & Boscombe Athletic,,"Plainmoor, Torquay",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,379,1929-04-24,24/4/1929,Swindon Town,1-1,Torquay United,,"County Ground, Swindon",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,380,1929-04-27,27/4/1929,Merthyr Town,3-0,Torquay United,,"Penydarren Park, Merthyr",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,381,1929-05-04,4/5/1929,Gillingham,1-0,Merthyr Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,382,1929-08-31,31/8/1929,Gillingham,2-1,Walsall,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,383,1929-09-04,4/9/1929,Exeter City,3-0,Gillingham,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,384,1929-09-07,7/9/1929,Bournemouth & Boscome Athletic,3-0,Exeter City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,385,1929-09-11,11/9/1929,Bournemouth & Boscombe Athletic,5-0,Fulham,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,386,1929-09-14,14/9/1929,Southend United,4-1,Bournemouth & Boscombe Athletic,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,387,1929-09-16,16/9/1929,Southend United,1-2,Northampton Town,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,388,1929-09-21,21/9/1929,Fulham,1-0,Northampton Town,,"Craven Cottage, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,389,1929-09-28,28/9/1929,Exeter City,2-1,Fulham,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,390,1929-10-05,5/10/1929,Norwich City,3-1,Exeter City,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,391,1929-10-12,12/10/1929,Southend United,1-1,Norwich City,,"The Kursaal, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,392,1929-10-19,19/10/1929,Norwich City,4-2,Bristol Rovers,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,393,1929-10-26,26/10/1929,Brentford,3-0,Norwich City,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,394,1929-11-02,2/11/1929,Crystal Palace,2-1,Brentford,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,395,1929-11-09,9/11/1929,Clapton Orient,2-1,Crystal Palace,,"Millfields Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,396,1929-11-16,16/11/1929,Gillingham,2-0,Clapton Orient,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,397,1929-11-23,23/11/1929,Coventry City,5-0,Gillingham,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,398,1929-12-07,7/12/1929,Coventry City,3-3,Exeter City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,399,1929-12-21,21/12/1929,Coventry City,5-1,Luton Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,400,1929-12-25,25/12/1929,Coventry City,1-0,Plymouth Argyle,,"Highfield Road, Coventry",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,401,1929-12-26,26/12/1929,Plymouth Argyle,3-0,Coventry City,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,402,1929-12-28,28/12/1929,Plymouth Argyle,3-0,Clapton Orient,,"Home Park, Plymouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,403,1930-01-04,4/1/1930,Brentford,3-0,Plymouth Argyle,,"Griffin Park, Brentford",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,404,1930-01-11,11/1/1930,Southend United,2-0,Brentford,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,405,1930-01-18,18/1/1930,Bournemouth & Boscombe Athletic,0-0,Southend United,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,406,1930-01-25,25/1/1930,Newport County,0-0,Southend United,,"Somerton Park, Newport",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,407,1930-02-01,1/2/1930,Queen's Park Rangers,2-5,Southend United,,"Loftus Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,408,1930-02-08,8/2/1930,Southend United,1-2,Fulham,,"The Kursaal, Southend",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,409,1930-02-15,15/2/1930,Fulham,1-1,Luton Town,,"Craven Cottage, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,410,1930-02-22,22/2/1930,Brentford,5-1,Fulham,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,411,1930-03-01,1/3/1930,Norwich City,2-2,Brentford,,"The Nest, Norwich",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,412,1930-03-08,8/3/1930,Brentford,2-0,Crystal Palace,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,413,1930-03-15,15/3/1930,Gillingham,1-3,Brentford,,"Priestfield, Gillingham",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,414,1930-03-22,22/3/1930,Brentford,2-0,Northampton Town,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,415,1930-03-26,26/3/1930,Bournemouth & Boscombe Athletic,1-2,Brentford,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,416,1930-03-29,29/3/1930,Exeter City,0-0,Brentford,,"St James's Park, Exeter",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,417,1930-04-05,5/4/1930,Brentford,2-1,Southend United,,"Griffin Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,418,1930-04-12,12/4/1930,Luton Town,2-1,Brentford,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,419,1930-04-18,18/4/1930,Luton Town,2-2,Crystal Palace,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,420,1930-04-19,19/4/1930,Clapton Orient,6-1,Luton Town,,"Millfields Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,421,1930-04-21,21/4/1930,Clapton Orient,3-0,Bristol Rovers,,"Millfields Road, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,422,1930-04-26,26/4/1930,Bournemouth & Boscombe Athletic,5-1,Clapton Orient,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,423,1930-05-03,3/5/1930,Crystal Palace,1-1,Bournemouth & Boscombe Athletic,,"Selhurst Park, London",,eufcc_3rd_tier_1920_-_1930.html
+english_tier3,424,1930-08-30,30/8/1930,Swindon Town,4-1,Bournemouth & Boscombe Athletic,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,425,1930-09-03,3/9/1930,Swndon Town,4-3,Walsall,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,426,1930-09-06,6/9/1930,Watford,3-0,Swindon Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,427,1930-09-11,11/9/1930,Queen's Park Rangers,2-3,Watford,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,428,1930-09-13,13/9/1930,Bournemouth & Boscombe Athletic,1-1,Watford,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,429,1930-09-17,17/9/1930,Watford,0-4,Queen's Park Rangers,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,430,1930-09-20,20/9/1930,Queen's Park Rangers,3-0,Walsall,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,431,1930-09-27,27/9/1930,Coventry City,2-0,Queen's Park Rangers,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,432,1930-10-04,4/10/1930,Walsall,1-2,Coventry City,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,433,1930-10-11,11/10/1930,Coventry City,0-1,Northampton Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,434,1930-10-18,18/10/1930,Northampton Town,3-0,Walsall,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,435,1930-10-25,25/10/1930,Queen's Park Rangers,0-2,Northampton Town,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,436,1930-11-01,1/11/1930,Northampton Town,3-1,Norwich City,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,437,1930-11-08,8/11/1930,Thames,2-1,Northampton Town,,"West Ham Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,438,1930-11-15,15/11/1930,Brentford,6-1,Thames,,"Griffin Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,439,1930-11-22,22/11/1930,Clapton Orient,3-0,Brentford,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,440,1930-12-06,6/12/1930,Clapton Orient,3-0,Southend United,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,441,1930-12-20,20/12/1930,Clapton Orient,3-1,Bristol Rovers,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,442,1930-12-25,25/12/1930,Norwich City,2-0,Clapton Orient,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,443,1930-12-26,26/12/1930,Clapton Orient,2-0,Norwich City,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,444,1930-12-27,27/12/1930,Clapton Orient,2-5,Walsall,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,445,1931-01-03,3/1/1931,Walsall,6-0,Thames,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,446,1931-01-17,17/1/1931,Norwich City,3-1,Walsall,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,447,1931-01-24,24/1/1931,Coventry City,3-0,Norwich City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,448,1931-01-31,31/1/1931,Queen's Park Rangers,2-0,Coventry City,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,449,1931-02-07,7/2/1931,Fulham,0-2,Queen's Park Rangers,,"Craven Cottage, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,450,1931-02-14,14/2/1931,Queen's Park Rangers,1-2,Swindon Town,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,451,1931-02-21,21/2/1931,Swindon Town,1-1,Southend United,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,452,1931-02-28,28/2/1931,Luton Town,4-0,Swindon Town,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,453,1931-03-07,7/3/1931,Fulham,2-1,Luton Town,,"Craven Cottage, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,454,1931-03-14,14/3/1931,Bristol Rovers,2-1,Fulham,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,455,1931-03-21,21/3/1931,Coventry City,5-1,Bristol Rovers,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,456,1931-03-28,28/3/1931,Newport County,1-1,Coventry City,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,457,1931-04-03,3/4/1931,Watford,4-1,Coventry City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,458,1931-04-04,4/4/1931,Watford,1-2,Northampton Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,459,1931-04-06,6/4/1931,Luton Town,4-0,Northampton Town,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,460,1931-04-07,7/4/1931,Northampton Town,0-0,Luton Town,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,461,1931-04-11,11/4/1931,Luton Town,8-0,Thames,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,462,1931-04-18,18/4/1931,Clapton Orient,3-2,Luton Town,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,463,1931-04-20,20/4/1931,Crystal Palace,3-1,Clapton Orient,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,464,1931-04-25,25/4/1931,Crystal Palace,1-0,Bournemouth & Boscombe Athletic,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,465,1931-05-02,2/5/1931,Crystal Palace,5-0,Torquay United,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,466,1931-08-29,29/8/1931,Crystal Palace,7-0,Torquay United,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,467,1931-08-31,31/8/1931,Clapton Orient,1-3,Crystal Palace,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,468,1931-09-05,5/9/1931,Bristol Rovers,6-1,Crystal Palace,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,469,1931-09-07,7/9/1931,Clapton Orient,1-0,Bristol Rovers,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,470,1931-09-12,12/9/1931,Brighton & Hove Albion,1-1,Clapton Orient,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,471,1931-09-16,16/9/1931,Bristol Rovers,2-1,Clapton Orient,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,472,1931-09-19,19/9/1931,Bristol Rovers,1-1,Mansfield Town,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,473,1931-09-26,26/9/1931,Brighton & Hove Albion,2-0,Bristol Rovers,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,474,1931-09-30,30/9/1931,Exeter City,3-1,Brighton & Hove Albion,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,475,1931-10-03,3/10/1931,Luton Town,6-3,Exeter City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,476,1931-10-10,10/10/1931,Coventry City,3-2,Luton Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,477,1931-10-17,17/10/1931,Coventry City,6-1,Bournemouth & Boscombe Athletic,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,478,1931-10-24,24/10/1931,Queen's Park Rangers,1-1,Coventry City,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,479,1931-10-31,31/10/1931,Coventry City,1-1,Bristol Rovers,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,480,1931-11-07,7/11/1931,Torquay United,3-3,Coventry City,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,481,1931-11-14,14/11/1931,Coventry City,4-2,Clapton Orient,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,482,1931-11-21,21/11/1931,Swindon Town,2-2,Coventry City,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,483,1931-12-05,5/12/1931,Brighton & Hove Albion,4-1,Coventry City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,484,1931-12-19,19/12/1931,Brighton & Hove Albion,3-2,Luton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,485,1931-12-25,25/12/1931,Mansfield Town,3-3,Brighton & Hove Albion,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,486,1931-12-26,26/12/1931,Brighton & Hove Albion,4-0,Mansfield Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,487,1932-01-02,2/1/1932,Norwich City,2-1,Brighton & Hove Albion,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,488,1932-01-09,9/1/1932,Coventry City,3-0,Norwich City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,489,1932-01-16,16/1/1932,Thames,5-2,Coventry City,,"West Ham Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,490,1932-01-18,18/1/1932,Thames,1-2,Watford,,"West Ham Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,491,1932-01-27,27/1/1932,Bristol Rovers,3-2,Watford,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,492,1932-01-30,30/1/1932,Mansfield Town,0-3,Bristol Rovers,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,493,1932-02-06,6/2/1932,Bristol Rovers,0-4,Brighton & Hove Albion,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,494,1932-02-13,13/2/1932,Brighton & Hove Albion,1-0,Queen's Park Rangers,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,495,1932-02-20,20/2/1932,Bournemouth & Boscombe Athletic,1-2,Brighton & Hove Albion,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,496,1932-02-27,27/2/1932,Brighton & Hove Albion,0-0,Northampton Town,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,497,1932-03-05,5/3/1932,Reading,3-1,Brighton & Hove Albion,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,498,1932-03-12,12/3/1932,Mansfield Town,1-7,Reading,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,499,1932-03-19,19/3/1932,Reading,2-1,Watford,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,500,1932-03-25,25/3/1932,Reading,2-0,Exeter City,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,501,1932-03-26,26/3/1932,Crystal Palace,1-1,Reading,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,502,1932-03-28,28/3/1932,Exeter City,4-0,Reading,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,503,1932-04-02,2/4/1932,Exeter City,3-0,Norwich City,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,504,1932-04-09,9/4/1932,Brighton & Hove Albion,1-1,Exeter City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,505,1932-04-16,16/4/1932,Exeter City,3-0,Mansfield Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,506,1932-04-23,23/4/1932,Watford,1-0,Exeter City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,507,1932-04-30,30/4/1932,Coventry City,5-0,Watford,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,508,1932-05-07,7/5/1932,Southend United,4-0,Coventry City,,"The Kursaal, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,509,1932-08-27,27/8/1932,Aldershot,1-2,Southend United,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,510,1932-08-29,29/8/1932,Southend United,2-2,Bristol Rovers,,"The Kursaal, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,511,1932-09-03,3/9/1932,Southend United,0-1,Queen's Park Rangers,,"The Kursaal, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,512,1932-09-07,7/9/1932,Aldershot,2-0,Queen's Park Rangers,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,513,1932-09-10,10/9/1932,Aldershot,3-0,Gillingham,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,514,1932-09-17,17/9/1932,Watford,2-0,Aldershot,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,515,1932-09-24,24/9/1932,Queen's Park Rangers,2-1,Watford,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,516,1932-10-01,1/10/1932,Cardiff City,2-5,Queen's Park Rangers,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,517,1932-10-08,8/10/1932,Queen's Park Rangers,0-3,Reading,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,518,1932-10-15,15/10/1932,Reading,1-1,Southend United,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,519,1932-10-22,22/10/1932,Reading,6-2,Bournemouth & Boscombe Athletic,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,520,1932-10-29,29/10/1932,Newport County,3-3,Reading,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,521,1932-11-05,5/11/1932,Reading,4-1,Luton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,522,1932-11-12,12/11/1932,Exeter City,4-1,Reading,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,523,1932-11-19,19/11/1932,Norwich City,0-0,Exeter City,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,524,1932-12-03,3/12/1932,Bristol Rovers,1-0,Exeter City,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,525,1932-12-17,17/12/1932,Bristol Rovers,2-4,Brentford,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,526,1932-12-24,24/12/1932,Brentford,2-0,Aldershot,,"Griffin Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,527,1932-12-26,26/12/1932,Northampton Town,1-0,Brentford,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,528,1932-12-27,27/12/1932,Brentford,1-0,Northampton Town,,"Griffin Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,529,1932-12-31,31/12/1932,Brentford,2-0,Queen's Park Rangers,,"Griffin Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,530,1933-01-07,7/1/1933,Torquay United,1-1,Brentford,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,531,1933-01-21,21/1/1933,Brentford,0-2,Exeter City,,"Griffin Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,532,1933-01-28,28/1/1933,Exeter City,5-0,Torquay United,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,533,1933-02-04,4/2/1933,Crystal Palace,2-2,Exeter City,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,534,1933-02-11,11/2/1933,Luton Town,4-0,Exeter City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,535,1933-02-22,22/2/1933,Gillingham,2-2,Luton Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,536,1933-03-11,11/3/1933,Cardiff City,3-2,Luton Town,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,537,1933-03-18,18/3/1933,Exeter City,1-0,Cardiff City,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,538,1933-03-25,25/3/1933,Reading,2-2,Exeter City,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,539,1933-04-01,1/4/1933,Exeter City,2-1,Norwich City,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,540,1933-04-08,8/4/1933,Brighton & Hove Albion,2-1,Exeter City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,541,1933-04-14,14/4/1933,Brighton & Hove Albion,1-2,Southend United,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,542,1933-04-15,15/4/1933,Bournemouth & Boscombe Athletic,4-0,Southend United,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,543,1933-04-17,17/4/1933,Bournemouth & Boscombe Athletic,1-2,Newport County,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,544,1933-04-29,29/4/1933,Newport County,1-3,Crystal Palace,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,545,1933-05-06,6/5/1933,Crystal Palace,3-0,Luton Town,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,546,1933-08-26,26/8/1933,Southend United,0-4,Crystal Palace,,"The Kursaal, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,547,1933-08-30,30/8/1933,Bristol Rovers,0-1,Crystal Palace,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,548,1933-09-02,2/9/1933,Crystal Palace,2-1,Coventry City,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,549,1933-09-06,6/9/1933,Crystal Palace,1-2,Bristol Rovers,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,550,1933-09-09,9/9/1933,Coventry City,5-3,Bristol Rovers,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,551,1933-09-16,16/9/1933,Southend United,2-1,Coventry City,,"The Kursaal, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,552,1933-09-23,23/9/1933,Reading,5-0,Southend United,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,553,1933-09-30,30/9/1933,Coventry City,0-0,Reading,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,554,1933-10-07,7/10/1933,Reading,2-0,Brighton & Hove Albion,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,555,1933-10-14,14/10/1933,Reading,6-1,Watford,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,556,1933-10-21,21/10/1933,Aldershot,3-0,Reading,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,557,1933-10-28,28/10/1933,Coventry City,5-1,Aldershot,,"Highfield Road, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,558,1933-11-04,4/11/1933,Luton Town,0-1,Coventry City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,559,1933-11-11,11/11/1933,Coventry City,3-1,Northampton Town,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,560,1933-11-18,18/11/1933,Torquay United,1-3,Coventry City,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,561,1933-12-02,2/12/1933,Newport County,0-0,Coventry City,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,562,1933-12-14,14/12/1933,Coventry City,0-0,Norwich City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,563,1933-12-16,16/12/1933,Bristol City,0-0,Coventry City,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,564,1933-12-23,23/12/1933,Coventry City,3-1,Clapton Orient,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,565,1933-12-25,25/12/1933,Coventry City,4-1,Cardiff City,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,566,1933-12-26,26/12/1933,Cardiff City,3-3,Coventry City,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,567,1933-12-30,30/12/1933,Gllingham,3-7,Coventry City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,568,1934-01-06,6/1/1934,Coventry City,5-1,Crystal Palace,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,569,1934-01-18,18/1/1934,Coventry City,0-1,Queen's Park Rangers,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,570,1934-01-20,20/1/1934,Luton Town,4-2,Queen's Park Rangers,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,571,1934-01-27,27/1/1934,Newport County,1-2,Luton Town,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,572,1934-02-03,3/2/1934,Luton Town,2-3,Norwich City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,573,1934-02-10,10/2/1934,Norwich City,2-0,Northampton Town,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,574,1934-02-17,17/2/1934,Torquay United,1-2,Norwich City,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,575,1934-02-24,24/2/1934,Norwich City,1-0,Queen's Park Rangers,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,576,1934-03-03,3/3/1934,Gillingham,1-2,Norwich City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,577,1934-03-10,10/3/1934,Norwich City,1-1,Exeter City,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,578,1934-03-17,17/3/1934,Cardiff City,0-2,Norwich City,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,579,1934-03-24,24/3/1934,Norwich City,6-1,Bournemouth & Boscombe Athletic,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,580,1934-03-30,30/3/1934,Newport County,0-0,Norwich City,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,581,1934-03-31,31/3/1934,Charlton Athletic,3-3,Norwich City,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,582,1934-04-02,2/4/1934,Norwich City,2-1,Newport County,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,583,1934-04-07,7/4/1934,Norwich City,3-1,Watford,,"The Nest, Norwich",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,584,1934-04-14,14/4/1934,Reading,1-0,Norwich City,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,585,1934-04-18,18/4/1934,Reading,1-1,Bristol City,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,586,1934-04-21,21/4/1934,Bristol City,1-2,Reading,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,587,1934-04-28,28/4/1934,Reading,4-0,Clapton Orient,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,588,1934-05-05,5/5/1934,Swindon Town,3-1,Reading,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,589,1934-08-25,25/8/1934,Swindon Town,3-1,Queen's Park Rangers,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,590,1934-08-29,29/8/1934,Bristol Rovers,2-2,Swindon Town,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,591,1934-09-01,1/9/1934,Torquay United,2-1,Swindon Town,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,592,1934-09-05,5/9/1934,Charlton Athletic,2-1,Torquay United,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,593,1934-09-08,8/9/1934,Luton Town,1-2,Charlton Athletic,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,594,1934-09-15,15/9/1934,Charlton Athletic,3-0,Southend United,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,595,1934-09-22,22/9/1934,Bristol Rovers,0-0,Charlton Athletic,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,596,1934-09-29,29/9/1934,Charlton Athletic,3-1,Millwall,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,597,1934-10-06,6/10/1934,Charlton Athletic,2-2,Crystal Palace,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,598,1934-10-13,13/10/1934,Queen's Park Rangers,0-3,Charlton Athletic,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,599,1934-10-20,20/10/1934,Coventry City,4-0,Charlton Athletic,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,600,1934-10-27,27/10/1934,Bristol Rovers,2-1,Coventry City,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,601,1934-11-03,3/11/1934,Newport County,1-1,Bristol Rovers,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,602,1934-11-10,10/11/1934,Bristol Rovers,5-5,Exeter City,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,603,1934-11-17,17/11/1934,Reading,5-1,Bristol Rovers,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,604,1934-12-01,1/12/1934,Reading,1-0,Luton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,605,1934-12-15,15/12/1934,Reading,6-1,Crystal Palace,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,606,1934-12-22,22/12/1934,Charlton Athletic,3-1,Reading,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,607,1934-12-25,25/12/1934,Charlton Athletic,6-0,Swindon Town,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,608,1934-12-26,26/12/1934,Swindon Town,2-2,Charlton Athletic,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,609,1934-12-29,29/12/1934,Charlton Athletic,3-1,Cardiff City,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,610,1935-01-05,5/1/1935,Brighton & Hove Albion,2-1,Charlton Athletic,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,611,1935-01-16,16/1/1935,Brighton & Hove Albion,3-0,Clapton Orient,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,612,1935-01-19,19/1/1935,Crystal Palace,3-0,Brighton & Hove Albion,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,613,1935-01-26,26/1/1935,Exeter City,0-6,Crystal Palace,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,614,1935-01-30,30/1/1935,Luton Town,2-2,Crystal Palace,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,615,1935-02-02,2/2/1935,Crystal Palace,1-0,Southend United,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,616,1935-02-09,9/2/1935,Bristol Rovers,5-3,Crystal Palace,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,617,1935-02-16,16/2/1935,Queen's Park Rangers,2-0,Bristol Rovers,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,618,1935-02-23,23/2/1935,Charlton Athletic,3-1,Queen's Park Rangers,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,619,1935-03-02,2/3/1935,Charlton Athletic,3-3,Coventry City,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,620,1935-03-09,9/3/1935,Clapton Orient,1-2,Charlton Athletic,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,621,1935-03-16,16/3/1935,Charlton Athletic,1-0,Exeter City,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,622,1935-03-23,23/3/1935,Bristol City,1-4,Charlton Athletic,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,623,1935-03-30,30/3/1935,Charlton Athletic,0-1,Northampton Town,,"The Valley, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,624,1935-04-06,6/4/1935,Northampton Town,1-0,Bristol Rovers,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,625,1935-04-13,13/4/1935,Southend United,2-1,Northampton Town,,"Southend Stadium, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,626,1935-04-19,19/4/1935,Brighton & Hove Albion,2-2,Southend United,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,627,1935-04-20,20/4/1935,Bournemouth & Boscombe Athletic,2-1,Southend United,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,628,1935-04-22,22/4/1935,Bournemouth & Boscombe Athletic,1-1,Bristol City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,629,1935-04-27,27/4/1935,Torquay United,1-2,Bournemouth & Boscombe Athletic,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,630,1935-05-04,4/5/1935,Bournemouth & Boscombe Athletic,0-2,Queen's Park Rangers,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,631,1935-08-31,31/8/1935,Queen's Park Rangers,2-3,Millwall,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,632,1935-09-02,2/9/1935,Milwall,2-2,Coventry City,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,633,1935-09-07,7/9/1935,Millwall,0-0,Watford,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,634,1935-09-09,9/9/1935,Coventry City,5-0,Millwall,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,635,1935-09-14,14/9/1935,Exeter City,1-3,Coventry City,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,636,1935-09-18,18/9/1935,Torquay United,3-3,Coventry City,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,637,1935-09-21,21/9/1935,Coventry City,5-0,Brighton & Hove Albion,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,638,1935-09-28,28/9/1935,Queen's Park Rangers,0-0,Coventry City,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,639,1935-10-05,5/10/1935,Coventry City,2-0,Watford,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,640,1935-10-12,12/10/1935,Bristol City,0-0,Coventry City,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,641,1935-10-19,19/10/1935,Cardiff City,1-0,Coventry City,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,642,1935-10-26,26/10/1935,Swindon Town,2-1,Cardiff City,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,643,1935-11-02,2/11/1935,Gillingham,3-1,Swindon Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,644,1935-11-09,9/11/1935,Brighton & Hove Albion,1-1,Gillingham,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,645,1935-11-16,16/11/1935,Gillingham,1-0,Torquay United,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,646,1935-11-23,23/11/1935,Millwall,4-1,Gillingham,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,647,1935-12-07,7/12/1935,Millwall,0-0,Luton Town,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,648,1935-12-18,18/12/1935,Notts County,0-0,Millwall,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,649,1935-12-21,21/12/1935,Millwall,0-1,Reading,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,650,1935-12-25,25/12/1935,Northampton Town,4-2,Reading,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,651,1935-12-26,26/12/1935,Reading,5-2,Northampton Town,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,652,1935-12-28,28/12/1935,Coventry City,3-1,Reading,,"Highfield Road, Coventry",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,653,1936-01-04,4/1/1936,Newport County,2-1,Coventry City,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,654,1936-01-18,18/1/1936,Cardiff City,2-0,Newport County,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,655,1936-01-25,25/1/1936,Cardiff City,4-0,Gillingham,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,656,1936-02-01,1/2/1936,Bournemouth & Boscombe Athletic,4-4,Cardiff City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,657,1936-02-08,8/2/1936,Cardiff City,2-3,Luton Town,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,658,1936-02-15,15/2/1936,Luton Town,1-2,Gillingham,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,659,1936-02-29,29/2/1936,Gillingham,1-2,Brighton & Hove Albion,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,660,1936-03-07,7/3/1936,Brighton & Hove Albion,1-0,Cardiff City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,661,1936-03-14,14/3/1936,Notts County,1-1,Brighton & Hove Albion,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,662,1936-03-18,18/3/1936,Cardiff City,1-0,Brighton & Hove Albion,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,663,1936-03-21,21/3/1936,Millwall,2-4,Cardiff City,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,664,1936-03-28,28/3/1936,Cardiff City,1-0,Bristol City,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,665,1936-04-04,4/4/1936,Watford,4-0,Cardiff City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,666,1936-04-10,10/4/1936,Watford,1-2,Notts County,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,667,1936-04-11,11/4/1936,Notts County,1-0,Torquay United,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,668,1936-04-13,13/4/1936,Notts County,0-2,Watford,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,669,1936-04-18,18/4/1936,Watford,5-0,Southend United,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,670,1936-04-22,22/4/1936,Bournemouth & Boscombe Athletic,2-2,Watford,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,671,1936-04-25,25/4/1936,Northampton Town,2-0,Watford,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,672,1936-08-29,29/8/1936,Swindon Town,2-0,Northampton Town,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,673,1936-09-02,2/9/1936,Bristol Rovers,2-1,Swindon Town,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,674,1936-09-05,5/9/1936,Bristol Rovers,3-1,Bristol City,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,675,1936-09-12,12/9/1936,Bristol Rovers,2-0,Northampton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,676,1936-09-16,16/9/1936,Bristol Rovers,1-1,Newport County,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,677,1936-09-19,19/9/1936,Bournemouth & Boscombe Athletic,3-0,Bristol Rovers,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,678,1936-09-23,23/9/1936,Watford,4-0,Bournemouth & Boscombe Athletic,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,679,1936-09-26,26/9/1936,Millwall,2-1,Watford,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,680,1936-10-03,3/10/1936,Southend United,0-0,Millwall,,"Southend Stadium, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,681,1936-10-10,10/10/1936,Millwall,7-2,Newport County,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,682,1936-10-17,17/10/1936,Bristol City,2-0,Millwall,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,683,1936-10-24,24/10/1936,Swindon Town,0-1,Bristol City,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,684,1936-10-31,31/10/1936,Bristol City,3-0,Aldershot,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,685,1936-11-07,7/11/1936,Gillingham,5-3,Bristol City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,686,1936-11-14,14/11/1936,Torquay United,0-2,Gillingham,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,687,1936-11-21,21/11/1936,Gillingham,3-0,Notts County,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,688,1936-12-05,5/12/1936,Gillingham,2-2,Walsall,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,689,1936-12-19,19/12/1936,Gillingham,0-0,Cardiff City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,690,1936-12-25,25/12/1936,Gillingham,1-0,Bristol Rovers,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,691,1936-12-26,26/12/1936,Brighton & Hove Albion,4-0,Gillingham,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,692,1936-12-28,28/12/1936,Watford,1-0,Brighton & Hove Albion,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,693,1937-01-02,2/1/1937,Gillingham,2-1,Watford,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,694,1937-01-09,9/1/1937,Southend United,0-2,Gillingham,,"Southend Stadium, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,695,1937-01-16,16/1/1937,Clapton Orient,2-0,Gillingham,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,696,1937-01-23,23/1/1937,Clapton Orient,0-0,Queen's Park Rangers,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,697,1937-01-30,30/1/1937,Bristol City,4-0,Clapton Orient,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,698,1937-02-06,6/2/1937,Walsall,1-5,Bristol City,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,699,1937-02-13,13/2/1937,Bristol City,2-3,Luton Town,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,700,1937-02-20,20/2/1937,Watford,1-3,Luton Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,701,1937-02-27,27/2/1937,Luton Town,2-1,Brighton & Hove Albion,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,702,1937-03-06,6/3/1937,Bournemouth & Boscombe Athletic,2-1,Luton Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,703,1937-03-13,13/3/1937,Cardiff City,2-1,Bouremouth & Boscombe Athletic,,"Ninian Park, Cardiff",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,704,1937-03-20,20/3/1937,Northampton Town,2-0,Cardiff City,,"County Ground, Northampton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,705,1937-03-26,26/3/1937,Gillingham,2-0,Northampton Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,706,1937-03-27,27/3/1937,Notts County,2-0,Gillingham,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,707,1937-03-29,29/3/1937,Cardiff City,0-2,Notts County,,"Ninian Park, Nottingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,708,1937-04-03,3/4/1937,Newport County,2-0,Notts County,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,709,1937-04-10,10/4/1937,Clapton Orient,1-2,Newport County,,"Lea Bridge Stadium, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,710,1937-04-17,17/4/1937,Newport County,1-2,Walsall,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,711,1937-04-24,24/4/1937,Walsall,3-0,Southend United,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,712,1937-04-26,26/4/1937,Walsall,1-2,Newport County,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,713,1937-05-01,1/5/1937,Newport County,2-2,Bristol Rovers,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,714,1937-08-28,28/8/1937,Newport County,2-2,Exeter City,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,715,1937-09-01,1/9/1937,Gillingham,1-0,Newport County,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,716,1937-09-04,4/9/1937,Gillingham,0-0,Watford,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,717,1937-09-09,9/9/1937,Newport County,2-0,Gillingham,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,718,1937-09-11,11/9/1937,Newport County,4-0,Aldershot,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,719,1937-09-13,13/9/1937,Walsall,3-1,Newport County,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,720,1937-09-18,18/9/1937,Walsall,0-3,Queen's Park Rangers,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,721,1937-09-25,25/9/1937,Queen's Park Rangers,1-1,Northampton Town,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,722,1937-10-02,2/10/1937,Bristol Rovers,1-1,Queen's Park Rangers,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,723,1937-10-09,9/10/1937,Queen's Park Rangers,1-1,Mansfield Town,,"Loftus Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,724,1937-10-16,16/10/1937,Reading,1-0,Queen's Park Rangers,,"Elm Park, Reading",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,725,1937-10-23,23/10/1937,Southend United,4-2,Reading,,"Southend Stadium, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,726,1937-10-30,30/10/1937,Crystal Palace,2-1,Southend United,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,727,1937-11-06,6/11/1937,Clapton Orient,0-2,Crystal Palace,,"Brisbane Road, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,728,1937-11-13,13/11/1937,Crystal Palace,4-1,Torquay United,,"Selhurst Park, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,729,1937-11-20,20/11/1937,Mansfield Town,2-0,Crystal Palace,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,730,1937-12-04,4/12/1937,Mansfield Town,1-1,Newport County,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,731,1937-12-18,18/12/1937,Mansfield Town,0-1,Watford,,"Field Mill, Mansfield",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,732,1937-12-25,25/12/1937,Watford,3-0,Newport County,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,733,1937-12-27,27/12/1937,Newport County,0-0,Watford,,"Somerton Park, Newport",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,734,1937-12-28,28/12/1937,Watford,3-0,Torquay United,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,735,1938-01-01,1/1/1938,Bristol Rovers,0-2,Watford,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,736,1938-01-15,15/1/1938,Watford,1-1,Gillingham,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,737,1938-01-19,19/1/1938,Watford,3-1,Southend United,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,738,1938-01-22,22/1/1938,Exeter City,1-2,Watford,,"St James's Park, Exeter",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,739,1938-01-29,29/1/1938,Watford,4-1,Swindon Town,,"Vicarage Road, Watford",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,740,1938-02-05,5/2/1938,Aldershot,1-0,Watford,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,741,1938-02-12,12/2/1938,Gillingham,2-0,Aldershot,,"Priestfield, Gillingham",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,742,1938-02-19,19/2/1938,Millwall,5-0,Gillingham,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,743,1938-02-26,26/2/1938,Southend United,1-2,Millwall,,"Southend Stadium, Southend",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,744,1938-03-05,5/3/1938,Millwall,3-0,Clapton Orient,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,745,1938-03-12,12/3/1938,Torquay United,1-1,Millwall,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,746,1938-03-19,19/3/1938,Milwall,1-0,Mansfield Town,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,747,1938-03-26,26/3/1938,Bristol Rovers,0-2,Millwall,,"Eastville, Bristol",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,748,1938-04-02,2/4/1938,Millwall,3-0,Northampton Town,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,749,1938-04-04,4/4/1938,Millwall,4-0,Aldershot,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,750,1938-04-09,9/4/1938,Walsall,1-1,Millwall,,"Fellows Park, Walsall",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,751,1938-04-15,15/4/1938,Millwall,0-2,Swindon Town,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,752,1938-04-16,16/4/1938,Swindon Town,0-1,Brighton & Hove Albion,,"County Ground, Swindon",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,753,1938-04-18,18/4/1938,Torquay United,0-1,Brighton & Hove Albion,,"Plainmoor, Torquay",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,754,1938-04-23,23/4/1938,Brighton & Hove Albion,2-1,Aldershot,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,755,1938-04-30,30/4/1938,Millwall,2-0,Brighton & Hove Albion,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,756,1938-05-07,7/5/1938,Millwall,5-1,Exeter City,,"The Den, London",,eufcc_3rd_tier_1930_-_1940.html
+english_tier3,757,1948-08-21,21/8/1948,Millwall,1-1,Port Vale,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,758,1948-08-26,26/8/1948,Leyton Orient,2-2,Millwall,,"Brisbane Road, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,759,1948-08-28,28/8/1948,Crystal Palace,1-1,Millwall,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,760,1948-08-30,30/8/1948,Millwall,0-0,Leyton Orient,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,761,1948-09-04,4/9/1948,Aldershot,5-0,Millwall,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,762,1948-09-08,8/9/1948,Exeter City,3-3,Aldershot,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,763,1948-09-11,11/9/1948,Watford,0-1,Aldershot,,"Vicarage Road, Watford",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,764,1948-09-15,15/9/1948,Aldershot,1-2,Exeter City,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,765,1948-09-18,18/9/1948,Exeter City,3-1,Swindon Town,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,766,1948-09-22,22/9/1948,Bournemouth & Boscombe Athletic,1-0,Exeter City,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,767,1948-09-25,25/9/1948,Bournemouth & Boscombe Athletic,0-1,Brighton & Hove Albion,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,768,1948-10-02,2/10/1948,Southend United,0-0,Brighton & Hove Albion,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,769,1948-10-09,9/10/1948,Brighton & Hove Albion,0-0,Watford,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,770,1948-10-16,16/10/1948,Crystal Palace,0-2,Brighton & Hove Albion,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,771,1948-10-23,23/10/1948,Brighton & Hove Albion,3-1,Torquay United,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,772,1948-10-30,30/10/1948,Walsall,0-0,Brighton & Hove Albion,,"Fellows Park, Walsall",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,773,1948-11-06,6/11/1948,Brighton & Hove Albion,3-2,Newport County,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,774,1948-11-13,13/11/1948,Bristol Rovers,0-0,Brighton & Hove Albion,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,775,1948-11-20,20/11/1948,Brighton & Hove Albion,2-0,Reading,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,776,1948-12-04,4/12/1948,Brighton & Hove Albion,3-2,Notts County,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,777,1948-12-18,18/12/1948,Swindon Town,0-0,Brighton & Hove Albion,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,778,1948-12-25,25/12/1948,Exeter City,1-1,Brighton & Hove Albion,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,779,1948-12-27,27/12/1948,Brighton & Hove Albion,2-0,Exeter City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,780,1949-01-01,1/1/1949,Brighton & Hove Albion,3-1,Leyton Orient,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,781,1949-01-15,15/1/1949,Port Vale,3-4,Brighton & Hove Albion,,"Old Recreation Ground, Hanley",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,782,1949-01-22,22/1/1949,Brighton & Hove Albion,1-2,Millwall,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,783,1949-02-05,5/2/1949,Millwall,1-0,Southend United,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,784,1949-02-19,19/2/1949,Northampton Town,4-0,Millwall,,"County Ground, Northampton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,785,1949-02-26,26/2/1949,Aldershot,3-1,Northampton Town,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,786,1949-03-05,5/3/1949,Crystal Palace,2-1,Aldershot,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,787,1949-03-12,12/3/1949,Brighton & Hove Albion,1-1,Crystal Palace,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,788,1949-03-19,19/3/1949,Crystal Palace,4-0,Bristol City,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,789,1949-03-26,26/3/1949,Swindon Town,1-0,Crystal Palace,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,790,1949-04-02,2/4/1949,Ipswich Town,4-2,Swindon Town,,"Portman Road, Ipswich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,791,1949-04-06,6/4/1949,Aldershot,2-0,Ipswich Town,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,792,1949-04-09,9/4/1949,Aldershot,1-3,Torquay United,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,793,1949-04-16,16/4/1949,Torquay United,7-1,Leyton Orient,,"Plainmoor, Torquay",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,794,1949-04-18,18/4/1949,Crystal Palace,0-1,Torquay United,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,795,1949-04-19,19/4/1949,Torquay United,2-0,Crystal Palace,,"Plainmoor, Torquay",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,796,1949-04-23,23/4/1949,Port Vale,3-1,Torquay United,,"Old Recreation Ground, Hanley",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,797,1949-04-30,30/4/1949,Watford,2-1,Port Vale,,"Vicarage Road, Watford",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,798,1949-05-07,7/5/1949,Millwall,2-2,Watford,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,799,1949-08-20,20/8/1949,Leyton Orient,0-0,Watford,,"Brisbane Road, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,800,1949-08-25,25/8/1949,Watford,1-1,Reading,,"Vicarage Road, Watford",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,801,1949-08-28,28/8/1949,Watford,1-2,Exeter City,,"Vicarage Road, Watford",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,802,1949-08-31,31/8/1949,Exeter City,1-2,Bournemouth & Boscombe Athletic,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,803,1949-09-03,3/9/1949,Notts County,2-0,Bournemouth & Boscombe Athletic,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,804,1949-09-08,8/9/1949,Notts County,3-3,Exeter City,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,805,1949-09-10,10/9/1949,Crystal Palace,1-2,Notts County,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,806,1949-09-17,17/9/1949,Notts County,1-0,Watford,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,807,1949-09-24,24/9/1949,Reading,0-1,Notts County,,"Elm Park, Reading",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,808,1949-10-01,1/10/1949,Notts County,7-1,Leyton Orient,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,809,1949-10-08,8/10/1949,Newport County,1-1,Notts County,,"Somerton Park, Newport",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,810,1949-10-15,15/10/1949,Notts County,4-1,Bristol City,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,811,1949-10-22,22/10/1949,Brighton & Hove Albion,2-3,Notts County,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,812,1949-10-29,29/10/1949,Notts County,1-1,Walsall,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,813,1949-11-05,5/11/1949,Millwall,1-3,Notts County,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,814,1949-11-12,12/11/1949,Notts County,3-0,Swindon Town,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,815,1949-11-19,19/11/1949,Torquay United,0-0,Notts County,,"Plainmoor, Torquay",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,816,1949-12-03,3/12/1949,Nottingham Forest,1-2,Notts County,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,817,1949-12-17,17/12/1949,Southend United,2-0,Notts County,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,818,1949-12-26,26/12/1949,Exeter City,1-1,Southend United,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,819,1949-12-27,27/12/1949,Southend United,1-0,Exeter City,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,820,1949-12-31,31/12/1949,Bristol Rovers,1-1,Southend United,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,821,1950-01-14,14/1/1950,Southend United,1-0,Bournemouth & Boscombe Athletic,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,822,1950-01-21,21/1/1950,Crystal Palace,2-1,Southend United,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,823,1950-01-28,28/1/1950,Crystal Palace,1-0,Newport County,,"Somerton Park, Newport",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,824,1950-02-04,4/2/1950,Bristol Rovers,0-0,Crystal Palace,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,825,1950-02-11,11/2/1950,Crystal Palace,6-0,Brighton & Hove Albion,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,826,1950-02-18,18/2/1950,Crystal Palace,1-0,Bournemouth & Boscombe Athletic,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,827,1950-02-25,25/2/1950,Crystal Palace,1-0,Millwall,,"Selhurst Park, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,828,1950-03-04,4/3/1950,Swindon Town,4-2,Crystal Palace,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,829,1950-03-11,11/3/1950,Bournemouth & Boscombe Athletic,1-1,Swindon Town,,"Dean Court, Bournemouth",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,830,1950-03-18,18/3/1950,Swindon Town,1-0,Bristol Rovers,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,831,1950-03-25,25/3/1950,Southend United,2-0,Swindon Town,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,832,1950-03-30,30/3/1950,Newport County,2-1,Southend United,,"Somerton Park, Newport",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,833,1950-04-01,1/4/1950,Newport County,1-1,Reading,,"Somerton Park, Newport",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,834,1950-04-07,7/4/1950,Newport County,4-1,Nottingham Forest,,"Somerton Park, Newport",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,835,1950-04-08,8/4/1950,Watford,0-1,Newport County,,"Vicarage Road, Watford",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,836,1950-04-10,10/4/1950,Nottingham Forest,3-0,Newport County,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,837,1950-04-15,15/4/1950,Southend United,2-1,Nottingham Forest,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,838,1950-04-22,22/4/1950,Southend United,1-2,Northampton Town,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,839,1950-04-27,27/4/1950,Notts County,2-0,Northampton Town,,"Meadow Lane, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,840,1950-04-29,29/4/1950,Northampton Town,5-1,Notts County,,"County Ground, Northampton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,841,1950-05-01,1/5/1950,Bristol Rovers,0-0,Northampton Town,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,842,1950-08-19,19/8/1950,Ipswich Town,1-1,Northampton Town,,"Portman Road, Ipswich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,843,1950-08-23,23/8/1950,Norwich City,0-0,Northampton Town,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,844,1950-08-26,26/8/1950,Port Vale,0-3,Northampton Town,,"Old Recreation Ground, Hanley",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,845,1950-08-31,31/8/1950,Northampton Town,1-2,Norwich City,,"County Ground, Northampton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,846,1950-09-02,2/9/1950,Norwich City,1-1,Torquay United,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,847,1950-09-07,7/9/1950,Walsall,0-1,Norwich City,,"Fellows Park, Walsall",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,848,1950-09-09,9/9/1950,Aldershot,1-1,Norwich City,,"Recreation Ground, Aldershot",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,849,1950-09-13,13/9/1950,Norwich City,1-0,Walsall,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,850,1950-09-16,16/9/1950,Norwich City,2-0,Swindon Town,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,851,1950-09-23,23/9/1950,Colchester United,2-3,Norwich City,,"Layer Road, Colchester",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,852,1950-09-30,30/9/1950,Norwich City,2-0,Bristol Rovers,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,853,1950-10-07,7/10/1950,Norwich City,3-1,Watford,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,854,1950-10-14,14/10/1950,Millwall,1-1,Norwich City,,"The Den, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,855,1950-10-21,21/10/1950,Norwich City,0-0,Bristol City,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,856,1950-10-28,28/10/1950,Gillingham,2-2,Norwich City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,857,1950-11-04,4/11/1950,Norwich City,3-0,Bournemouth & Boscombe Athletic,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,858,1950-11-11,11/11/1950,Exeter City,1-2,Norwich City,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,859,1950-11-18,18/11/1950,Norwich City,3-0,Southend United,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,860,1950-12-02,2/12/1950,Norwich City,1-0,Plymouth Argyle,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,861,1950-12-23,23/12/1950,Norwich City,2-0,Nottingham Forest,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,862,1950-12-26,26/12/1950,Brighton & Hove Albion,1-1,Norwich City,,"Goldstone Ground, Brighton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,863,1950-12-27,27/12/1950,Norwich City,1-1,Brighton & Hove Albion,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,864,1950-12-30,30/12/1950,Torquay United,1-5,Norwich City,,"Plainmoor, Torquay",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,865,1951-01-11,11/1/1951,Leyton Orient,3-1,Norwich City,,"Brisbane Road, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,866,1951-01-13,13/1/1951,Exeter City,0-0,Leyton Orient,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,867,1951-01-20,20/1/1951,Leyton Orient,2-0,Bournemouth & Boscombe Athletic,,"Brisbane Road, London",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,868,1951-02-01,1/2/1951,Norwich City,3-1,Leyton Orient,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,869,1951-02-03,3/2/1951,Norwich City,1-1,Colchester United,,"Carrow Road, Norwich",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,870,1951-02-14,14/2/1951,Reading,3-1,Norwich City,,"Elm Park, Reading",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,871,1951-02-17,17/2/1951,Reading,4-2,Exeter City,,"Elm Park, Reading",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,872,1951-02-24,24/2/1951,Reading,7-1,Aldershot,,"Elm Park, Reading",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,873,1951-03-03,3/3/1951,Swindon Town,1-1,Reading,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,874,1951-03-10,10/3/1951,Reading,3-2,Colchester United,,"Elm Park, Reading",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,875,1951-03-17,17/3/1951,Bristol Rovers,4-0,Reading,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,876,1951-03-24,24/3/1951,Plymouth Argyle,0-0,Bristol Rovers,,"Home Park, Plymouth",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,877,1951-03-26,26/3/1951,Nottingham Forest,2-1,Bristol Rovers,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,878,1951-03-31,31/3/1951,Nottingham Forest,0-0,Bristol City,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,879,1951-04-07,7/4/1951,Gillingham,1-4,Nottingham Forest,,"Priestfield, Gillingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,880,1951-04-10,10/4/1951,Southend United,3-2,Nottingham Forest,,"Southend Stadium, Southend",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,881,1951-04-14,14/4/1951,Northampton Town,1-1,Southend United,,"County Ground, Northampton",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,882,1951-04-18,18/4/1951,Exeter City,1-0,Southend United,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,883,1951-04-21,21/4/1951,Exeter City,0-5,Nottingham Forest,,"St James's Park, Exeter",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,884,1951-04-25,25/4/1951,Nottingham Forest,2-2,Northampton Town,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,885,1951-04-28,28/4/1951,Nottingham Forest,3-0,Southend United,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,886,1951-05-02,2/5/1951,Nottingham Forest,2-1,Newport County,,"City Ground, Nottingham",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,887,1951-05-03,3/5/1951,Bristol Rovers,0-2,Nottingham Forest,,"Eastville, Bristol",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,888,1951-05-05,5/5/1951,Swindon Town,2-3,Nottingham Forest,,"County Ground, Swindon",,eufcc_3rd_tier_1940_-_1960.html
+english_tier3,889,2005-08-06,6/8/2005,Nottingham Forest,2-1,Huddersfield Town,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,890,2005-08-09,9/8/2005,Walsall,3-2,Nottingham Forest,,"Banks's Stadium, Walsall",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,891,2005-08-13,13/8/2005,Walsall,2-2,Southend United,,"Banks's Stadium, Walsall",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,892,2005-08-20,20/8/2005,Hartlepool United,1-1,Walsall,,"Victoria Ground, Hartlepool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,893,2005-08-27,27/8/2005,Walsall,2-5,Swansea City,,"Banks's Stadium, Walsall",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,894,2005-08-29,29/8/2005,Swansea City,3-1,Barnsley,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,895,2005-09-10,10/9/2005,Swansea City,7-1,Bristol City,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,896,2005-09-13,13/9/2005,Milton Keynes Dons,1-3,Swansea City,,"National Hockey Stadium, Milton Keynes",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,897,2005-09-17,17/9/2005,Hartlepool United,2-2,Swansea City,,"Victoria Ground, Hartlepool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,898,2005-09-24,24/9/2005,Swansea City,1-1,Nottingham Forest,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,899,2005-09-27,27/9/2005,AFC Bournemouth,0-1,Swansea City,,"Fitness First Stadium, Bournemouth",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,900,2005-10-01,1/10/2005,Swansea City,3-2,Blackpool,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,901,2005-10-08,8/10/2005,Yeovil Town,1-0,Swansea City,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,902,2005-10-15,15/10/2005,Gillingham,0-0,Yeovil Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,903,2005-10-22,22/10/2005,Yeovil Town,3-0,Nottingham Forest,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,904,2005-10-29,29/10/2005,Colchester United,3-2,Yeovil Town,,"Layer Road, Colchester",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,905,2005-11-12,12/11/2005,Rotherham United,1-2,Colchester United,,"Millmoor, Rotherham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,906,2005-11-19,19/11/2005,Colchester United,3-2,Blackpool,,"Layer Road, Colchester",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,907,2005-11-26,26/11/2005,Colchester United,5-0,Gillingham,,"Layer Road, Colchester",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,908,2005-12-06,6/12/2005,Hartlepool United,0-1,Colchester United,,"Victoria Ground, Hartlepool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,909,2005-12-10,10/12/2005,Swansea City,1-1,Colchester United,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,910,2005-12-17,17/12/2005,Colchester United,2-0,Milton Keynes Dons,,"Layer Road, Colchester",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,911,2005-12-26,26/12/2005,Swindon Town,1-0,Colchester United,,"County Ground, Swindon",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,912,2005-12-28,28/12/2005,Chesterfield,1-1,Swindon Town,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,913,2005-12-31,31/12/2005,Swindon Town,0-0,Swansea City,,"County Ground, Swindon",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,914,2006-01-02,2/1/2006,Hartlepool United,1-1,Swindon Town,,"Victoria Ground, Hartlepool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,915,2006-01-14,14/1/2006,Gillingham,3-0,Swindon Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,916,2006-01-21,21/1/2006,Oldham Athletic,2-0,Gillingham,,"Boundary Park, Oldham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,917,2006-01-28,28/1/2006,Huddersfield Town,3-2,Oldham Athletic,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,918,2006-02-03,3/2/2006,Tranmere Rovers,2-1,Huddersfield Town,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,919,2006-02-11,11/2/2006,Gillingham,1-1,Tranmere Rovers,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,920,2006-02-14,14/2/2006,Tranmere Rovers,0-0,Hartlepool United,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,921,2006-02-18,18/2/2006,Tranmere Rovers,0-1,Barnsley,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,922,2006-02-25,25/2/2006,Barnsley,1-0,Colchester United,,"Oakwell, Barnsley",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,923,2006-02-28,28/2/2006,AFC Bournemouth,0-0,Barnsley,,"Fitness First Stadium, Bournemouth",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,924,2006-03-04,4/3/2006,Barnsley,2-2,Swansea City,,"Oakwell, Barnsley",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,925,2006-03-11,11/3/2006,Brentford,3-1,Barnsley,,"Griffin Park, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,926,2006-03-17,17/3/2006,Swansea City,2-1,Brentford,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,927,2006-03-25,25/3/2006,Gillingham,1-0,Swansea City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,928,2006-04-01,1/4/2006,Milton Keynes Dons,1-2,Gillingham,,"National Hockey Stadium, Milton Keynes",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,929,2006-04-08,8/4/2006,Gillingham,2-0,Huddersfield Town,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,930,2006-04-14,14/4/2006,Southend United,0-1,Gillingham,,"Roots Hall, Southend",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,931,2006-04-17,17/4/2006,Gillingham,2-1,Bradford City,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,932,2006-04-22,22/4/2006,Yeovil Town,4-3,Gillingham,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,933,2006-04-29,29/4/2006,Huddersfield Town,1-2,Yeovil Town,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,934,2006-05-06,6/5/2006,Yeovil Town,0-0,Colchester United,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,935,2006-08-05,5/8/2006,Millwall,1-1,Yeovil Town,,"The New Den, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,936,2006-08-08,8/8/2006,Yeovil Town,0-0,AFC Bournemouth,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,937,2006-08-12,12/8/2006,Yeovil Town,2-1,Carlisle United,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,938,2006-08-19,19/8/2006,Tranmere Rovers,2-1,Yeovil Town,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,939,2006-08-26,26/8/2006,Chesterfield,0-2,Tranmere Rovers,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,940,2006-09-02,2/9/2006,Tranmere Rovers,3-0,Leyton Orient,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,941,2006-09-08,8/9/2006,Tranmere Rovers,1-0,Bristol City,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,942,2006-09-12,12/9/2006,Rotherham United,2-1,Tranmere Rovers,,"Millmoor, Rotherham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,943,2006-09-16,16/9/2006,Rotherham United,0-0,Doncaster Rovers,,"Millmoor, Rotherham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,944,2006-09-23,23/9/2006,Leyton Orient,2-3,Rotherham United,,"Brisbane Road, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,945,2006-09-26,26/9/2006,Oldham Athletic,2-1,Rotherham United,,"Boundary Park, Oldham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,946,2006-09-30,30/9/2006,Bristol City,0-0,Oldham Athletic,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,947,2006-10-06,6/10/2006,Doncaster Rovers,1-1,Oldham Athletic,,"Belle Vue, Doncaster",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,948,2006-10-14,14/10/2006,Oldham Athletic,3-3,Leyton Orient,,"Boundary Park, Oldham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,949,2006-10-21,21/10/2006,Yeovil Town,1-0,Oldham Athletic,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,950,2006-10-28,28/10/2006,Chesterfield,1-1,Yeovil Town,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,951,2006-11-04,4/11/2006,Yeovil Town,2-1,Bristol City,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,952,2006-11-18,18/11/2006,Leyton Orient,0-0,Yeovil Town,,"Brisbane Road, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,953,2006-11-25,25/11/2006,Yeovil Town,0-2,Scunthorpe United,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,954,2006-12-05,5/12/2006,Scunthorpe United,1-1,Tranmere Rovers,,"Glanford Park, Scunthorpe",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,955,2006-12-09,9/12/2006,Carlisle United,0-2,Scunthorpe United,,"Brunton Park, Carlisle",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,956,2006-12-15,15/12/2006,Scunthorpe United,1-3,Blackpool,,"Glanford Park, Scunthorpe",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,957,2006-12-23,23/12/2006,AFC Bournemouth,1-3,Blackpool,,"Fitness First Stadium, Bournemouth",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,958,2006-12-26,26/12/2006,Blackpool,2-1,Carlisle United,,"Bloomfield Road, Blackpool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,959,2006-12-30,30/12/2006,Blackpool,3-1,Doncaster Rovers,,"Bloomfield Road, Blackpool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,960,2007-01-01,1/1/2007,Chesterfield,2-0,Blackpool,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,961,2007-01-13,13/1/2007,Rotherham United,0-0,Chesterfield,,"Millmoor, Rotherham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,962,2007-01-20,20/1/2007,Chesterfield,0-1,Brighton & Hove Albion,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,963,2007-01-27,27/1/2007,Brighton & Hove Albion,0-0,Port Vale,,"Withdean Stadium, Brighton",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,964,2007-02-03,3/2/2007,Brighton & Hove Albion,0-0,Rotherham United,,"Withdean Stadium, Brighton",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,965,2007-02-10,10/2/2007,Brentford,1-0,Brighton & Hove Albion,,"Griffin Park, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,966,2007-02-17,17/2/2007,Huddersfield Town,0-2,Brentford,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,967,2007-02-19,19/2/2007,Brentford,0-1,Northampton Town,,"Griffin Park, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,968,2007-02-24,24/2/2007,Northampton Town,3-0,Rotherham United,,"Sixfields Stadium, Northampton",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,969,2007-03-03,3/3/2007,Bristol City,1-0,Northampton Town,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,970,2007-03-07,7/3/2007,Chesterfield,1-3,Bristol City,,"Recreation Ground, Chesterfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,971,2007-03-10,10/3/2007,Bristol City,1-0,Brentford,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,972,2007-03-13,13/3/2007,Bristol City,2-3,Bradford City,,"Ashton Gate, Bristol",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,973,2007-03-17,17/3/2007,Bradford City,1-2,Northampton Town,,"Valley Parade, Bradford",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,974,2007-03-24,24/3/2007,Swansea City,2-1,Northampton Town,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,975,2007-03-31,31/3/2007,Millwall,2-0,Swansea City,,"The New Den, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,976,2007-04-07,7/4/2007,Millwall,1-0,Nottingham Forest,,"The New Den, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,977,2007-04-09,9/4/2007,Doncaster Rovers,1-2,Millwall,,"Keepmoat Stadium, Doncaster",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,978,2007-04-14,14/4/2007,Millwall,2-2,Tranmere Rovers,,"The New Den, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,979,2007-04-21,21/4/2007,Huddersfield Town,4-2,Millwall,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,980,2007-04-27,27/4/2007,Northampton Town,1-1,Huddersfield Town,,"Sixfields Stadium, Northampton",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,981,2007-05-05,5/5/2007,Huddersfield Town,3-1,Leyton Orient,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,982,2007-08-11,11/8/2007,Huddersfield Town,1-0,Yeovil Town,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,983,2007-08-18,18/8/2007,AFC Bournemouth,0-1,Huddersfield Town,,"Fitness First Stadium, Bournemouth",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,984,2007-08-25,25/8/2007,Huddersfield Town,0-2,Carlisle United,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,985,2007-09-01,1/9/2007,Carlisle United,1-0,Cheltenham Town,,"Brunton Park, Carlisle",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,986,2007-09-08,8/9/2007,Carlisle United,0-1,Tranmere Rovers,,"Brunton Park, Carlisle",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,987,2007-09-14,14/9/2007,Tranmere Rovers,2-1,Luton Town,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,988,2007-09-22,22/9/2007,Cheltenham Town,1-1,Tranmere Rovers,,"Whaddon Road, Cheltenham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,989,2007-09-29,29/9/2007,Tranmere Rovers,2-2,Northampton Town,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,990,2007-10-02,2/10/2007,Tranmere Rovers,1-1,Crewe Alexandra,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,991,2007-10-06,6/10/2007,Southend United,1-2,Tranmere Rovers,,"Roots Hall, Southend",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,992,2007-10-12,12/10/2007,Tranmere Rovers,0-0,Walsall,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,993,2007-10-20,20/10/2007,Swindon Town,1-0,Tranmere Rovers,,"County Ground, Swindon",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,994,2007-10-27,27/10/2007,Port Vale,2-1,Swindon Town,,"Vale Park, Burslem",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,995,2007-11-03,3/11/2007,Huddersfield Town,3-1,Port Vale,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,996,2007-11-06,6/11/2007,Huddersfield Town,2-0,Hartlepool United,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,997,2007-11-16,16/11/2007,Swansea City,1-0,Huddersfield Town,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,998,2007-11-24,24/11/2007,Tranmere Rovers,0-1,Swansea City,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,999,2007-11-27,27/11/2007,Swansea City,1-0,Hartlepool United,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1000,2007-12-04,4/12/2007,Swansea City,3-0,Northampton Town,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1001,2007-12-15,15/12/2007,Swansea City,3-0,Southend United,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1002,2007-12-26,26/12/2007,Swansea City,4-1,Cheltenham Town,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1003,2007-12-29,29/12/2007,Swansea City,3-2,Leeds United,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1004,2008-01-01,1/1/2008,Swindon Town,1-1,Swansea City,,"Country Ground, Swindon",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1005,2008-01-12,12/1/2008,Luton Town,1-3,Swansea City,,"Kenilworth Road, Luton",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1006,2008-01-19,19/1/2008,Swansea City,2-0,Port Vale,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1007,2008-01-22,22/1/2008,Swansea City,2-1,Crewe Alexandra,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1008,2008-01-25,25/1/2008,Doncaster Rovers,0-4,Swansea City,,"Keepmoat Stadium, Doncaster",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1009,2008-01-29,29/1/2008,Nottingham Forest,0-0,Swansea City,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1010,2008-02-02,2/2/2008,Swansea City,2-1,Oldham Athletic,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1011,2008-02-09,9/2/2008,Crewe Alexandra,2-2,Swansea City,,"Gresty Road, Crewe",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1012,2008-02-12,12/2/2008,Swansea City,1-0,Walsall,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1013,2008-02-16,16/2/2008,Port Vale,0-2,Swansea City,,"Vale Park, Burslem",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1014,2008-02-22,22/2/2008,Swansea City,1-0,Luton Town,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1015,2008-03-01,1/3/2008,Huddersfield Town,0-1,Swansea City,,"Galpharm Stadium, Huddersfield",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1016,2008-03-07,7/3/2008,Swansea City,1-2,Millwall,,"Liberty Stadium, Swansea",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1017,2008-03-11,11/3/2008,Yeovil Town,0-1,Millwall,,"Huish Park, Yeovil",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1018,2008-03-15,15/3/2008,Millwall,0-1,Leyton Orient,,"The New Den, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1019,2008-03-22,22/3/2008,Leyton Orient,0-3,Carlisle United,,"Brisbane Road, London",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1020,2008-03-24,24/3/2008,Carlisle United,2-0,Northampton Town,,"Brunton Park, Carlisle",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1021,2008-03-29,29/3/2008,Gillingham,0-0,Carlisle United,,"Priestfield, Gillingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1022,2008-04-01,1/4/2008,Carlisle United,0-2,Nottingham Forest,,"Brunton Park, Carlisle",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1023,2008-04-05,5/4/2008,Nottingham Forest,3-1,Cheltenham Town,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1024,2008-04-08,8/4/2008,Nottingham Forest,1-1,Bristol Rovers,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1025,2008-04-12,12/4/2008,Tranmere Rovers,0-2,Nottingham Forest,,"Prenton Park, Birkenhead",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1026,2008-04-19,19/4/2008,Nottingham Forest,1-0,Luton Town,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1027,2008-04-26,26/4/2008,Hartlepool United,0-1,Nottingham Forest,,"Victoria Ground, Hartlepool",,eufcc_3rd_tier_1960_-_2016.html
+english_tier3,1028,2008-05-03,3/5/2008,Nottingham Forest,3-2,Yeovil Town,,"City Ground, Nottingham",,eufcc_3rd_tier_1960_-_2016.html

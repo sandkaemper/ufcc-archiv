@@ -1,0 +1,89 @@
+{
+  "source": "https://www.stevesfootballstats.uk/unofficial_football_club_championship_ufcc.html",
+  "pages": 88,
+  "current_champions": [
+    {
+      "section": "Full World Club competition version",
+      "champion": "Paris Saint-Germain FC"
+    },
+    {
+      "section": "Full English competition version (#EUFCC)",
+      "champion": "Position"
+    },
+    {
+      "section": "Full Scottish competition version (#SUC)",
+      "champion": "East Kilbride"
+    },
+    {
+      "section": "World Cup Version",
+      "champion": "Spain"
+    },
+    {
+      "section": "Unofficial Football World Champion (#UFWC)",
+      "champion": "Belgium"
+    }
+  ],
+  "versions": {
+    "english": {
+      "matches": 5373,
+      "last_match_no": 6039,
+      "last_match_date": "2026-12-13",
+      "last_match": "Arsenal 4-1 AFC Bournemouth"
+    },
+    "english_tier1": {
+      "matches": 3841,
+      "last_match_no": 3835,
+      "last_match_date": "2000-05-14",
+      "last_match": "Sheffield Wednesday 4-0 Leicester City"
+    },
+    "english_tier2": {
+      "matches": 1484,
+      "last_match_no": 1477,
+      "last_match_date": "2026-12-12",
+      "last_match": "Stoke City 1-0 West Bromwich Albion"
+    },
+    "english_tier3": {
+      "matches": 1028,
+      "last_match_no": 1028,
+      "last_match_date": "2008-05-03",
+      "last_match": "Nottingham Forest 3-2 Yeovil Town"
+    },
+    "english_tier4": {
+      "matches": 502,
+      "last_match_no": 481,
+      "last_match_date": "1982-05-15",
+      "last_match": "Darlington 0-2 Sheffield United"
+    },
+    "english_tier5": {
+      "matches": 481,
+      "last_match_no": 781,
+      "last_match_date": "2013-05-05",
+      "last_match": "Newport County AFC 2-0 Wrexham"
+    },
+    "scottish": {
+      "matches": 6064,
+      "last_match_no": 6031,
+      "last_match_date": "2026-12-15",
+      "last_match": "Cove Rangers 1-2 East Kilbride"
+    },
+    "wartime": {
+      "matches": 250,
+      "last_match_no": 2176,
+      "last_match_date": "1947-01-18",
+      "last_match": "Brentford 4-1 Wolverhampton Wanderers"
+    },
+    "world_club": {
+      "matches": 5385,
+      "last_match_no": 5460,
+      "last_match_date": "2026-12-16",
+      "last_match": "Paris Saint-Germain FC 2-0 Mamelodi Sundowns FC"
+    },
+    "world_cup": {
+      "matches": 212,
+      "last_match_no": 212,
+      "last_match_date": "2026-07-19",
+      "last_match": "Spain 1-0 (aet) Argentina"
+    }
+  },
+  "data_changed_at": "2026-12-17T09:28:08+00:00"
+}

@@ -1,0 +1,213 @@
+version,match_no,date,date_raw,home,score,away,competition,venue,extra,source_page
+world_cup,1,1930-07-13,13/7/1930,France,4-1,Mexico,Finals Group 1,"Estadio Pocitos, Montevideo",,world_cup_ufc_results.html
+world_cup,2,1930-07-15,15/7/1930,Argentina,1-0,France,Finals Group 1,"Estadio Parque Central, Montevideo",,world_cup_ufc_results.html
+world_cup,3,1930-07-19,19/7/1930,Argentina,6-3,Mexico,Finals Group 1,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,4,1930-07-22,22/7/1930,Argentina,3-1,Chile,Finals Group 1,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,5,1930-07-26,26/7/1930,Argentina,6-1,United States of America,Finals semi-final,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,6,1930-07-30,30/7/1930,Uruguay,4-2,Argentina,Finals final,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,7,1950-07-02,2/7/1950,Uruguay,8-0,Bolivia,Finals Group 4,"Estadio Independencia, Belo Horizonte",,world_cup_ufc_results.html
+world_cup,8,1950-07-09,9/7/1950,Uruguay,2-2,Spain,Finals final group,"Estadio do Pacaembu, Sao Paulo",,world_cup_ufc_results.html
+world_cup,9,1950-07-13,13/7/1950,Uruguay,3-2,Sweden,Finals final group,"Estadio do Pacaembu, Sao Paulo",,world_cup_ufc_results.html
+world_cup,10,1950-07-16,16/7/1950,Uruguay,2-1,Brazil,Finals final group,"Estadio de Maracana, Rio de Janeiro",,world_cup_ufc_results.html
+world_cup,11,1954-06-16,16/6/1954,Uruguay,2-0,Czechoslovakia,Finals Group 3,"Wankdorf Stadium, Bern",,world_cup_ufc_results.html
+world_cup,12,1954-06-19,19/6/1954,Uruguay,7-0,Scotland,Finals Group 3,"St Jakob Stadium, Basel",,world_cup_ufc_results.html
+world_cup,13,1954-06-26,26/6/1954,Uruguay,4-2,England,Finals quarter-final,"St Jakob Stadium, Basel",,world_cup_ufc_results.html
+world_cup,14,1954-06-30,30/6/1954,Hungary,4-2 (aet),Uruguay,Finals semi-final,"Stade Olympique de la Pontaise, Lausanne",,world_cup_ufc_results.html
+world_cup,15,1954-07-04,4/7/1954,West Germany,3-2,Hungary,Finals final,"Wankdorf Stadium, Bern",,world_cup_ufc_results.html
+world_cup,16,1958-06-08,8/6/1958,West Germany,3-1,Argentina,Finals Group 1,"Malmo Stadium, Malmo",,world_cup_ufc_results.html
+world_cup,17,1958-06-11,11/6/1958,West Germany,2-2,Czechoslovakia,Finals Group 1,"Olympiastadion, Helsingborg",,world_cup_ufc_results.html
+world_cup,18,1958-06-15,15/6/1958,West Germany,2-2,Northern Ireland,Finals Group 1,"Orjans Vall, Halmstad",,world_cup_ufc_results.html
+world_cup,19,1958-06-19,19/6/1958,West Germany,1-0,Yugoslavia,Finals quarter-final,"Malmo Stadium, Malmo",,world_cup_ufc_results.html
+world_cup,20,1958-06-24,24/6/1958,Sweden,3-1,West Germany,Finals semi-final,"Ullevi, Gothenburg",,world_cup_ufc_results.html
+world_cup,21,1958-06-29,29/6/1958,Brazil,5-2,Sweden,Finals final,"Rasunda Stadium, Solna",,world_cup_ufc_results.html
+world_cup,22,1962-06-30,30/6/1962,Brazil,2-0,Mexico,Finals Group 3,"Estadio Sausalito, Vina del Mar",,world_cup_ufc_results.html
+world_cup,23,1962-06-02,2/6/1962,Brazil,0-0,Czechoslovakia,Finals Group 3,"Estadio Sausalito, Vina del Mar",,world_cup_ufc_results.html
+world_cup,24,1962-06-06,6/6/1962,Brazil,2-1,Spain,Finals Group 3,"Estadio Sausalito, Vina del Mar",,world_cup_ufc_results.html
+world_cup,25,1962-06-10,10/6/1962,Brazil,3-1,England,Finals quarter-final,"Estadio Sausalito, Vina del Mar",,world_cup_ufc_results.html
+world_cup,26,1962-06-13,13/6/1962,Brazil,4-2,Chile,Finals semi-final,"Estadio Nacional, Santiago",,world_cup_ufc_results.html
+world_cup,27,1962-06-17,17/6/1962,Brazil,3-1,Czechoslovakia,Finals final,"Estadio Nacional, Santiago",,world_cup_ufc_results.html
+world_cup,28,1966-07-12,12/7/1966,Brazil,2-0,Bulgaria,Finals Group 3,"Goodison Park, Liverpool",,world_cup_ufc_results.html
+world_cup,29,1966-07-15,15/7/1966,Hungary,3-1,Brazil,Finals Group 3,"Goodison Park, Liverpool",,world_cup_ufc_results.html
+world_cup,30,1966-07-20,20/7/1966,Hungary,3-1,Bulgaria,Finals Group 3,"Old Trafford, Manchester",,world_cup_ufc_results.html
+world_cup,31,1966-07-23,23/7/1966,USSR,2-1,Hungary,Finals quarter-final,"Roker Park, Sunderland",,world_cup_ufc_results.html
+world_cup,32,1966-07-25,25/7/1966,West Germany,2-1,USSR,Finals semi-final,"Goodison Park, Liverpool",,world_cup_ufc_results.html
+world_cup,33,1966-07-30,30/7/1966,England,4-2 (aet),West Germany,Finals final,"Wembley Stadium, London",,world_cup_ufc_results.html
+world_cup,34,1970-06-02,2/6/1970,England,1-0,Romania,Finals Group 3,"Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,35,1970-06-07,7/6/1970,Brazil,1-0,England,Finals Group 3,"Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,36,1970-06-10,10/6/1970,Brazil,3-2,Romania,Finals Group 3,"Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,37,1970-06-14,14/6/1970,Brazil,4-2,Peru,Finals quarter-final,"Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,38,1970-06-17,17/6/1970,Brazil,3-1,Uruguay,Finals semi-final,"Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,39,1970-06-21,21/6/1970,Brazil,4-1,Italy,Finals final,"Estadio Azteca, Mexico City",,world_cup_ufc_results.html
+world_cup,40,1974-06-13,13/6/1974,Brazil,0-0,Yugoslavia,Finals Group 2,"Waldstadion, Frankfurt",,world_cup_ufc_results.html
+world_cup,41,1974-06-18,18/6/1974,Brazil,0-0,Scotland,Finals Group 2,"Waldstadion, Frankfurt",,world_cup_ufc_results.html
+world_cup,42,1974-06-22,22/6/1974,Brazil,3-0,Zaire,Finals Group 2,"Parkstadion, Gelsenkirchen",,world_cup_ufc_results.html
+world_cup,43,1974-06-26,26/6/1974,Brazil,1-0,East Germany,Finals 2nd stage Group A,"Niedersachsenstadion, Hanover",,world_cup_ufc_results.html
+world_cup,44,1974-06-30,30/6/1974,Brazil,2-1,Argentina,Finals 2nd stage Group A,"Niedersachsenstadion, Hanover",,world_cup_ufc_results.html
+world_cup,45,1974-07-03,3/7/1974,The Netherlands,2-0,Brazil,Finals 2nd stage Group A,"Westfalenstadion, Dortmund",,world_cup_ufc_results.html
+world_cup,46,1974-07-07,7/7/1974,West Germany,2-1,The Netherlands,Finals final,"Olympiastadion, Munich",,world_cup_ufc_results.html
+world_cup,47,1978-06-01,1/6/1978,West Germany,0-0,Poland,Finals Group 2,"Estadio Monumental, Buenos Aires",,world_cup_ufc_results.html
+world_cup,48,1978-06-06,6/6/1978,West Germany,6-0,Mexico,Finals Group 2,"Estadio Chateau Carreras, Cordoba",,world_cup_ufc_results.html
+world_cup,49,1978-06-10,10/6/1978,West Germany,0-0,Tunisia,Finals Group 2,"Estadio Olimpico Chateau Carreras, Cordoba",,world_cup_ufc_results.html
+world_cup,50,1978-06-14,14/6/1978,West Germany,0-0,Italy,Finals 2nd stage Group A,"Estadio Monumental, Buenos Aires",,world_cup_ufc_results.html
+world_cup,51,1978-06-18,18/6/1978,West Germany,2-2,The Netherlands,Finals 2nd stage Group A,"Estadio Chateau Carreras, Cordoba",,world_cup_ufc_results.html
+world_cup,52,1978-06-21,21/6/1978,Austria,3-2,West Germany,Finals 2nd stage Group A,"Estadio Chateau Carreras, Cordoba",,world_cup_ufc_results.html
+world_cup,53,1980-09-24,24/9/1980,Finland,0-2,Austria,Qualifier UEFA Group 1,"Helsingin Olympiastadion, Helsinki",,world_cup_ufc_results.html
+world_cup,54,1980-11-15,15/11/1980,Austria,5-0,Albania,Qualifier UEFA Group 1,"Praterstadion, Vienna",,world_cup_ufc_results.html
+world_cup,55,1980-12-06,6/12/1980,Albania,0-1,Austria,Qualifier UEFA Group 1,"Stadiumi Kombetar Qemai Stafa, Tirana",,world_cup_ufc_results.html
+world_cup,56,1981-04-29,29/4/1981,West Germany,2-0,Austria,Qualifier UEFA Group 1,"Volksparkstadion, Hamburg",,world_cup_ufc_results.html
+world_cup,57,1981-05-24,24/5/1981,Finland,0-4,West Germany,Qualifier UEFA Group 1,"Keskusurheilukentta, Lahti",,world_cup_ufc_results.html
+world_cup,58,1981-09-23,23/9/1981,West Germany,7-1,Finland,Qualifier UEFA Group 1,"Ruhrstadion, Bochum",,world_cup_ufc_results.html
+world_cup,59,1981-10-14,14/10/1981,Austria,1-3,West Germany,Qualifier UEFA Group 1,"Praterstadion, Vienna",,world_cup_ufc_results.html
+world_cup,60,1981-11-18,18/11/1981,West Germany,8-0,Albania,Qualifier UEFA Group 1,"Westfalenstadion, Dortmund",,world_cup_ufc_results.html
+world_cup,61,1981-11-22,22/11/1981,West Germany,4-0,Bulgaria,Qualifier UEFA Group 1,"Rheinstadion, Dusseldorf",,world_cup_ufc_results.html
+world_cup,62,1982-06-16,16/6/1982,Algeria,2-1,West Germany,Finals Group 2,"El Molinon, Gijon",,world_cup_ufc_results.html
+world_cup,63,1982-06-21,21/6/1982,Austria,2-0,Algeria,Finals Group 2,"Estadio Carlos Tartiere, Oviedo",,world_cup_ufc_results.html
+world_cup,64,1982-06-25,25/6/1982,West Germany,1-0,Austria,Finals Group 2,"El Molinon, Gijon",,world_cup_ufc_results.html
+world_cup,65,1982-06-29,29/6/1982,West Germany,0-0,England,Finals 2nd stage Group B,"Santiago Bernabeu, Madrid",,world_cup_ufc_results.html
+world_cup,66,1982-07-02,2/7/1982,West Germany,2-0,Spain,Finals 2nd stage Group B,"Santiago Bernabeu, Madrid",,world_cup_ufc_results.html
+world_cup,67,1982-07-08,8/7/1982,West Germany (won 5-4 on pens.),3-3 (aet),France,Finals semi-final,"Ramon Sanchez Pizjuan Stadium, Seville",,world_cup_ufc_results.html
+world_cup,68,1982-07-11,11/7/1982,Italy,3-1,West Germany,Finals final,"Santiago Bernabeu, Madrid",,world_cup_ufc_results.html
+world_cup,69,1986-05-31,31/5/1986,Bulgaria,1-1,Italy,Finals Group A,"Estadio Azteca, Mexico City",,world_cup_ufc_results.html
+world_cup,70,1986-06-05,5/6/1986,Italy,1-1,Argentina,Finals Group A,"Estadio Cuauhtemoc, Puebla",,world_cup_ufc_results.html
+world_cup,71,1986-06-10,10/6/1986,South Korea,2-3,Italy,Finals Group A,"Estadio Cuauhtemoc, Puebla",,world_cup_ufc_results.html
+world_cup,72,1986-06-17,17/6/1986,Italy,0-2,France,Finals round of 16,"Estadio Olimpico Universitario, Mexico City",,world_cup_ufc_results.html
+world_cup,73,1986-06-21,21/6/1986,Brazil,1-1 (aet),France (won 5-4 on pens.),Finals quarter-final,"Estadio Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,74,1986-06-25,25/6/1986,France,0-2,West Germany,Finals semi-final,"Estadio Jalisca, Guadalajara",,world_cup_ufc_results.html
+world_cup,75,1986-06-29,29/6/1986,Argentina,3-2,West Germany,Finals final,"Estadio Azteca, Mexico City",,world_cup_ufc_results.html
+world_cup,76,1990-06-08,8/6/1990,Cameroon,1-0,Argentina,Finals Group B,"San Siro, Milan",,world_cup_ufc_results.html
+world_cup,77,1990-06-14,14/6/1990,Cameroon,2-1,Romania,Finals Group B,"Stadio San Nicola, Bari",,world_cup_ufc_results.html
+world_cup,78,1990-06-18,18/6/1990,Cameroon,0-4,USSR,Finals Group B,"Stadio San Nicola, Bari",,world_cup_ufc_results.html
+world_cup,79,1992-10-14,14/10/1992,Russia,1-0,Iceland,Qualifier UEFA Group 5,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,80,1992-10-28,28/10/1992,Russia,2-0,Luxembourg,Qualifier UEFA Group 5,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,81,1993-04-14,14/4/1993,Luxembourg,0-4,Russia,Qualifier UEFA Group 5,"Municipal, Luxembourg",,world_cup_ufc_results.html
+world_cup,82,1993-04-28,28/4/1993,Russia,3-0,Hungary,Qualifier UEFA Group 5,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,83,1993-05-23,23/5/1993,Russia,1-1,Greece,Qualifier UEFA Group 5,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,84,1993-06-02,2/6/1993,Iceland,1-1,Russia,Qualifier UEFA Group 5,"Laugardalsvollur, Reykjavik",,world_cup_ufc_results.html
+world_cup,85,1993-09-08,8/9/1993,Hungary,1-3,Russia,Qualifier UEFA Group 5,"Ulloi uti Stadion, Budapest",,world_cup_ufc_results.html
+world_cup,86,1993-11-17,17/11/1993,Greece,1-0,Russia,Qualifier UEFA Group 5,"Olympic Stadium, Athens",,world_cup_ufc_results.html
+world_cup,87,1994-06-21,21/6/1994,Argentina,4-0,Greece,Finals Group D,"Foxboro Stadium, Foxborough",,world_cup_ufc_results.html
+world_cup,88,1994-06-25,25/6/1994,Argentina,2-1,Nigeria,Finals Group D,"Foxboro Stadium, Foxborough",,world_cup_ufc_results.html
+world_cup,89,1994-06-30,30/6/1994,Bulgaria,2-0,Argentina,Finals Group D,"Cotton Bowl, Dallas",,world_cup_ufc_results.html
+world_cup,90,1994-07-05,5/7/1994,Bulgaria (win 3-1 on pens.),1-1 (aet),Mexico,Finals group of 16,"Giants Stadium, East Rutherford",,world_cup_ufc_results.html
+world_cup,91,1994-07-10,10/7/1994,Bulgaria,2-1,Germany,Finals quarter-final,"Giants Stadium, East Rutherford",,world_cup_ufc_results.html
+world_cup,92,1994-07-13,13/7/1994,Bulgaria,1-2,Italy,Finals semi-final,"Giants Stadium, East Rutherford",,world_cup_ufc_results.html
+world_cup,93,1994-07-17,17/7/1994,Brazil (win 3-2 on pens.),0-0 (aet),Italy,Finals final,"Rose Bowl, Pasadena",,world_cup_ufc_results.html
+world_cup,94,1998-06-10,10/6/1998,Brazil,2-1,Scotland,Finals Group A,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,95,1998-06-16,16/6/1998,Brazil,3-0,Morocco,Finals Group A,"Stade de la Beaujoire, Nantes",,world_cup_ufc_results.html
+world_cup,96,1998-06-23,23/6/1998,Brazil,1-2,Norway,Finals Group A,"Stade Velodrome, Marseille",,world_cup_ufc_results.html
+world_cup,97,1998-06-27,27/6/1998,Italy,1-0,Norway,Finals group of 16,"Stade Velodrome, Marseille",,world_cup_ufc_results.html
+world_cup,98,1998-07-03,3/7/1998,Italy,0-0 (aet),France (win 4-3 on pens.),Finals quarter-final,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,99,1998-07-08,8/7/1998,France,2-1,Croatia,Finals semi-final,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,100,1998-07-12,12/7/1998,Brazil,0-3,France,Finals final,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,101,2002-05-31,31/5/2002,France,0-1,Senegal,Finals Group A,"Seoul World Cup Stadium, Seoul",,world_cup_ufc_results.html
+world_cup,102,2002-06-06,6/6/2002,Senegal,1-1,Denmark,Finals Group A,"Daegu World Cup Stadium, Daegu",,world_cup_ufc_results.html
+world_cup,103,2002-06-11,11/6/2002,Senegal,3-3,Uruguay,Finals Group A,"Suwon World Cup Stadium, Suwon",,world_cup_ufc_results.html
+world_cup,104,2002-06-16,16/6/2002,Sweden,1-2 (aet),Senegal,Finals group of 16,"Big Eye Stadium, Oita",,world_cup_ufc_results.html
+world_cup,105,2002-06-22,22/6/2002,Turkey,1-0,Senegal,Finals quarter-final,"Nagai Stadium, Osaka",,world_cup_ufc_results.html
+world_cup,106,2002-06-26,26/6/2002,Brazil,1-0,Turkey,Finals semi-final,"Saitama Stadium, Saitama",,world_cup_ufc_results.html
+world_cup,107,2002-06-30,30/6/2002,Germany,0-2,Brazil,Finals final,"International Stadium Yokohoma, Yokohoma",,world_cup_ufc_results.html
+world_cup,108,2003-09-07,7/9/2003,Colombia,1-2,Brazil,Qualifier CONMEBOL Round 1,"Estadio Metropolitano Roberto Melendez, Barranquilla",,world_cup_ufc_results.html
+world_cup,109,2003-09-10,10/9/2003,Brazil,1-0,Ecuador,Qualifier CONMEBOL Round 2,"Vivaldao, Manaus",,world_cup_ufc_results.html
+world_cup,110,2003-11-16,16/11/2003,Peru,1-1,Brazil,Qualifier CONMEBOL Round 3,"Estadio Monumental ""U"", Lima",,world_cup_ufc_results.html
+world_cup,111,2003-11-19,19/11/2003,Brazil,3-3,Uruguay,Qualifier CONMEBOL Round 4,"Pinheirao, Curitiba",,world_cup_ufc_results.html
+world_cup,112,2004-03-31,31/3/2004,Paraguay,0-0,Brazil,Qualifier CONMEBOL Round 5,"Estadio Defensores del Chaco, Asuncion",,world_cup_ufc_results.html
+world_cup,113,2004-06-02,2/6/2004,Brazil,3-1,Argentina,Qualifier CONMEBOL Round 6,"Mineirao, Belo Horizonte",,world_cup_ufc_results.html
+world_cup,114,2004-06-06,6/6/2004,Chile,1-1,Brazil,Qualifier CONMEBOL Round 7,"Estadio Nacional, Santiago",,world_cup_ufc_results.html
+world_cup,115,2004-09-05,5/9/2004,Brazil,3-1,Bolivia,Qualifier CONMEBOL Round 8,"Estadio do Morumbi, Sao Paulo",,world_cup_ufc_results.html
+world_cup,116,2004-10-09,9/10/2004,Venezuela,2-5,Brazil,Qualifier CONMEBOL Round 9,"Estadio Jose Pachencho Romero, Maracaibo",,world_cup_ufc_results.html
+world_cup,117,2004-10-13,13/10/2004,Brazil,0-0,Colombia,Qualifier CONMEBOL Round 10,"Estadio Rei Pele, Maceoi",,world_cup_ufc_results.html
+world_cup,118,2004-11-17,17/11/2004,Ecuador,1-0,Brazil,Qualifier CONMEBOL Round 11,"Estadio Olimpico Atahualpa, Quito",,world_cup_ufc_results.html
+world_cup,119,2005-03-27,27/3/2005,Ecuador,5-2,Paraguay,Qualifier CONMEBOL Round 12,"Estadio Olimpico Atahualpa, Quito",,world_cup_ufc_results.html
+world_cup,120,2005-03-30,30/3/2005,Peru,2-2,Ecuador,Qualifier CONMEBOL Round 13,"Estadio Nacional, Lima",,world_cup_ufc_results.html
+world_cup,121,2005-06-04,4/6/2005,Ecuador,2-0,Peru,Qualifier CONMEBOL Round 14,"Estadio Olimpico Atahualpa, Quito",,world_cup_ufc_results.html
+world_cup,122,2005-06-08,8/6/2005,Colombia,3-0,Ecuador,Qualifier CONMEBOL Round 15,"Estadio Metropolitano Roberto Melendez, Barranquilla",,world_cup_ufc_results.html
+world_cup,123,2005-09-04,4/9/2005,Uruguay,3-2,Colombia,Qualifier CONMEBOL Round 16,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,124,2005-10-08,8/10/2005,Ecuador,0-0,Uruguay,Qualifier CONMEBOL Round 17,"Estadio Olimpico Atahualpa, Quito",,world_cup_ufc_results.html
+world_cup,125,2005-10-12,12/10/2005,Uruguay,1-0,Argentina,Qualifier CONMEBOL Round 18,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,126,2005-11-12,12/11/2005,Uruguay,1-0,Australia,Qualifier CONMEBOL / OFC play-off 1st leg,"Estadio Centenario, Montevideo",,world_cup_ufc_results.html
+world_cup,127,2005-11-16,16/11/2005,Australia,1-0,Uruguay,Qualifier CONMEBOL / OFC play-off 2nd leg,"Telstra Stadium, Sydney",,world_cup_ufc_results.html
+world_cup,128,2006-06-12,12/6/2006,Australia,3-1,Japan,Finals Group F,"Fritz-Walter-Stadion, Kaiserslautern",,world_cup_ufc_results.html
+world_cup,129,2006-06-18,18/6/2006,Brazil,2-0,Australia,Finals Group F,"Allianz Arena, Munich",,world_cup_ufc_results.html
+world_cup,130,2006-06-22,22/6/2006,Japan,1-4,Brazil,Finals Group F,"Westfalenstadion, Dortmund",,world_cup_ufc_results.html
+world_cup,131,2006-06-27,27/6/2006,Brazil,3-0,Ghana,Finals round of 16,"Westfalenstadion, Dortmund",,world_cup_ufc_results.html
+world_cup,132,2006-07-01,1/7/2006,Brazil,0-1,France,Finals quarter-final,"Waldstadion, Frankfurt",,world_cup_ufc_results.html
+world_cup,133,2006-07-05,5/7/2006,Portugal,0-1,France,Finals semi-final,"Allianz Arena, Munich",,world_cup_ufc_results.html
+world_cup,134,2006-07-09,9/7/2006,Italy (won 5-3 on pens.),1-1 (aet),France,Finals final,"Olympiastadion, Berlin",,world_cup_ufc_results.html
+world_cup,135,2008-09-06,6/9/2008,Cyprus,1-2,Italy,Qualifier UEFA Group 8,"Antonis Papadopoulos Stadium, Larnaca",,world_cup_ufc_results.html
+world_cup,136,2008-09-10,10/9/2008,Italy,2-0,Georgia,Qualifier UEFA Group 8,"Stadio Friuli, Udine",,world_cup_ufc_results.html
+world_cup,137,2008-10-11,11/10/2008,Bulgaria,0-0,Italy,Qualifier UEFA Group 8,"Vasil Levski National Stadium, Sofia",,world_cup_ufc_results.html
+world_cup,138,2008-10-15,15/10/2008,Italy,2-1,Montenegro,Qualifier UEFA Group 8,"Via del Mare, Lecce",,world_cup_ufc_results.html
+world_cup,139,2009-03-28,28/3/2009,Montenegro,0-2,Italy,Qualifier UEFA Group 8,"Pod Goricom, Podgorica",,world_cup_ufc_results.html
+world_cup,140,2009-04-01,1/4/2009,Italy,1-1,Republic of Ireland,Qualifier UEFA Group 8,"Stadio San Nicola, Bari",,world_cup_ufc_results.html
+world_cup,141,2009-09-05,5/9/2009,Georgia,0-2,Italy,Qualifier UEFA Group 8,"Boris Paichadze Stadium, Tblisi",,world_cup_ufc_results.html
+world_cup,142,2009-09-09,9/9/2009,Italy,2-0,Bulgaria,Qualifier UEFA Group 8,"Stadio Olimpico, Turin",,world_cup_ufc_results.html
+world_cup,143,2009-10-10,10/10/2009,Republic of Ireland,2-2,Italy,Qualifier UEFA Group 8,"Croke Park, Dublin",,world_cup_ufc_results.html
+world_cup,144,2009-10-14,14/10/2009,Italy,3-2,Cyprus,Qualifier UEFA Group 8,"Stadio Ennio Tardini, Parma",,world_cup_ufc_results.html
+world_cup,145,2010-06-14,14/6/2010,Italy,1-1,Paraguay,Finals Group F,"Cape Town Stadium, Cape Town",,world_cup_ufc_results.html
+world_cup,146,2010-06-20,20/6/2010,Italy,1-1,New Zealand,Finals Group F,"Mbomela Stadium, Nelspruit",,world_cup_ufc_results.html
+world_cup,147,2010-06-24,24/6/2010,Slovakia,3-2,Italy,Finals Group F,"Ellis Park Stadium, Johannesburg",,world_cup_ufc_results.html
+world_cup,148,2010-06-28,28/6/2010,The Netherlands,2-1,Slovakia,Finals round of 16,"Moses Mabhida Stadium, Durban",,world_cup_ufc_results.html
+world_cup,149,2010-07-02,2/7/2010,The Netherlands,1-0,Brazil,Finals quarter-final,"Nelson Mandela Bay Stadium, Port Elizabeth",,world_cup_ufc_results.html
+world_cup,150,2010-07-06,6/7/2010,Uruguay,2-3,The Netherlands,Finals semi-final,"Cape Town Stadium, Cape Town",,world_cup_ufc_results.html
+world_cup,151,2010-07-11,11/7/2010,The Netherlands,0-1 (aet),Spain,Finals final,"Soccer City, Johannesburg",,world_cup_ufc_results.html
+world_cup,152,2012-09-11,11/9/2012,Georgia,0-1,Spain,Qualifier UEFA Group I,"Dinamo Arena, Tblisi",,world_cup_ufc_results.html
+world_cup,153,2012-10-12,12/10/2012,Belarus,0-4,Spain,Qualifier UEFA Group I,"Dynama Stadium, Minsk",,world_cup_ufc_results.html
+world_cup,154,2012-10-16,16/10/2012,Spain,1-1,France,Qualifier UEFA Group I,"Vicente Calderon, Madrid",,world_cup_ufc_results.html
+world_cup,155,2013-03-23,23/3/2013,Spain,1-1,Finland,Qualifier UEFA Group I,"El Molinon, Gijon",,world_cup_ufc_results.html
+world_cup,156,2013-03-26,26/3/2013,France,0-1,Spain,Qualifier UEFA Group I,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,157,2013-09-06,6/9/2013,Finland,0-2,Spain,Qualifier UEFA Group I,"Olympiastadion, Helsinki",,world_cup_ufc_results.html
+world_cup,158,2013-10-11,11/10/2013,Spain,2-1,Belarus,Qualifier UEFA Group I,"Iberostar, Palma",,world_cup_ufc_results.html
+world_cup,159,2013-10-15,15/10/2013,Spain,2-0,Georgia,Qualifier UEFA Group I,"Carlos Belmonte, Albacete",,world_cup_ufc_results.html
+world_cup,160,2014-06-13,13/6/2014,Spain,1-5,The Netherlands,Finals Group B,"Itaipava Arena Fonte Nova, Salvador",,world_cup_ufc_results.html
+world_cup,161,2014-06-18,18/6/2014,Australia,2-3,The Netherlands,Finals Group B,"Estadio Beira-Rio, Porto Alegre",,world_cup_ufc_results.html
+world_cup,162,2014-06-23,23/6/2014,The Netherlands,2-0,Chile,Finals Group B,"Arena de Sao Paulo, Sao Paulo",,world_cup_ufc_results.html
+world_cup,163,2014-06-29,29/6/2014,The Netherlands,2-1,Mexico,Finals round of 16,"Estadio Castelao, Fortaleza",,world_cup_ufc_results.html
+world_cup,164,2014-07-05,5/7/2014,The Netherlands (won 4-3 on pens.),0-0 (aet),Costa Rica,Finals quarter-final,"Itaipava Arena Fonte Nova, Salvador",,world_cup_ufc_results.html
+world_cup,165,2014-07-09,9/7/2014,The Netherlands,0-0 (aet),Argentina (won 2-4 on pens.),Finals semi-final,"Arena Corinthians, Sao Paulo",,world_cup_ufc_results.html
+world_cup,166,2014-07-13,13/7/2014,Germany,1-0 (aet),Argentina,Finals final,"Maracana Stadium, Rio de Janeiro",,world_cup_ufc_results.html
+world_cup,167,2016-09-04,4/9/2016,Norway,0-3,Germany,Qualifier UEFA Group C,"Ullevaal Stadion, Oslo",,world_cup_ufc_results.html
+world_cup,168,2016-10-08,8/10/2016,Germany,3-0,Czech Republic,Qualifier UEFA Group C,"Volksparkstadion, Hamburg",,world_cup_ufc_results.html
+world_cup,169,2016-10-11,11/10/2016,Germany,2-0,Northern Ireland,Qualifier UEFA Group C,"Niedersachsenstadion, Hanover",,world_cup_ufc_results.html
+world_cup,170,2016-11-11,11/11/2016,San Marino,0-8,Germany,Qualifier UEFA Group C,"San Marino Stadium, Serravalle",,world_cup_ufc_results.html
+world_cup,171,2017-03-26,26/3/2017,Azerbaijan,1-4,Germany,Qualifier UEFA Group C,"Tofiq Bahramov Republic Stadium, Baku",,world_cup_ufc_results.html
+world_cup,172,2017-06-10,10/6/2017,Germany,7-0,San Marino,Qualifier UEFA Group C,"Stadion Nurnberg, Nuremburg",,world_cup_ufc_results.html
+world_cup,173,2017-09-01,1/9/2017,Czech Republic,1-2,Germany,Qualifier UEFA Group C,"Eden Arena, Prague",,world_cup_ufc_results.html
+world_cup,174,2017-09-04,4/9/2017,Germany,6-0,Norway,Qualifier UEFA Group C,"Mercedes-Benz Arena, Stuttgart",,world_cup_ufc_results.html
+world_cup,175,2017-10-05,5/10/2017,Northern Ireland,1-3,Germany,Qualifier UEFA Group C,"Windsor Park, Belfast",,world_cup_ufc_results.html
+world_cup,176,2017-10-08,8/10/2017,Germany,5-1,Azerbaijan,Qualifier UEFA Group C,"Fritz-Walter-Stadion, Kaiserslautern",,world_cup_ufc_results.html
+world_cup,177,2018-06-17,17/6/2018,Germany,0-1,Mexico,Finals Group F,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,178,2018-06-23,23/6/2018,South Korea,1-2,Mexico,Finals Group F,"Rostov Arena, Rostov-on-Don",,world_cup_ufc_results.html
+world_cup,179,2018-06-27,27/6/2018,Mexico,0-3,Sweden,Finals Group F,"Central Stadium, Yekaterinburg",,world_cup_ufc_results.html
+world_cup,180,2018-07-03,3/7/2018,Sweden,1-0,Switzerland,Finals group of 16,"Krestovsky Stadium, Saint Petersburg",,world_cup_ufc_results.html
+world_cup,181,2018-07-07,7/7/2018,Sweden,0-2,England,Finals quarter-final,"Cosmos Arena, Samara",,world_cup_ufc_results.html
+world_cup,182,2018-07-11,11/7/2018,Croatia,2-1 (aet),England,Finals semi-final,"Krestovsky Stadium, Saint Petersburg",,world_cup_ufc_results.html
+world_cup,183,2018-07-15,15/7/2018,France,4-2,Croatia,Finals final,"Luzhniki Stadium, Moscow",,world_cup_ufc_results.html
+world_cup,184,2021-03-24,24/3/2021,France,1-1,Ukraine,Qualifier UEFA Group D,"Stade de France, Saint-Denis",,world_cup_ufc_results.html
+world_cup,185,2021-03-28,28/3/2021,Kazakhstan,0-2,France,Qualifier UEFA Group D,"Astana Arena, Nur-Sattan",,world_cup_ufc_results.html
+world_cup,186,2021-03-31,31/3/2021,Bosnia & Herzegovina,0-1,France,Qualifier UEFA Group D,"Stadion Grbavica, Sarajevo",,world_cup_ufc_results.html
+world_cup,187,2021-09-01,1/9/2021,France,1-1,Bosnia & Herzegovina,Qualifier UEFA Group D,"Stade de la Meinau, Strasbourg",,world_cup_ufc_results.html
+world_cup,188,2021-09-04,4/9/2021,Ukraine,1-1,France,Qualifier UEFA Group D,"NSK Olimpiyskiy, Kyiv",,world_cup_ufc_results.html
+world_cup,189,2021-09-07,7/9/2021,France,2-0,Finland,Qualifier UEFA Group D,"Parc Olympique Lyonnais, Lyon",,world_cup_ufc_results.html
+world_cup,190,2021-11-13,13/11/2021,France,8-0,Kazakhstan,Qualifier UEFA Group D,"Parc des Princes, Paris",,world_cup_ufc_results.html
+world_cup,191,2021-11-16,16/11/2021,Finland,0-2,France,Qualifier UEFA Group D,"Helsinki Olympic Stadium, Helsinki",,world_cup_ufc_results.html
+world_cup,192,2022-11-22,22/11/2022,France,4-1,Australia,Finals Group D,"Al Janoub Stadium, Al Wakrah",,world_cup_ufc_results.html
+world_cup,193,2022-11-26,26/11/2022,France,2-1,Denmark,Finals Group D,"Stadium 974, Doha",,world_cup_ufc_results.html
+world_cup,194,2022-11-30,30/11/2022,Tunisia,1-0,France,Finals Group D,"Education City Stadium, Al Rayyan",,world_cup_ufc_results.html
+world_cup,195,2023-11-17,17/11/2023,Tunisia,4-0,Sao Tome and Principe,Qualifier CAF Group H,"Hammadi Agrebi Stadium, Tunis",,world_cup_ufc_results.html
+world_cup,196,2023-11-21,21/11/2023,Malawi,0-1,Tunisia,Qualifier CAF Group H,"Bingu National Stadium, Lilongwe",,world_cup_ufc_results.html
+world_cup,197,2024-06-05,5/6/2024,Tunisia,1-0,Equitorial Guinea,Qualifier CAF Group H,"Hammadi Agrebi Stadium, Tunis",,world_cup_ufc_results.html
+world_cup,198,2024-06-09,9/6/2024,Namibia,0-0,Tunisia,Qualifier CAF Group H,"Orlando Stadium, Johannesburg",,world_cup_ufc_results.html
+world_cup,199,2025-03-19,19/3/2025,Liberia,0-1,Tunisia,Qualifier CAF Group H,"Samuel Kanyon Doe Stadium, Monrovia",,world_cup_ufc_results.html
+world_cup,200,2025-03-24,24/3/2025,Tunisia,2-0,Malawi,Qualifier CAF Group H,"Stade Olympique Hammadi-Agrebi, Tunis",,world_cup_ufc_results.html
+world_cup,201,2025-09-04,4/9/2025,Tunisia,3-0,Liberia,Qualifer CAF Group H,"Stade Olympique Hammadi-Agrebi, Tunis",,world_cup_ufc_results.html
+world_cup,202,2025-09-08,8/9/2025,Equatorial Guinea,0-1,Tunisia,Qualifier CAF Group H,"Estadio de Malabo, Malabo",,world_cup_ufc_results.html
+world_cup,203,2025-10-10,10/10/2025,Sao Tome and Principe,0-6,Tunisia,Qualifier CAF Group H,"Stade Olympique Hammadi-Agrebi, Tunis",,world_cup_ufc_results.html
+world_cup,204,2025-10-13,13/10/2025,Tunisia,3-0,Namibia,Qualifier CAF Group H,"Stade Olympique Hammadi-Agrebi, Tunis",,world_cup_ufc_results.html
+world_cup,205,2026-06-15,15/6/2026,Sweden,5-1,Tunisia,Finals Group F,"Estadio BBVA Bancomer, Guadeloupe",,world_cup_ufc_results.html
+world_cup,206,2026-06-20,20/6/2026,The Netherlands,5-1,Sweden,Finals Group F,"Dallas Stadium, Arlington, Texas, USA",,world_cup_ufc_results.html
+world_cup,207,2026-06-26,26/6/2026,The Netherlands,3-1,Tunisia,Finals Group F,"Kansas City Stadium, Missouri, USA",,world_cup_ufc_results.html
+world_cup,208,2026-06-30,30/6/2026,The Netherlands,1-1 (aet),Morocco (won 3-2 on pens.),Finals round of 32,"Estadio Monterrey, Guadalupe, Mexico",,world_cup_ufc_results.html
+world_cup,209,2026-07-04,4/7/2026,Canada,0-3,Morocco,Finals round of 16,"Houston Stadium, Houston, USA",,world_cup_ufc_results.html
+world_cup,210,2026-07-10,10/7/2026,France,2-0,Morocco,Finals quarter-final,"Boston Stadium, Foxborough, Massachusetts, USA",,world_cup_ufc_results.html
+world_cup,211,2026-07-14,14/7/2026,France,0-2,Spain,Finals semi-final,"Dallas Stadium, Arlington, Texas, USA",,world_cup_ufc_results.html
+world_cup,212,2026-07-19,19/7/2026,Spain,1-0 (aet),Argentina,Finals final,"New York New Jersey Stadium, East Rutherford, USA",,world_cup_ufc_results.html

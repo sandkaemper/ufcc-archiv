@@ -1,0 +1,503 @@
+version,match_no,date,date_raw,home,score,away,competition,venue,extra,source_page
+english_tier4,1,1958-08-23,23/8/1958,Crystal Palace,6-2,Crewe Alexandra,,"Selhurst Park, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,2,1958-08-27,27/8/1958,Crystal Palace,3-3,Chester,,"Selhurst Park, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,3,1958-08-30,30/8/1958,Northampton Town,3-0,Crystal Palace,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,4,1958-09-01,1/9/1958,Crewe Alexandra,1-2,Northampton Town,,"Gresty Road, Crewe",,4th_tier_english_unofficial_club_champion.html
+english_tier4,5,1958-09-06,6/9/1958,Chester,2-3,Northampton Town,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,6,1958-09-09,9/9/1958,Carlisle United,2-1,Northampton Town,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,7,1958-09-13,13/9/1958,Darlington,0-1,Carlisle United,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,8,1958-09-20,20/9/1958,Carlisle United,0-0,Shrewsbury Town,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,9,1958-09-23,23/9/1958,Carlisle United,1-0,Barrow,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,10,1958-09-27,27/9/1958,Coventry City,1-2,Carlisle United,,"Highfield Road, Coventry",,4th_tier_english_unofficial_club_champion.html
+english_tier4,11,1958-09-29,29/9/1958,Barrow,1-3,Carlisle United,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,12,1958-10-04,4/10/1958,Carlisle United,1-2,Exeter City,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,13,1958-10-08,8/10/1958,Exeter City,2-0,Aldershot,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,14,1958-10-11,11/10/1958,Northampton Town,1-1,Exeter City,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,15,1958-10-18,18/10/1958,Exeter City,1-0,Workington,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,16,1958-10-25,25/10/1958,York City,0-2,Exeter City,,"Bootham Crescent, York",,4th_tier_english_unofficial_club_champion.html
+english_tier4,17,1958-10-27,27/10/1958,Gateshead,1-2,Exeter City,,"Redheugh Park, Gateshead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,18,1958-11-01,1/11/1958,Exeter City,4-0,Bradford Park Avenue,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,19,1958-11-08,8/11/1958,Port Vale,5-3,Exeter City,,"Vale Park, Burslem",,4th_tier_english_unofficial_club_champion.html
+english_tier4,20,1958-11-22,22/11/1958,Port Vale,2-0,Shrewsbury Town,,"Vale Park, Burslem",,4th_tier_english_unofficial_club_champion.html
+english_tier4,21,1958-11-29,29/11/1958,Darlington,2-0,Port Vale,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,22,1958-12-13,13/12/1958,Darlington,0-0,Chester,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,23,1958-12-20,20/12/1958,Darlington,1-4,Coventry City,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,24,1958-12-26,26/12/1958,Coventry City,3-0,Torquay United,,"Highfield Road, Coventry",,4th_tier_english_unofficial_club_champion.html
+english_tier4,25,1958-12-27,27/12/1958,Torquay United,1-1,Coventry City,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,26,1959-01-03,3/1/1959,Coventry City,3-2,Shrewsbury Town,,"Highfield Road, Coventry",,4th_tier_english_unofficial_club_champion.html
+english_tier4,27,1959-01-24,24/1/1959,Watford,1-4,Coventry City,,"Vicarage Road, Watford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,28,1959-01-31,31/1/1959,Exeter City,2-1,Coventry City,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,29,1959-02-07,7/2/1959,Torquay United,3-4,Exeter City,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,30,1959-02-14,14/2/1959,Gillingham,0-2,Exeter City,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,31,1959-02-21,21/2/1959,Exeter City,2-1,Carlisle United,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,32,1959-02-28,28/2/1959,Exeter City,3-4,Northampton Town,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,33,1959-03-07,7/3/1959,Northampton Town,4-0,Coventry City,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,34,1959-03-14,14/3/1959,Shrewsbury Town,4-0,Northampton Town,,"Gay Meadow, Shrewsbury",,4th_tier_english_unofficial_club_champion.html
+english_tier4,35,1959-03-21,21/3/1959,Workington,1-1,Shrewsbury Town,,"Borough Park, Workington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,36,1959-03-28,28/3/1959,Shrewsbury Town,2-2,York City,,"Gay Meadow, Shrewsbury",,4th_tier_english_unofficial_club_champion.html
+english_tier4,37,1959-03-30,30/3/1959,Shrewsbury Town,1-0,Darlington,,"Gay Meadow, Shrewsbury",,4th_tier_english_unofficial_club_champion.html
+english_tier4,38,1959-04-04,4/4/1959,Bradford Park Avenue,3-1,Shrewsbury Town,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,39,1959-04-11,11/4/1959,Darlington,1-1,Bradford Park Avenue,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,40,1959-04-18,18/4/1959,Bradford Park Avenue,3-2,Walsall,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,41,1959-04-25,25/4/1959,Millwall,1-1,Bradford Park Avenue,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,42,1959-04-27,27/4/1959,Bradford Park Avenue,5-1,Aldershot,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,43,1959-08-22,22/8/1959,Oldham Athletic,2-0,Bradford Park Avenue,,"Boundary Park, Oldham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,44,1959-08-24,24/8/1959,Oldham Athletic,1-0,Crystal Palace,,"Boundary Park, Oldham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,45,1959-08-29,29/8/1959,Oldham Athletic,1-3,Stockport County,,"Boundary Park, Oldham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,46,1959-09-03,3/9/1959,Exeter City,2-1,Stockport County,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,47,1959-09-05,5/9/1959,Oldham Athletic,1-3,Exeter City,,"Boundary Park, Oldham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,48,1959-09-07,7/9/1959,Chester,1-0,Exeter City,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,49,1959-09-12,12/9/1959,Chester,0-0,Crewe Alexandra,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,50,1959-09-17,17/9/1959,Exeter City,2-0,Chester,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,51,1959-09-19,19/9/1959,Exeter City,0-3,Notts County,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,52,1959-09-21,21/9/1959,Hartlepools United,2-4,Notts County,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,53,1959-09-26,26/9/1959,Watford,4-2,Notts County,,"Vicarage Road, Watford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,54,1959-09-29,29/9/1959,Watford,4-2,Crystal Palace,,"Vicarage Road, Watford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,55,1959-10-03,3/10/1959,Walsall,3-4,Watford,,"Fellows Park, Walsall",,4th_tier_english_unofficial_club_champion.html
+english_tier4,56,1959-10-10,10/10/1959,Torquay United,1-0,Watford,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,57,1959-10-17,17/10/1959,Torquay United,4-1,Oldham Athletic,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,58,1959-10-24,24/10/1959,Carlisle United,2-0,Torquay United,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,59,1959-10-31,31/10/1959,Millwall,1-1,Carlisle United,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,60,1959-11-07,7/11/1959,Carlisle United,1-0,Southport,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,61,1959-11-21,21/11/1959,Barrow,1-0,Carlisle United,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,62,1959-11-28,28/11/1959,Barrow,4-3,Notts County,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,63,1959-12-12,12/12/1959,Barrow,2-2,Hartlepools United,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,64,1959-12-19,19/12/1959,Darlington,3-1,Barrow,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,65,1959-12-26,26/12/1959,Hartlepools United,1-2,Darlington,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,66,1959-12-28,28/12/1959,Darlington,2-0,Hartlepools United,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,67,1960-01-02,2/1/1960,Gillingham,2-0,Darlington,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,68,1960-01-16,16/1/1960,Aldershot,3-1,Gillingham,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,69,1960-01-23,23/1/1960,Southport,0-4,Aldershot,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,70,1960-01-30,30/1/1960,Notts County,5-3,Aldershot,,"Meadow Lane, Nottingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,71,1960-02-06,6/2/1960,Exeter City,3-3,Notts County,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,72,1960-02-13,13/2/1960,Notts County,3-0,Watford,,"Meadow Lane, Nottingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,73,1960-02-27,27/2/1960,Workington,0-1,Notts County,,"Borough Park, Workington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,74,1960-03-05,5/3/1960,Notts County,3-4,Doncaster Rovers,,"Meadow Lane, Nottingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,75,1960-03-08,8/3/1960,Doncaster Rovers,2-0,Chester,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,76,1960-03-12,12/3/1960,Doncaster Rovers,1-1,Walsall,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,77,1960-03-19,19/3/1960,Hartlepools United,2-6,Doncaster Rovers,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,78,1960-03-26,26/3/1960,Doncaster Rovers,4-0,Crewe Alexandra,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,79,1960-04-02,2/4/1960,Chester,2-0,Doncaster Rovers,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,80,1960-04-09,9/4/1960,Northampton Town,1-0,Chester,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,81,1960-04-11,11/4/1960,Northampton Town,6-0,Barrow,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,82,1960-04-15,15/4/1960,Southport,0-4,Northampton Town,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,83,1960-04-16,16/4/1960,Crystal Palace,0-1,Northampton Town,,"Selhurst Park, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,84,1960-04-19,19/4/1960,Northampton Town,2-2,Southport,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,85,1960-04-23,23/4/1960,Northampton Town,3-1,Bradford Park Avenue,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,86,1960-04-25,25/4/1960,Barrow,0-1,Northampton Town,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,87,1960-04-28,28/4/1960,Northampton Town,0-0,Crewe Alexandra,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,88,1960-04-30,30/4/1960,Northampton Town,0-3,Stockport County,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,89,1960-08-20,20/8/1960,Stockport County,1-0,Rochdale,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,90,1960-08-23,23/8/1960,Carlisle United,1-4,Stockport County,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,91,1960-08-27,27/8/1960,Mansfield Town,2-2,Stockport County,,"Field Mill, Mansfield",,4th_tier_english_unofficial_club_champion.html
+english_tier4,92,1960-08-29,29/8/1960,Stockport County,2-0,Carlisle United,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,93,1960-09-03,3/9/1960,Northampton Town,4-2,Stockport County,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,94,1960-09-07,7/9/1960,Crewe Alexandra,0-2,Northampton Town,,"Gresty Road, Crewe",,4th_tier_english_unofficial_club_champion.html
+english_tier4,95,1960-09-10,10/9/1960,Bradford Park Avenue,1-3,Northampton Town,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,96,1960-09-13,13/9/1960,Northampton Town,4-1,Crewe Alexandra,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,97,1960-09-17,17/9/1960,Northampton Town,3-1,Gillingham,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,98,1960-09-19,19/9/1960,Northampton Town,3-2,Chester,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,99,1960-09-24,24/9/1960,Barrow,1-0,Northampton Town,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,100,1960-09-26,26/9/1960,Accrington Stanley,0-0,Barrow,,"Peel Park, Accrington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,101,1960-10-01,1/10/1960,Bradford Park Avenue,4-0,Barrow,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,102,1960-10-03,3/10/1960,Millwall,5-1,Bradford Park Avenue,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,103,1960-10-08,8/10/1960,Doncaster Rovers,3-0,Millwall,,"Belle View, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,104,1960-10-15,15/10/1960,Barrow,2-1,Doncaster Rovers,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,105,1960-10-22,22/10/1960,Hartlepools United,0-2,Barrow,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,106,1960-10-29,29/10/1960,Barrow,1-1,Wrexham,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,107,1960-11-12,12/11/1960,Barrow,1-0,Rochdale,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,108,1960-11-19,19/11/1960,Mansfield Town,5-1,Barrow,,"Field Mill, Mansfield",,4th_tier_english_unofficial_club_champion.html
+english_tier4,109,1960-12-10,10/12/1960,Northampton Town,1-0,Mansfield Town,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,110,1960-12-17,17/12/1960,Northampton Town,1-0,Oldham Athletic,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,111,1960-12-26,26/12/1960,York City,0-1,Northampton Town,,"Bootham Crescent, York",,4th_tier_english_unofficial_club_champion.html
+english_tier4,112,1960-12-27,27/12/1960,Northampton Town,3-0,York City,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,113,1960-12-31,31/12/1960,Aldershot,2-2,Northampton Town,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,114,1961-01-21,21/1/1961,Northampton Town,0-1,Bradford Park Avenue,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,115,1961-01-28,28/1/1961,Hartlepools United,2-4,Bradford Park Avenue,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,116,1961-02-04,4/2/1961,Exeter City,4-2,Bradford Park Avenue,,"St James's Park, Exeter",,4th_tier_english_unofficial_club_champion.html
+english_tier4,117,1961-02-11,11/2/1961,Peterborough United,7-1,Exeter City,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,118,1961-02-18,18/2/1961,Peterborough United,2-0,Gillingham,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,119,1961-02-25,25/2/1961,Northampton Town,0-3,Peterborough United,,"County Ground, Northampton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,120,1961-03-04,4/3/1961,Peterborough United,7-1,Aldershot,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,121,1961-03-11,11/3/1961,Oldham Athletic,1-1,Peterborough United,,"Boundary Park, Oldham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,122,1961-03-13,13/3/1961,Peterborough United,6-0,Chester,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,123,1961-03-18,18/3/1961,Peterborough United,3-1,Workington,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,124,1961-03-25,25/3/1961,Chester,1-2,Peterborough United,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,125,1961-04-01,1/4/1961,Peterborough United,4-1,Crewe Alexandra,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,126,1961-04-03,3/4/1961,Peterborough United,3-1,Bradford Park Avenue,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,127,1961-04-08,8/4/1961,York City,0-1,Peterborough United,,"Bootham Crescent, York",,4th_tier_english_unofficial_club_champion.html
+english_tier4,128,1961-04-11,11/4/1961,Accrington Stanley,3-2,Peterborough United,,"Peel Park, Accrington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,129,1961-04-15,15/4/1961,Peterborough United,3-0,Accrington Stanley,,"London Road, Peterborough",,4th_tier_english_unofficial_club_champion.html
+english_tier4,130,1961-04-18,18/4/1961,Rochdale,2-2,Peterborough United,,"Spotland, Rochdale",,4th_tier_english_unofficial_club_champion.html
+english_tier4,131,1961-04-20,20/4/1961,Bradford Park Avenue,1-0,Peterborough United,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,132,1961-04-22,22/4/1961,Bradford Park Avenue,2-1,Mansfield Town,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,133,1961-04-24,24/4/1961,Bradford Park Avenue,2-1,Millwall,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,134,1961-04-29,29/4/1961,Stockport County,2-3,Bradford Park Avenue,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,135,1961-05-01,1/5/1961,Bradford Park Avenue,2-2,Accrington Stanley,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,136,1963-08-24,24/8/1963,Gillingham,2-0,Bradford Park Avenue,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,137,1963-08-28,28/8/1963,Gillingham,0-0,Bradford City,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,138,1963-08-31,31/8/1963,Southport,1-1,Gillingham,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,139,1963-09-07,7/9/1963,Gillingham,0-0,Exeter City,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,140,1963-09-11,11/9/1963,Bradford City,0-2,Gillingham,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,141,1963-09-14,14/9/1963,Hartlepools United,0-0,Gillingham,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,142,1963-09-18,18/9/1963,Gillingham,1-0,Lincoln City,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,143,1963-09-21,21/9/1963,Gillingham,2-1,Darlington,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,144,1963-09-27,27/9/1963,Tranmere Rovers,0-0,Gillingham,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,145,1963-10-02,2/10/1963,Lincoln City,0-3,Gillingham,,"Sincil Bank, Lincoln",,4th_tier_english_unofficial_club_champion.html
+english_tier4,146,1963-10-05,5/10/1963,Gillingham,2-1,Halifax Town,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,147,1963-10-09,9/10/1963,Gillingham,2-0,Carlisle United,,"Priestfield Stadium, Gillingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,148,1963-10-12,12/10/1963,Doncaster Rovers,1-2,Gillingham,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,149,1963-10-15,15/10/1963,Carlisle United,3-1,Gillingham,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,150,1963-10-18,18/10/1963,Carlisle United,0-0,Southport,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,151,1963-10-22,22/10/1963,Carlisle United,5-0,Lincoln City,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,152,1963-10-26,26/10/1963,Bradford Park Avenue,1-1,Carlisle United,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,153,1963-10-30,30/10/1963,Lincoln City,0-2,Carlisle United,,"Sincil Bank, Lincoln",,4th_tier_english_unofficial_club_champion.html
+english_tier4,154,1963-11-02,2/11/1963,Carlisle United,1-0,Chesterfield,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,155,1963-11-09,9/11/1963,Doncaster Rovers,1-1,Carlisle United,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,156,1963-11-23,23/11/1963,Chester,4-2,Carlisle United,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,157,1963-11-30,30/11/1963,Torquay United,5-0,Chester,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,158,1963-12-14,14/12/1963,Tranmere Rovers,3-1,Torquay United,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,159,1963-12-21,21/12/1963,Carlisle United,5-2,Tranmere Rovers,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,160,1963-12-26,26/12/1963,Workington,2-2,Carlisle United,,"Borough Park, Workington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,161,1963-12-28,28/12/1963,Carlisle United,3-1,Workington,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,162,1964-01-11,11/1/1964,Halifax Town,1-2,Carlisle United,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,163,1964-01-18,18/1/1964,Carlisle United,0-1,Torquay United,,"Brunton Park, Carlisle",,4th_tier_english_unofficial_club_champion.html
+english_tier4,164,1964-01-25,25/1/1964,York City,1-1,Torquay United,,"Bootham Crescent, York",,4th_tier_english_unofficial_club_champion.html
+english_tier4,165,1964-02-01,1/2/1964,Torquay United,3-0,Aldershot,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,166,1964-02-08,8/2/1964,Bradford City,2-1,Torquay United,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,167,1964-02-22,22/2/1964,Bradford City,1-0,Bradford Park Avenue,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,168,1964-02-29,29/2/1964,Chesterfield,3-2,Bradford City,,"Recreation Ground, Chestefield",,4th_tier_english_unofficial_club_champion.html
+english_tier4,169,1964-03-04,4/3/1964,Halifax Town,3-2,Chesterfield,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,170,1964-03-07,7/3/1964,Halifax Town,2-0,Newport County,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,171,1964-03-11,11/3/1964,Halifax town,3-2,Rochdale,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,172,1964-03-14,14/3/1964,Stockport County,1-2,Halifax Town,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,173,1964-03-21,21/3/1964,Halifax Town,2-1,Bradford Park Avenue,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,174,1964-03-27,27/3/1964,Hartlepools United,1-1,Halifax Town,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,175,1964-03-28,28/3/1964,York City,1-3,Halifax Town,,"Bootham Crescent, York",,4th_tier_english_unofficial_club_champion.html
+english_tier4,176,1964-03-30,30/3/1964,Halifax Town,4-1,Hartlepools United,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,177,1964-04-04,4/4/1964,Halifax Town,0-2,Doncaster Rovers,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,178,1964-04-08,8/4/1964,Torquay United,1-0,Doncaster Rovers,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,179,1964-04-11,11/4/1964,Chester,2-1,Torquay United,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,180,1964-04-18,18/4/1964,Halifax Town,1-0,Chester,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,181,1964-04-25,25/4/1964,Chester,2-0,Halifax Town,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,182,1964-08-22,22/8/1964,Aldershot,3-1,Chester,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,183,1964-08-26,26/8/1964,Aldershot,1-1,Bradford Park Avenue,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,184,1964-08-29,29/8/1964,Doncaster Rovers,1-0,Aldershot,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,185,1964-08-31,31/8/1964,Southport,3-5,Doncaster Rovers,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,186,1964-09-05,5/9/1964,Doncaster Rovers,2-0,Torquay United,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,187,1964-09-08,8/9/1964,Doncaster Rovers,1-1,Wrexham,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,188,1964-09-12,12/9/1964,Chesterfield,1-0,Doncaster Rovers,,"Recreation Ground, Chesterfield",,4th_tier_english_unofficial_club_champion.html
+english_tier4,189,1964-09-14,14/9/1964,Tranmere Rovers,4-0,Chesterfield,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,190,1964-09-18,18/9/1964,Tranmere Rovers,5-1,Hartlepools United,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,191,1964-09-25,25/9/1964,Tranmere Rovers,6-0,Wrexham,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,192,1964-09-30,30/9/1964,Aldershot,3-0,Tranmere Rovers,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,193,1964-10-03,3/10/1964,Aldershot,5-2,Crewe Alexandra,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,194,1964-10-05,5/10/1964,Tranmere Rovers,3-1,Aldershot,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,195,1964-10-10,10/10/1964,Millwall,1-0,Tranmere Rovers,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,196,1964-10-12,12/10/1964,Millwall,3-0,Bradford City,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,197,1964-10-17,17/10/1964,Darlington,1-3,Millwall,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,198,1964-10-21,21/10/1964,Bradford City,1-2,Millwall,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,199,1964-10-24,24/10/1964,Millwall,0-0,Crewe Alexandra,,"The Den, London",,4th_tier_english_unofficial_club_champion.html
+english_tier4,200,1964-10-27,27/10/1964,Bradford Park Avenue,4-0,Millwall,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,201,1964-10-31,31/10/1964,Bradford Park Avenue,3-1,Lincoln City,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,202,1964-11-07,7/11/1964,Brighton & Hove Albion,2-2,Bradford Park Avenue,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,203,1964-11-21,21/11/1964,Barrow,2-1,Bradford Park Avenue,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,204,1964-11-28,28/11/1964,Southport,0-4,Barrow,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,205,1964-12-12,12/12/1964,Barrow,1-4,Brighton & Hove Albion,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,206,1964-12-19,19/12/1964,Brighton & Hove Albion,5-0,Hartlepools United,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,207,1964-12-26,26/12/1964,Brighton & Hove Albion,2-1,Halifax Town,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,208,1964-12-28,28/12/1964,Halifax Town,1-1,Brighton & Hove Albion,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,209,1965-01-09,9/1/1965,Brighton & Hove Albion,3-1,Crewe Alexandra,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,210,1965-01-16,16/1/1965,Brighton & Hove Albion,2-0,Millwall,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,211,1965-01-30,30/1/1965,Southport,1-2,Brighton & Hove Albion,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,212,1965-02-06,6/2/1965,Brighton & Hove Albion,4-4,Chester,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,213,1965-02-13,13/2/1965,Torquay United,0-1,Brighton & Hove Albion,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,214,1965-02-20,20/2/1965,Notts County,1-2,Brighton & Hove Albion,,"Meadow Lane, Nottingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,215,1965-02-27,27/2/1965,Brighton & Hove Albion,5-0,Chesterfield,,"Goldstone Ground, Brighton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,216,1965-03-06,6/3/1965,Doncaster Rovers,2-1,Brighton & Hove Albion,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,217,1965-03-13,13/3/1965,Oxford United,1-0,Doncaster Rovers,,"Manor Ground, Oxford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,218,1965-03-20,20/3/1965,Aldershot,4-1,Oxford United,,"Recreation Ground, Aldershot",,4th_tier_english_unofficial_club_champion.html
+english_tier4,219,1965-03-27,27/3/1965,Barrow,2-0,Aldershot,,"Holker Street, Barrow-in-Furness",,4th_tier_english_unofficial_club_champion.html
+english_tier4,220,1965-04-03,3/4/1965,Bradford Park Avenue,3-2,Barrow,,"Park Avenue, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,221,1965-04-10,10/4/1965,Hartlepools United,2-0,Bradford Park Avenue,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,222,1965-04-16,16/4/1965,Hartlepools United,2-2,Bradford City,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,223,1965-04-17,17/4/1965,Southport,1-1,Hartlepools United,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,224,1965-04-19,19/4/1965,Bradford City,4-0,Hartlepools United,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,225,1965-04-24,24/4/1965,Bradford City,2-0,Aldershot,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,226,1965-08-21,21/8/1965,Bradford City,4-1,Torquay United,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,227,1965-08-25,25/8/1965,Bradford City,0-1,Crewe Alexandra,,"Valley Parade, Bradford",,4th_tier_english_unofficial_club_champion.html
+english_tier4,228,1965-08-28,28/8/1965,Colchester United,1-1,Crewe Alexandra,,"Layer Road, Colchester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,229,1965-09-04,4/9/1965,Crewe Alexandra,1-2,Tranmere Rovers,,"Gresty Road, Crewe",,4th_tier_english_unofficial_club_champion.html
+english_tier4,230,1965-09-06,6/9/1965,Stockport County,1-2,Tranmere Rovers,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,231,1965-09-10,10/9/1965,Tranmere Rovers,2-2,Bradford City,,"Prenton Park, Birkenhead",,4th_tier_english_unofficial_club_champion.html
+english_tier4,232,1965-09-15,15/9/1965,Chester,3-1,Tranmere Rovers,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,233,1965-09-18,18/9/1965,Chester,4-2,Wrexham,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,234,1965-09-25,25/9/1965,Chester,1-0,Halifax Town,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,235,1965-10-02,2/10/1965,Port Vale,5-2,Chester,,"Vale Park, Burslem",,4th_tier_english_unofficial_club_champion.html
+english_tier4,236,1965-10-04,4/10/1965,Port Vale,2-0,Crewe Alexandra,,"Vale Park, Burslem",,4th_tier_english_unofficial_club_champion.html
+english_tier4,237,1065-10-09,9/10/1065,Torquay United,1-0,Port Vale,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,238,1965-10-16,16/10/1965,Halifax Town,0-2,Torquay United,,"The Shay, Halifax",,4th_tier_english_unofficial_club_champion.html
+english_tier4,239,1965-10-20,20/10/1965,Torquay United,3-0,Barnsley,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,240,1965-10-23,23/10/1965,Torquay United,1-0,Chester,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,241,1965-10-30,30/10/1965,Notts County,1-1,Torquay United,,"Meadow Lane, Nottingham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,242,1965-11-06,6/11/1965,Torquay United,4-1,Lincoln City,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,243,1965-11-20,20/11/1965,Torquay United,1-4,Stockport County,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,244,1965-11-22,22/11/1965,Stockport County,1-1,Darlington,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,245,1965-11-26,26/11/1965,Stockport County,2-1,Chesterfield,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,246,1965-12-10,10/12/1965,Stockport County,4-1,Luton Town,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,247,1965-12-17,17/12/1965,Southport,2-0,Stockport County,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,248,1965-12-27,27/12/1965,Southport,3-2,Luton Town,,"Haig Avenue, Southport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,249,1965-12-28,28/12/1965,Luton Town,2-0,Southport,,"Kenilworth Road, Luton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,250,1966-01-01,1/1/1966,Barnsley,3-0,Luton Town,,"Oakwell, Barnsley",,4th_tier_english_unofficial_club_champion.html
+english_tier4,251,1966-01-08,8/1/1966,Wrexham,6-3,Barnsley,,"Racecourse Ground, Wrexham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,252,1966-01-14,14/1/1966,Stockport County,2-4,Wrexham,,"Edgeley Park, Stockport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,253,1966-01-29,29/1/1966,Wrexham,3-1,Barrow,,"Racecourse Ground, Wrexham",,4th_tier_english_unofficial_club_champion.html
+english_tier4,254,1966-02-05,5/2/1966,Hartlepools United,4-2,Wrexham,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,255,1966-02-12,12/2/1966,Luton Town,2-1,Hartlepools United,,"Kenilworth Road, Luton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,256,1966-02-26,26/2/1966,Luton Town,3-2,Torquay United,,"Kenilworth Road, Luton",,4th_tier_english_unofficial_club_champion.html
+english_tier4,257,1966-03-05,5/3/1966,Hartlepools United,2-0,Luton Town,,"Victoria Park, Hartlepool",,4th_tier_english_unofficial_club_champion.html
+english_tier4,258,1966-03-12,12/3/1966,Newport County,3-0,Hartlepools United,,"Somerton Park, Newport",,4th_tier_english_unofficial_club_champion.html
+english_tier4,259,1966-03-19,19/3/1966,Doncaster Rovers,1-0,Newport County,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,260,1966-03-26,26/3/1966,Torquay United,0-0,Doncaster Rovers,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,261,1966-04-09,9/4/1966,Doncaster Rovers,1-1,Chester,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,262,1966-04-11,11/4/1966,Darlington,3-2,Doncaster Rovers,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,263,1966-04-12,12/4/1966,Doncaster Rovers,6-3,Darlington,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,264,1966-04-16,16/4/1966,Port Vale,0-1,Doncaster Rovers,,"Vale Park, Burslem",,4th_tier_english_unofficial_club_champion.html
+english_tier4,265,1966-04-22,22/4/1966,Doncaster Rovers,2-2,Halifax Town,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,266,1966-04-25,25/4/1966,Chesterfield,1-1,Doncaster Rovers,,"Recreation Ground, Chesterfield",,4th_tier_english_unofficial_club_champion.html
+english_tier4,267,1966-04-30,30/4/1966,Chester,1-4,Doncaster Rovers,,"Sealand Road, Chester",,4th_tier_english_unofficial_club_champion.html
+english_tier4,268,1966-05-03,3/5/1966,Doncaster Rovers,2-1,Barnsley,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,269,1966-05-06,6/5/1966,Doncaster Rovers,0-3,Notts County,,"Belle Vue, Doncaster",,4th_tier_english_unofficial_club_champion.html
+english_tier4,270,1966-05-09,9/5/1966,Torquay United,2-0,Notts County,,"Plainmoor, Torquay",,4th_tier_english_unofficial_club_champion.html
+english_tier4,271,1966-05-21,21/5/1966,Darlington,0-0,Torquay United,,"Feethams, Darlington",,4th_tier_english_unofficial_club_champion.html
+english_tier4,272,1972-08-12,12/8/1972,Torquay United,1-1,Aldershot,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,273,1972-08-19,19/8/1972,Crewe Alexandra,1-1,Torquay United,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,274,1972-08-26,26/8/1972,Torquay United,1-0,Hartlepool,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,275,1972-09-02,2/9/1972,Bury,0-0,Torquay United,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,276,1972-09-09,9/9/1972,Torquay United,2-2,Newport County,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,277,1972-09-16,16/9/1972,Peterborough United,0-1,Torquay United,,"London Road, Peterborough",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,278,1972-09-20,20/9/1972,Torquay United,3-0,Workington,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,279,1972-09-23,23/9/1972,Torquay United,0-2,Exeter City,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,280,1972-09-25,25/9/1972,Darlington,0-0,Exeter City,,"Feethams, Darlington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,281,1972-09-30,30/9/1972,Exeter City,1-0,Colchester United,,"St James's Park, Exeter",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,282,1972-10-07,7/10/1972,Crewe Alexandra,1-0,Exeter City,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,283,1972-10-09,9/10/1972,Stockport County,0-0,Crewe Alexandra,,"Edgeley Park, Stockport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,284,1972-10-14,14/10/1972,Hartlepool,1-1,Crewe Alexandra,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,285,1972-10-21,21/10/1972,Crewe Alexandra,0-2,Peterborough United,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,286,1972-10-23,23/10/1972,Peterborough United,2-2,Colchester United,,"London Road, Peterborough",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,287,1972-10-28,28/10/1972,Peterborough United,1-1,Hereford United,,"London Road, Peterborough",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,288,1972-11-04,4/11/1972,Bury,3-1,Peterborough United,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,289,1972-11-11,11/11/1972,Northampton Town,0-1,Bury,,"County Ground, Northampton",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,290,1972-11-25,25/11/1972,Doncaster Rovers,4-1,Bury,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,291,1972-12-02,2/12/1972,Hartlepool,0-0,Doncaster Rovers,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,292,1972-12-16,16/12/1972,Doncaster Rovers,1-0,Colchester United,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,293,1972-12-23,23/12/1972,Reading,1-0,Doncaster Rovers,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,294,1972-12-26,26/12/1972,Newport County,1-0,Reading,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,295,1972-12-30,30/12/1972,Chester,0-2,Newport County,,"Sealand Road, Chester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,296,1973-01-06,6/1/1973,Newport County,1-0,Colchester United,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,297,1973-01-23,23/1/1973,Newport County,2-1,Torquay United,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,298,1973-02-06,6/2/1973,Newport County,0-0,Bradford City,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,299,1973-02-10,10/2/1973,Cambridge United,3-1,Newport County,,"Abbey Stadium, Cambridge",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,300,1973-02-17,17/2/1973,Darlington,3-3,Cambridge United,,"Feethams, Darlington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,301,1973-02-24,24/2/1973,Cambridge United,2-2,Bury,,"Abbey Stadium, Cambridge",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,302,1973-03-02,2/3/1973,Bradford City,0-1,Cambridge United,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,303,1973-03-07,7/3/1973,Cambridge United,2-1,Lincoln City,,"Abbey Stadium, Cambridge",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,304,1973-03-10,10/3/1973,Cambridge United,2-2,Southport,,"Abbey Stadium, Cambridge",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,305,1973-03-16,16/3/1973,Colchester United,0-1,Cambridge United,,"Layer Road, Colchester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,306,1973-03-21,21/3/1973,Reading,1-0,Cambridge United,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,307,1973-03-24,24/3/1973,Reading,2-0,Bradford City,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,308,1973-03-30,30/3/1973,Colchester United,2-2,Reading,,"Layer Road, Colchester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,309,1973-04-03,3/4/1973,Exeter City,0-0,Reading,,"St James's Park, Exeter",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,310,1973-04-07,7/4/1973,Reading,2-0,Mansfield Town,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,311,1973-04-10,10/4/1973,Bury,4-0,Reading,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,312,1973-04-14,14/4/1973,Bury,3-0,Hereford United,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,313,1973-04-20,20/4/1973,Workington,2-0,Bury,,"Borough Park, Workington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,314,1973-04-24,24/4/1973,Newport County,2-0,Workington,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,315,1973-04-28,28/4/1973,Newport County,4-3,Bury,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,316,1973-08-25,25/8/1973,Newport County,0-0,Reading,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,317,1973-09-01,1/9/1973,Gillingham,1-1,Newport County,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,318,1973-09-08,8/9/1973,Newport County,0-2,Chester,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,319,1973-09-12,12/9/1973,Chester,1-0,Workington,,"Sealand Road, Chester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,320,1973-09-15,15/9/1973,Chester,0-1,Exeter City,,"Sealand Road, Chester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,321,1973-09-17,17/9/1973,Hartlepool,1-3,Exeter City,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,322,1973-09-22,22/9/1973,Exeter City,0-1,Reading,,"St James's Park, Exeter",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,323,1973-09-29,29/9/1973,Reading,1-1,Peterborough United,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,324,1973-10-03,3/10/1973,Reading,1-0,Brentford,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,325,1973-10-06,6/10/1973,Doncaster Rovers,0-0,Reading,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,326,1973-10-13,13/10/1973,Reading,0-0,Lincoln City,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,327,1973-10-20,20/10/1973,Reading,3-0,Mansfield Town,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,328,1973-10-24,24/10/1973,Reading,1-1,Colchester United,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,329,1973-10-27,27/10/1973,Workington,0-0,Reading,,"Borough Park, Workington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,330,1973-11-03,3/11/1973,Reading,0-1,Gillingham,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,331,1973-11-10,10/11/1973,Gillingham,2-1,Torquay United,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,332,1973-11-14,14/11/1973,Gillingham,4-0,Workington,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,333,1973-11-17,17/11/1973,Mansfield Town,2-2,Gillingham,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,334,1973-12-01,1/12/1973,Brentford,0-3,Gillingham,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,335,1973-12-08,8/12/1973,Gillingham,4-1,Colchester United,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,336,1973-12-22,22/12/1973,Doncaster Rovers,1-2,Gillingham,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,337,1973-12-26,26/12/1973,Gillingham,3-1,Northampton Town,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,338,1973-12-29,29/12/1973,Gillingham,1-1,Swansea City,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,339,1974-01-01,1/1/1974,Newport County,3-3,Gillingham,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,340,1974-01-05,5/1/1974,Gillingham,1-1,Barnsley,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,341,1974-01-12,12/1/1974,Darlington,1-3,Gillingham,,"Feethams, Darlington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,342,1974-01-20,20/1/1974,Gillingham,3-0,Crewe Alexandra,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,343,1974-02-03,3/2/1974,Lincoln City,2-3,Gillingham,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,344,1974-02-10,10/2/1974,Gillingham,3-0,Hartlepool,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,345,1974-02-17,17/2/1974,Bury,3-2,Gillingham,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,346,1974-02-24,24/2/1974,Chester,1-1,Bury,,"Sealand Road, Chester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,347,1974-03-03,3/3/1974,Bury,1-1,Stockport County,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,348,1974-03-09,9/3/1974,Northampton Town,3-1,Bury,,"County Ground, Northampton",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,349,1974-03-16,16/3/1974,Exeter City,1-1,Northampton Town,,"St James's Park, Exeter",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,350,1974-03-18,18/3/1974,Brentford,3-1,Northampton Town,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,351,1974-03-23,23/3/1974,Brentford,1-1,Workington,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,352,1974-03-26,26/3/1974,Swansea City,0-0,Brentford,,"Vetch Field, Swansea",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,353,1974-03-30,30/3/1974,Mansfield Town,1-1,Brentford,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,354,1974-04-01,1/4/1974,Brentford,3-0,Crewe Alexandra,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,355,1974-04-06,6/4/1974,Brentford,0-0,Stockport County,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,356,1974-04-12,12/4/1974,Colchester United,2-1,Brentford,,"Layer Road, Colchester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,357,1974-04-16,16/4/1974,Brenford,0-0,Colchester United,,"Griffin Park, London",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,358,1974-04-20,20/4/1974,Colchester United,0-2,Gillingham,,"Layer Road, Colchester",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,359,1974-04-24,24/4/1974,Gillingham,2-0,Lincoln City,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,360,1974-04-27,27/4/1974,Gillingham,1-0,Brentford,,"Priestfield Stadium, Gillingham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,361,1974-05-01,1/5/1974,Peterborough United,4-2,Gillingham,,"London Road, Peterborough",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,362,1974-05-07,7/5/1974,Torquay United,1-2,Peterborough United,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,363,1974-05-11,11/5/1974,Rotherham United,3-1,Peterborough United,,"Millmoor, Rotherham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,364,1974-08-17,17/8/1974,Torquay United,0-3,Rotherham United,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,365,1974-08-24,24/8/1974,Rotherham United,2-1,Reading,,"Millmoor, Rotherham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,366,1974-08-31,31/8/1974,Workington,0-2,Rotherham United,,"Borough Park, Workington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,367,1974-09-07,7/9/1974,Rotherham United,2-2,Lincoln City,,"Millmoor, Rotherham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,368,1974-09-14,14/9/1974,Hartlepool,3-2,Rotherham United,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,369,1974-09-21,21/9/1974,Scunthorpe United,1-1,Hartlepool,,"Old Show Ground, Scunthorpe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,370,1974-09-28,28/9/1974,Hartlepool,0-2,Swansea City,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,371,1974-10-01,1/10/1974,Swansea City,1-2,Mansfield Town,,"Vetch Field, Swansea",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,372,1974-10-05,5/10/1974,Mansfield Town,4-2,Darlington,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,373,1974-10-07,7/10/1974,Mansfield Town,3-0,Swansea City,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,374,1974-10-12,12/10/1974,Workington,1-3,Mansfield Town,,"Borough Park, Workington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,375,1974-10-15,15/10/1974,Barnsley,1-3,Mansfield Town,,"Oakwell, Barnsley",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,376,1974-10-19,19/10/1974,Mansfield Town,1-1,Reading,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,377,1974-10-21,21/10/1974,Mansfield Town,2-1,Barnsley,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,378,1974-10-26,26/10/1974,Hartlepool,2-1,Mansfield Town,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,379,1974-10-28,28/10/1974,Stockport County,1-1,Hartlepool,,"Edgeley Park, Stockport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,380,1974-11-02,2/11/1974,Hartlepool,3-0,Workington,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,381,1974-11-06,6/11/1974,Hartlepool,2-3,Reading,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,382,1974-11-08,8/11/1974,Workington,2-1,Reading,,"Borough Park, Workington",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,383,1974-11-16,16/11/1974,Shrewsbury Town,2-0,Workington,,"Gay Meadow, Shrewsbury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,384,1974-11-30,30/11/1974,Shrewsbury Town,3-1,Barnsley,,"Gay Meadow, Shrewsbury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,385,1974-12-07,7/12/1974,Mansfield Town,3-1,Shrewsbury Town,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,386,1974-12-21,21/12/1974,Mansfield Town,1-1,Rotherham United,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,387,1974-12-26,26/12/1974,Crewe Alexandra,0-2,Mansfield Town,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,388,1974-12-28,28/12/1974,Mansfield Town,3-0,Newport County,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,389,1975-01-11,11/1/1975,Shrewsbury Town,0-1,Mansfield Town,,"Gay Meadow, Shrewsbury",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,390,1975-01-18,18/1/1975,Mansfield Town,3-0,Torquay United,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,391,1975-02-01,1/2/1975,Mansfield Town,1-1,Brentford,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,392,1975-02-08,8/2/1975,Bradford City,1-1,Mansfield Town,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,393,1975-02-22,22/2/1975,Doncaster Rovers,4-3,Mansfield Town,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,394,1975-02-28,28/2/1975,Newport County,0-2,Doncaster Rovers,,"Somerton Park, Newport",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,395,1975-03-08,8/3/1975,Doncaster Rovers,2-0,Northampton Town,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,396,1975-03-15,15/3/1975,Rotherham United,1-0,Doncaster Rovers,,"Millmoor, Rotherham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,397,1975-03-18,18/3/1975,Rotherham United,3-1,Torquay United,,"Millmoor, Rotherham",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,398,1975-03-22,22/3/1975,Lincoln City,2-0,Rotherham United,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,399,1975-03-31,31/3/1975,Lincoln City,0-0,Cambridge United,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,400,1975-04-01,1/4/1975,Scunthorpe United,1-1,Lincoln City,,"Old Show Ground, Scunthorpe",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,401,1975-04-05,5/4/1975,Lincoln City,1-1,Darlington,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,402,1975-04-09,9/4/1975,Lincoln City,5-2,Newport County,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,403,1975-04-12,12/4/1975,Bradford City,1-2,Lincoln City,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,404,1975-04-14,14/4/1975,Mansfield Town,3-1,Lincoln City,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,405,1975-04-19,19/4/1975,Mansfield Town,1-0,Workington,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,406,1975-04-21,21/4/1975,Mansfield Town,7-0,Scunthorpe United,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,407,1975-04-26,26/4/1975,Reading,1-1,Mansfield Town,,"Elm Park, Reading",,4th_tier_english_ufcc_1970_-_1980.html
+english_tier4,408,1980-08-16,16/8/1980,Halifax Town,0-2,Mansfield Town,,"The Shay, Halifax",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,409,1980-08-18,18/8/1980,Mansfield Town,0-1,York City,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,410,1980-08-23,23/8/1980,York City,0-0,Torquay United,,"Bootham Crescent, York",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,411,1980-08-30,30/8/1980,Hereford United,1-1,York City,,"Edgar Street, Hereford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,412,1980-09-05,5/9/1980,Southend United,3-0,York City,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,413,1980-09-13,13/9/1980,Hereford United,0-0,Southend United,,"Edgar Street, Hereford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,414,1980-09-15,15/9/1980,Southend United,1-0,Peterborough United,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,415,1980-09-19,19/9/1980,Doncaster Rovers,1-0,Southend United,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,416,1980-09-27,27/9/1980,York City,0-1,Doncaster Rovers,,"Bootham Crescent, York",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,417,1980-09-30,30/9/1980,Doncaster Rovers,2-0,Torquay United,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,418,1980-10-04,4/10/1980,Doncaster Rovers,0-1,Lincoln City,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,419,1980-10-08,8/10/1980,Lincoln City,3-0,Rochdale,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,420,1980-10-11,11/10/1980,Lincoln City,1-1,York City,,"Sincil Bank, Lincoln",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,421,1980-10-18,18/10/1980,Hartlepool United,2-0,Lincoln City,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,422,1980-10-21,21/10/1980,Hartlepool United,0-1,Mansfield Town,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,423,1980-10-25,25/10/1980,Mansfield Town,2-1,Peterborough United,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,424,1980-10-27,27/10/1980,Mansfield Town,2-0,Northampton Town,,"Field Mill Ground, Mansfield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,425,1980-11-01,1/11/1980,Rochdale,1-4,Mansfield Town,,"Spotland, Rochdale",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,426,1980-11-03,3/11/1980,Tranmere Rovers,1-0,Mansfield Town,,"Prenton Park, Birkenhead",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,427,1980-11-08,8/11/1980,Darlington,2-0,Tranmere Rovers,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,428,1980-11-11,11/11/1980,Darlington,5-0,Doncaster Rovers,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,429,1980-12-06,6/12/1980,Wimbledon,1-1,Darlington,,"Plough Lane, London",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,430,1980-12-20,20/12/1980,Crewe Alexandra,1-1,Darlington,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,431,1980-12-26,26/12/1980,Darlington,3-0,Hartlepool United,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,432,1980-12-27,27/12/1980,Halifax Town,1-2,Darlington,,"The Shay, Halifax",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,433,1981-01-03,3/1/1981,Darlington,0-0,York City,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,434,1981-01-09,9/1/1981,Southend United,1-0,Darlington,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,435,1981-01-23,23/1/1981,Southend United,0-0,Northampton Town,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,436,1981-01-30,30/1/1981,Tranmere Rovers,2-2,Southend United,,"Prenton Park, Birkenhead",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,436,1981-09-04,4/9/1981,York City,2-1,Northampton Town,,"Bootham Crescent, York",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,437,1981-02-06,6/2/1981,Southend United,2-0,Hereford United,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,437,1981-09-12,12/9/1981,Bradford City,6-2,York City,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,438,1981-02-14,14/2/1981,York City,0-1,Southend United,,"Bootham Crescent, York",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,438,1981-09-19,19/9/1981,Hereford United,1-2,Bradford City,,"Edgar Street, Hereford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,439,1981-02-21,21/2/1981,Hartlepool United,1-3,Southend United,,"Victoria Park, Hartlepool",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,439,1981-09-22,22/9/1981,Darlington,1-5,Bradford City,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,440,1981-02-27,27/2/1981,Southend United,0-0,Doncaster Rovers,,"Roots Hall, Southend",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,440,1981-09-26,26/9/1981,Bradford City,2-1,Colchester United,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,441,1981-03-04,4/3/1981,Bradford City,2-1,Southend United,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,441,1981-09-30,30/9/1981,Bradford City,2-0,Rochdale,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,442,1981-03-07,7/3/1981,Crewe Alexandra,1-0,Bradford City,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,442,1981-10-03,3/10/1981,Scunthorpe United,1-3,Bradford City,,"Old Show Ground, Scunthorpe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,443,1981-03-13,13/3/1981,Doncaster Rovers,1-1,Crewe Alexandra,,"Belle Vue, Doncaster",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,443,1981-10-11,11/10/1981,Bradford City,4-1,Aldershot,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,444,1981-03-21,21/3/1981,Crewe Alexandra,3-1,Northampton Town,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,444,1981-10-17,17/10/1981,Northampton Town,0-2,Bradford City,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,445,1981-03-24,24/3/1981,Halifax Town,1-0,Crewe Alexandra,,"The Shay, Halifax",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,445,1981-10-19,19/10/1981,Stockport County,2-3,Bradford City,,"Edgeley Park, Stockport",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,446,1981-03-28,28/3/1981,Hereford United,0-1,Halifax Town,,"Edgar Street, Hereford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,446,1981-10-24,24/10/1981,Bradford City,0-2,Sheffield United,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,447,1981-04-04,4/4/1981,Halifax Town,0-1,Northampton Town,,"The Shay, Halifax",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,447,1981-10-31,31/10/1981,Sheffield United,3-1,Blackpool,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,448,1981-04-11,11/4/1981,Northampton Town,1-1,Wimbledon,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,448,1981-11-03,3/11/1981,Northampton Town,1-2,Sheffield United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,449,1981-04-14,14/4/1981,Northampton Town,0-0,Hereford United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,449,1981-11-07,7/11/1981,Sheffield United,2-0,Tranmere Rovers,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,450,1981-04-18,18/4/1981,Port Vale,1-1,Northampton Town,,"Vale Park, Burslem",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,450,1981-11-14,14/11/1981,Torquay United,1-1,Sheffield United,,"Plainmoor, Torquay",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,451,1981-04-21,21/4/1981,Northampton Town,2-2,Peterborough United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,451,1981-11-28,28/11/1981,AFC Bournemouth,0-0,Sheffield United,,"Dean Court, Bournemouth",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,452,1981-05-01,1/5/1981,Northampton Town,1-0,Torquay United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,452,1981-12-05,5/12/1981,Sheffield United,2-0,Aldershot,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,453,1981-05-03,3/5/1981,Rochdale,0-1,Northampton Town,,"Spotland, Rochdale",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,453,1982-01-02,2/1/1982,Sheffield United,2-2,Halifax Town,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,454,1981-05-05,5/5/1981,York City,1-2,Northampton Town,,"Bootham Crescent, York",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,454,1982-01-16,16/1/1982,Rochdale,0-1,Sheffield United,,"Spotland, Rochdale",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,455,1981-08-29,29/8/1981,Northampton Town,1-1,Scunthorpe United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,455,1982-01-26,26/1/1982,Sheffield United,0-0,Darlington,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,456,1982-01-30,30/1/1982,Sheffield United,0-0,Hull City,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,457,1982-02-06,6/2/1982,Colchester United,5-2,Sheffield United,,"Layer Road, Colchester",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,458,1982-02-09,9/2/1982,Aldershot,1-1,Colchester United,,"Recreation Ground, Aldershot",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,459,1982-02-14,14/2/1982,Northampton Town,1-2,Colchester United,,"County Ground, Northampton",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,460,1982-02-19,19/2/1982,Colchester United,1-2,Bradford City,,"Layer Road, Colchester",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,461,1982-02-24,24/2/1982,Bradford City,1-1,Bury,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,462,1982-02-28,28/2/1982,Aldershot,0-2,Bradford City,,"Recreation Ground, Aldershot",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,463,1982-03-03,3/3/1982,Blackpool,1-0,Bradford City,,"Bloomfield Road, Blackpool",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,464,1982-03-06,6/3/1982,Blackpool,0-2,Aldershot,,"Bloomfield Road, Blackpool",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,465,1982-03-09,9/3/1982,AFC Bournemouth,2-2,Aldershot,,"Dean Court, Bournemouth",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,466,1982-03-12,12/3/1982,Aldershot,0-3,Hull City,,"Recreation Ground, Aldershot",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,467,1982-03-16,16/3/1982,York City,1-3,Hull City,,"Bootham Crescent, Hull",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,468,1982-03-20,20/3/1982,Hull City,3-1,Port Vale,,"Boothferry Park, Hull",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,469,1982-03-23,23/3/1982,Darlington,2-1,Hull City,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,470,1982-03-26,26/3/1982,Stockport County,1-0,Darlington,,"Edgeley Park, Stockport",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,471,1982-03-30,30/3/1982,Scunthorpe United,0-0,Stockport County,,"Old Show Ground, Scunthorpe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,472,1982-04-02,2/4/1982,Halifax Town,4-1,Stockport County,,"The Shay, Halifax",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,472,1982-04-10,10/4/1982,Bradford City,5-2,Halifax Town,,"Valley Parade, Bradford",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,473,1982-04-12,12/4/1982,Bury,1-1,Bradford City,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,474,1982-04-17,17/4/1982,Peterborough United,2-0,Bradford City,,"London Road, Peterborough",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,475,1982-04-21,21/4/1982,Peterborough United,0-4,Sheffield United,,"London Road, Peterborough",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,476,1982-04-24,24/4/1982,Sheffield United,0-0,AFC Bournemouth,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,477,1982-04-27,27/4/1982,Bury,1-1,Sheffield United,,"Gigg Lane, Bury",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,478,1982-05-01,1/5/1982,Crewe Alexandra,2-3,Sheffield United,,"Gresty Road, Crewe",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,479,1982-05-04,4/5/1982,Sheffield United,3-1,Rochdale,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,480,1982-05-08,8/5/1982,Sheffield United,4-0,Peterborough United,,"Bramall Lane, Sheffield",,4th_tier_english_ufcc_1980_-_1990.html
+english_tier4,481,1982-05-15,15/5/1982,Darlington,0-2,Sheffield United,,"Feethams, Darlington",,4th_tier_english_ufcc_1980_-_1990.html
