@@ -13,7 +13,7 @@ tatsächlich etwas geändert hat. Die Git-Historie ist damit gleichzeitig ein
 | Ordner | Inhalt |
 | --- | --- |
 | `data/results/<version>.csv` | Alle Titelspiele einer Version: Spiel-Nr., Datum (ISO und Original), Heim, Ergebnis, Gast, Wettbewerb, Ort, Quellseite |
-| `data/standings/<seite>.csv` | Punktetabellen (Platz, Verein, Punkte) |
+| `data/standings/<seite>.csv` | Punktetabellen (Tabelle, Platz, Verein, Punkte); `table` unterscheidet mehrere Tabellen einer Seite |
 | `raw/<seite>.html` | Unveränderte Originalseiten, falls der Parser mal danebenliegt |
 | `meta/summary.json` | Aktuelle Titelträger, letztes Spiel je Version, Anzahl Spiele |
 | `meta/pages.json` | Alle gesicherten Seiten mit Zeitpunkt der letzten Änderung |
@@ -45,3 +45,9 @@ python scraper/ufcc_scraper.py
 ```
 
 Alle Daten stammen von Steve (stevesfootballstats.uk); dieses Repo ist nur eine private Sicherungskopie.
+
+## Hinweise zu den Daten
+
+- Kampflose Spiele (`w/o`), unbestätigte oder offene Ergebnisse (`tbc`) sind enthalten; `date` ist dann ggf. leer, `date_raw` zeigt den Originaltext.
+- Lücken in der Spielnummerierung (z. B. englische Version 1238–1282, Tier 5 440–739) gibt es so auch auf der Website selbst.
+- Neu auswerten ohne erneuten Abruf: `python scraper/ufcc_scraper.py --offline`

@@ -89,7 +89,7 @@
   },
   "english_ufcc_full_results_1980_-_1990.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 517,
+    "results": 518,
     "standings": 0,
     "text_sha256": "e0d3e430959ecdbcf13843f41295259a3f57273fbfcc521d81db7b47535ed9a7",
     "url": "https://www.stevesfootballstats.uk/english_ufcc_full_results_1980_-_1990.html",
@@ -113,7 +113,7 @@
   },
   "english_ufcc_full_results_2010_-_2020.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 43,
+    "results": 462,
     "standings": 0,
     "text_sha256": "557456d5d3f30c2a0c7305e38875f50852b968c6dc3a70c4cd610f16d4da9f00",
     "url": "https://www.stevesfootballstats.uk/english_ufcc_full_results_2010_-_2020.html",
@@ -121,7 +121,7 @@
   },
   "english_ufcc_full_results_2020_-_2030.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 102,
+    "results": 294,
     "standings": 0,
     "text_sha256": "020085a17fb58f28eef6f7c7d784057a94be5cfbfa767498ee61e2b9fcf9d2d3",
     "url": "https://www.stevesfootballstats.uk/english_ufcc_full_results_2020_-_2030.html",
@@ -185,7 +185,7 @@
   },
   "eufcc_1st_tier_1950_-_1960.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 421,
+    "results": 422,
     "standings": 0,
     "text_sha256": "4d3f3c0b69a77ffcb4b71e1dfa013febf6e7e95f20b9aa38806b96b925d3a5a0",
     "url": "https://www.stevesfootballstats.uk/eufcc_1st_tier_1950_-_1960.html",
@@ -217,7 +217,7 @@
   },
   "eufcc_1st_tier_1990_-_2000.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 318,
+    "results": 319,
     "standings": 0,
     "text_sha256": "cbcd2ba6419b155e6a0140262d5322cd58ff5f187f98ab7f51cbcdd9e07f527d",
     "url": "https://www.stevesfootballstats.uk/eufcc_1st_tier_1990_-_2000.html",
@@ -225,7 +225,7 @@
   },
   "eufcc_2nd_tier_1892_-_1900.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 21,
+    "results": 25,
     "standings": 0,
     "text_sha256": "1f033d387bb1b6c944114484b88c87dc2a1b6128953a267e7166a31582c96d9a",
     "url": "https://www.stevesfootballstats.uk/eufcc_2nd_tier_1892_-_1900.html",
@@ -393,7 +393,7 @@
   },
   "eufcc_result_list_1871_-_1890.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 154,
+    "results": 163,
     "standings": 0,
     "text_sha256": "600715fd5c2fdf08409dfe478718afbbb53cf5c513887a6b56ac50bb4b9a299c",
     "url": "https://www.stevesfootballstats.uk/eufcc_result_list_1871_-_1890.html",
@@ -425,7 +425,7 @@
   },
   "sufcc_full_result_list_1873_-_1890.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 184,
+    "results": 190,
     "standings": 0,
     "text_sha256": "3b6a328de06d418eb4aa513cf4f0414d63f45e87c77c37174b878fd8ffba2459",
     "url": "https://www.stevesfootballstats.uk/sufcc_full_result_list_1873_-_1890.html",
@@ -433,7 +433,7 @@
   },
   "sufcc_full_result_list_1890_-_1900.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 316,
+    "results": 318,
     "standings": 0,
     "text_sha256": "c1028b42d11dbf802a831e4b6c6f806b66c9e1e586f9982a4fb628dad7158ae5",
     "url": "https://www.stevesfootballstats.uk/sufcc_full_result_list_1890_-_1900.html",
@@ -449,7 +449,7 @@
   },
   "sufcc_full_results_1910_-_1920.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 442,
+    "results": 443,
     "standings": 0,
     "text_sha256": "25649ce390391bc0bc86a507382d5ac76350940cbdd876e00be64c8c6674f477",
     "url": "https://www.stevesfootballstats.uk/sufcc_full_results_1910_-_1920.html",
@@ -561,7 +561,7 @@
   },
   "ufcc_full_result_2010_-_2020.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 375,
+    "results": 380,
     "standings": 0,
     "text_sha256": "176cefe65f5b0c7c3815d959f1868f2aec0cf19c0193d955ad670b70803de8ea",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_result_2010_-_2020.html",
@@ -577,7 +577,7 @@
   },
   "ufcc_full_results.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 154,
+    "results": 164,
     "standings": 0,
     "text_sha256": "84ce0f26d33e8a80a8b69b51645c58e1aeac0a96f9d2c0d13ebc6b55398b44c0",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results.html",
@@ -617,7 +617,7 @@
   },
   "ufcc_full_results_1940_-_1950.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 192,
+    "results": 193,
     "standings": 0,
     "text_sha256": "410be52ec8624b04a3f83a49c6c342facce8faf28d448e26677664e6cadae745",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results_1940_-_1950.html",
@@ -633,7 +633,7 @@
   },
   "ufcc_full_results_1960_-_1970.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 341,
+    "results": 360,
     "standings": 0,
     "text_sha256": "191f9a2d2195b6cc2fc2c357e6cbee6d8f3b936f780a460ee6be84cdcd47a116",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results_1960_-_1970.html",
@@ -641,7 +641,7 @@
   },
   "ufcc_full_results_1970_-_1980.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 372,
+    "results": 375,
     "standings": 0,
     "text_sha256": "e23992a28f398dda750e1e491b2bf19457159e78aa8864ecb3034f151f1779db",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results_1970_-_1980.html",
@@ -665,7 +665,7 @@
   },
   "ufcc_full_results_2000_-_2010.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 405,
+    "results": 409,
     "standings": 0,
     "text_sha256": "350c2dbbe4d8ab163519ccf918958f37fcec8ba4d162fc1b944d7a72dbdaca9a",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results_2000_-_2010.html",
@@ -673,7 +673,7 @@
   },
   "ufcc_full_results_2020_-_2030.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
-    "results": 288,
+    "results": 320,
     "standings": 0,
     "text_sha256": "6b0f87b87780d17cb7892e5f7677755c76f2a4aa5bbcb7d620235f3b16a510f2",
     "url": "https://www.stevesfootballstats.uk/ufcc_full_results_2020_-_2030.html",
@@ -682,7 +682,7 @@
   "unofficial_football_club_championship_ufcc.html": {
     "last_changed": "2026-12-17T09:28:08+00:00",
     "results": 0,
-    "standings": 19,
+    "standings": 20,
     "text_sha256": "49330467a9b31d7a84b61060db16b693bbc94d2cf245421962fadfd2bd74ca73",
     "url": "https://www.stevesfootballstats.uk/unofficial_football_club_championship_ufcc.html",
     "version": "world_club"

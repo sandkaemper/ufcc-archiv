@@ -54,9 +54,14 @@ RESULT_FIELDS = [
     "version", "match_no", "date", "date_raw", "home", "score", "away",
     "competition", "venue", "extra", "source_page",
 ]
-STANDING_FIELDS = ["position", "club", "points"]
+STANDING_FIELDS = ["table", "position", "club", "points"]
 
-SCORE_RE = re.compile(r"^\d+\s*[-–]\s*\d+")
+# Ergebnis oder Sonderfälle wie kampflos (w/o), Spielabbruch, Wertung
+SCORE_LIKE_RE = re.compile(
+    r"^(\d+\s*[-–a:]\s*\d+|w/?o\b|walk ?over|scr\b|void\b|abd\b|abandoned|awarded"
+    r"|tbc\b|score unverified|score unknown|postponed|p-p\b)", re.IGNORECASE
+)
+DATE_LIKE_RE = re.compile(r"\b(18|19|20)\d{2}\b|not played|tbc|unknown", re.IGNORECASE)
 DATE_RE = re.compile(r"^(\d{1,2})\s*[/.]\s*(\d{1,2})\s*[/.]\s*(\d{4})$")
 INT_RE = re.compile(r"^\d+$")
 SHRINK_TOLERANCE = 0.9  # weniger als 90 % der bisherigen Spiele => Alarm
@@ -150,7 +155,19 @@ def direct_cells(tr) -> list[str] | None:
     cells = tr.find_all(["td", "th"], recursive=False)
     if any(c.find("table") for c in cells):
         return None
-    return [norm(c.get_text(" ")) for c in cells]
+    return [cell_text(c) for c in cells]
+
+
+def cell_text(cell) -> str:
+    """Zelltext ohne künstliche Leerzeichen zwischen Inline-Elementen
+    (z. B. '<a>514</a>1' => '5141'), aber mit Leerzeichen für Zeilenumbrüche."""
+    parts = []
+    for node in cell.descendants:
+        if isinstance(node, str):
+            parts.append(node)
+        elif node.name in ("br", "p", "div", "li"):
+            parts.append(" ")
+    return norm("".join(parts))
 
 
 def table_has_competition(table) -> bool:
@@ -167,6 +184,12 @@ def table_has_competition(table) -> bool:
 def parse_date(raw: str) -> str:
     m = DATE_RE.match(raw)
     if not m:
+        cleaned = re.sub(r"(\d)(st|nd|rd|th)\b", r"\1", raw)
+        for fmt in ("%d %B %Y", "%d %b %Y", "%d-%m-%Y"):
+            try:
+                return datetime.strptime(cleaned, fmt).date().isoformat()
+            except ValueError:
+                pass
         return ""
     d, mth, y = (int(x) for x in m.groups())
     try:
@@ -184,12 +207,16 @@ def parse_results(soup: BeautifulSoup, page: str, version: str) -> list[dict]:
             if not cells:
                 continue
             filled = [c for c in cells if c]
-            if len(filled) < 5 or not INT_RE.match(filled[0]):
+            if len(filled) < 4 or not INT_RE.match(filled[0]):
                 continue
-            if not DATE_RE.match(filled[1]):
+            score_idx = next((i for i, c in enumerate(filled[2:], 2) if SCORE_LIKE_RE.match(c)), None)
+            if score_idx is None or score_idx + 1 >= len(filled):
                 continue
-            score_idx = next((i for i, c in enumerate(filled[2:], 2) if SCORE_RE.match(c)), None)
-            if score_idx is None or score_idx < 3 or score_idx + 1 >= len(filled):
+            if DATE_LIKE_RE.search(filled[1]):
+                date_raw, home_cells = filled[1], filled[2:score_idx]
+            else:  # Datum fehlt (z. B. bei kampflosen Spielen)
+                date_raw, home_cells = "", filled[1:score_idx]
+            if not home_cells:
                 continue
             if has_comp is None:
                 has_comp = table_has_competition(table)
@@ -205,9 +232,9 @@ def parse_results(soup: BeautifulSoup, page: str, version: str) -> list[dict]:
             rows.append({
                 "version": version,
                 "match_no": int(filled[0]),
-                "date": parse_date(filled[1]),
-                "date_raw": filled[1],
-                "home": " ".join(filled[2:score_idx]),
+                "date": parse_date(date_raw),
+                "date_raw": date_raw,
+                "home": " ".join(home_cells),
                 "score": filled[score_idx],
                 "away": filled[score_idx + 1],
                 "competition": competition,
@@ -226,12 +253,19 @@ def parse_results(soup: BeautifulSoup, page: str, version: str) -> list[dict]:
 
 
 def parse_standings(soup: BeautifulSoup) -> list[dict]:
-    """Punktetabellen: Zeilen mit (Platz, Verein, Punkte)-Gruppen, oft zwei pro Zeile."""
+    """Punktetabellen: Zeilen mit (Platz, Verein, Punkte)-Gruppen, oft zwei pro Zeile.
+    Mehrere Tabellen auf einer Seite (z. B. UFCC und EUFCC auf der Startseite)
+    werden über die Spalte 'table' unterschieden."""
     out = []
+    table_no = 0
     for table in soup.find_all("table"):
+        if table.find("table"):
+            continue  # nur innerste Tabellen
         header_text = norm(table.get_text(" ")).lower()
         if "points" not in header_text or "position" not in header_text:
             continue
+        table_no += 1
+        seen = set()
         for tr in table.find_all("tr"):
             cells = direct_cells(tr)
             if not cells:
@@ -241,17 +275,13 @@ def parse_standings(soup: BeautifulSoup) -> list[dict]:
             while i + 2 < len(filled):
                 pos, club, pts = filled[i], filled[i + 1], filled[i + 2]
                 if INT_RE.match(pos) and not INT_RE.match(club) and INT_RE.match(pts):
-                    out.append({"position": int(pos), "club": club, "points": int(pts)})
+                    if (int(pos), club) not in seen:
+                        seen.add((int(pos), club))
+                        out.append({"table": table_no, "position": int(pos), "club": club, "points": int(pts)})
                     i += 3
                 else:
                     i += 1
-    unique, seen = [], set()
-    for r in out:
-        key = (r["position"], r["club"])
-        if key not in seen:
-            seen.add(key)
-            unique.append(r)
-    return sorted(unique, key=lambda r: (r["position"], r["club"]))
+    return sorted(out, key=lambda r: (r["table"], r["position"], r["club"]))
 
 
 def current_champions(soup: BeautifulSoup) -> list[dict]:
@@ -266,6 +296,8 @@ def current_champions(soup: BeautifulSoup) -> list[dict]:
         if line.lower().startswith("current champion"):
             after = line.split(":", 1)[1].strip() if ":" in line else ""
             name = after or (lines[i + 1] if i + 1 < len(lines) else "")
+            if name.lower() in {"position", "club", "top 10"}:
+                name = ""  # Titelträger nur als Bild/Logo angegeben
             out.append({"section": section, "champion": name})
     return out
 
@@ -304,9 +336,13 @@ def load_json(path: Path, default):
 
 
 def main() -> int:
-    session = requests.Session()
-    session.headers["User-Agent"] = USER_AGENT
-    pages = crawl(session)
+    if "--offline" in sys.argv:
+        # Nur neu auswerten, ohne Abruf: nutzt die gesicherten Seiten in raw/
+        pages = {p.name: p.read_text(encoding="utf-8") for p in sorted(RAW_DIR.glob("*.html"))}
+    else:
+        session = requests.Session()
+        session.headers["User-Agent"] = USER_AGENT
+        pages = crawl(session)
     if START.rsplit("/", 1)[1] not in pages:
         print("Startseite nicht erreichbar, breche ab.", file=sys.stderr)
         return 1

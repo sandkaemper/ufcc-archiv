@@ -8,7 +8,7 @@
     },
     {
       "section": "Full English competition version (#EUFCC)",
-      "champion": "Position"
+      "champion": ""
     },
     {
       "section": "Full Scottish competition version (#SUC)",
@@ -25,19 +25,19 @@
   ],
   "versions": {
     "english": {
-      "matches": 5373,
+      "matches": 5994,
       "last_match_no": 6039,
       "last_match_date": "2026-12-13",
       "last_match": "Arsenal 4-1 AFC Bournemouth"
     },
     "english_tier1": {
-      "matches": 3841,
+      "matches": 3843,
       "last_match_no": 3835,
       "last_match_date": "2000-05-14",
       "last_match": "Sheffield Wednesday 4-0 Leicester City"
     },
     "english_tier2": {
-      "matches": 1484,
+      "matches": 1488,
       "last_match_no": 1477,
       "last_match_date": "2026-12-12",
       "last_match": "Stoke City 1-0 West Bromwich Albion"
@@ -61,7 +61,7 @@
       "last_match": "Newport County AFC 2-0 Wrexham"
     },
     "scottish": {
-      "matches": 6064,
+      "matches": 6073,
       "last_match_no": 6031,
       "last_match_date": "2026-12-15",
       "last_match": "Cove Rangers 1-2 East Kilbride"
@@ -73,7 +73,7 @@
       "last_match": "Brentford 4-1 Wolverhampton Wanderers"
     },
     "world_club": {
-      "matches": 5385,
+      "matches": 5459,
       "last_match_no": 5460,
       "last_match_date": "2026-12-16",
       "last_match": "Paris Saint-Germain FC 2-0 Mamelodi Sundowns FC"
@@ -85,5 +85,5 @@
       "last_match": "Spain 1-0 (aet) Argentina"
     }
   },
-  "data_changed_at": "2026-12-17T09:28:08+00:00"
+  "data_changed_at": "2026-12-17T09:36:03+00:00"
 }

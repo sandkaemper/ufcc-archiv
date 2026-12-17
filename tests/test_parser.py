@@ -48,7 +48,7 @@ def test_results_without_competition():
 
 def test_standings():
     rows = u.parse_standings(BeautifulSoup(STANDINGS_HTML, "lxml"))
-    assert [(r["position"], r["club"], r["points"]) for r in rows] == [
+    assert [(r["position"], r["club"], r["points"]) for r in rows if r["table"] == 1] == [
         (1, "Aston Villa", 107), (2, "Blackburn Rovers", 97), (6, "Preston North End", 78), (7, "Sunderland", 74)]
 
 
@@ -62,3 +62,21 @@ def test_classify():
     assert u.classify("ufcc_full_results_2020_-_2030.html") == "world_club"
     assert u.classify("world_cup_ufc_results.html") == "world_cup"
     assert u.classify("eufcc_and_ufcc_1915_to_1920.html") == "wartime"
+
+
+SPECIAL_HTML = """
+<table>
+  <tr><td>Match no.</td><td>Date</td><td></td><td>Home</td><td>Score</td><td>Away</td><td></td><td>Competition</td><td>Venue</td></tr>
+  <tr><td><a href="#">514</a>1</td><td>18/9/2020</td><td><img></td><td>FC Bayern Munich</td><td>8-0</td><td>FC Schalke 04</td><td></td><td>German Bundesliga</td><td>Allianz Arena, Munich</td></tr>
+  <tr><td>5</td><td>Not played</td><td></td><td>Wanderers</td><td>w/o</td><td>Queen's Park, Glasgow</td><td></td><td>FA Cup semi-final replay</td><td></td></tr>
+  <tr><td>8</td><td></td><td></td><td>Queen's Park</td><td>w/o</td><td>Rovers</td><td></td><td>Scottish FA Cup</td><td></td></tr>
+</table>
+"""
+
+
+def test_special_rows():
+    rows = u.parse_results(BeautifulSoup(SPECIAL_HTML, "lxml"), "s.html", "world_club")
+    by_no = {r["match_no"]: r for r in rows}
+    assert set(by_no) == {5141, 5, 8}
+    assert by_no[5]["score"] == "w/o" and by_no[5]["date"] == "" and by_no[5]["home"] == "Wanderers"
+    assert by_no[8]["home"] == "Queen's Park" and by_no[8]["away"] == "Rovers"

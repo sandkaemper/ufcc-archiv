@@ -3,23 +3,29 @@ world_club,1,1871-11-11,11/11/1871,Upton Park,0-3,Clapham Rovers,FA Cup 1st roun
 world_club,2,1871-12-16,16/12/1871,Clapham Rovers,0-1,Wanderers,FA Cup 2nd round,"Clapham, London",,ufcc_full_results.html
 world_club,3,1872-01-18,18/1/1872,Wanderers,0-0,Crystal Palace,FA Cup 3rd round,London,,ufcc_full_results.html
 world_club,4,1872-03-05,5/3/1872,Wanderers,0-0,"Queen's Park, Glasgow",FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
+world_club,5,,Not played,Wanderers,w/o,"Queen's Park, Glasgow",FA Cup semi-final replay,,,ufcc_full_results.html
 world_club,6,1872-03-16,16/3/1872,Wanderers,1-0,Royal Engineers,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,7,1873-03-29,29/3/1873,Wanderers,2-0,Oxford University,FA Cup final,"Lillie Bridge, London",,ufcc_full_results.html
+world_club,8,,Not played,Wanderers,w/o,Southall,FA Cup 1st round,,,ufcc_full_results.html
+world_club,9,,Not played,Wanderers,w/o,Trojans,FA Cup 2nd round,,,ufcc_full_results.html
 world_club,10,1873-12-06,6/12/1873,Wanderers,1-1,Oxford University,FA Cup 3rd round,London,,ufcc_full_results.html
 world_club,11,1874-01-31,31/1/1874,Oxford University,1-0,Wanderers,FA Cup 3rd round replay,Oxford,,ufcc_full_results.html
 world_club,12,1874-02-28,28/2/1874,Oxford University,1-0,Clapham Rovers,FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,13,1874-03-14,14/3/1874,Oxford University,2-0,Royal Engineers,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,14,1874-10-31,31/10/1874,Oxford University,6-0,Brondesbury,FA Cup 1st round,Oxford,,ufcc_full_results.html
+world_club,15,,Not played,Oxford University,w/o,Windsor Home Park,FA Cup 2nd round,,,ufcc_full_results.html
 world_club,16,1875-01-30,30/1/1875,Wanderers,1-2,Oxford University,FA Cup 3rd round,London,,ufcc_full_results.html
 world_club,17,1875-02-27,27/2/1875,Oxford University,1-1,Royal Engineers,FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,18,1875-03-05,5/3/1875,Royal Engineers,1-0,Oxford University,FA Cup semi-final replay,"Kennington Oval, London",,ufcc_full_results.html
 world_club,19,1875-03-13,13/3/1875,Royal Engineers,1-1,Old Etonians,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,20,1875-03-16,16/3/1875,Royal Engineers,2-0,Old Etonians,FA Cup final replay,"Kennington Oval, London",,ufcc_full_results.html
 world_club,21,1875-11-10,10/11/1875,Royal Engineers,15-0,High Wycombe,FA Cup 1st round,"Chatham Lines, Chatham",,ufcc_full_results.html
+world_club,22,,Not played,Royal Engineers,w/o,Panthers,FA Cup 2nd round,,,ufcc_full_results.html
 world_club,23,1876-01-29,29/1/1876,Royal Engineers,1-3,Swifts,FA Cup 3rd round,"Chatham Lines, Chatham",,ufcc_full_results.html
 world_club,24,1876-02-26,26/2/1876,Wanderers,2-1,Swifts,FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,25,1876-03-11,11/3/1876,Wanderers,1-1,Old Etonians,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,26,1876-03-18,18/3/1876,Wanderers,3-0,Old Etonians,FA Cup final replay,"Kennington Oval, London",,ufcc_full_results.html
+world_club,27,,Not played,Wanderers,w/o,Saffron Walden,FA Cup 1st round,,,ufcc_full_results.html
 world_club,28,1876-12-14,14/12/1876,Wanderers,6-0,Southall Park,FA Cup 2nd round,London,,ufcc_full_results.html
 world_club,29,1877-01-20,20/1/1877,Wanderers,3-0,Pilgrims,FA Cup 3rd round,London,,ufcc_full_results.html
 world_club,30,1877-03-20,20/3/1877,Wanderers,1-0,Cambridge University,FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
@@ -38,6 +44,7 @@ world_club,42,1879-03-08,8/3/1879,Old Etonians,2-2 (aet),Darwen,FA Cup 4th round
 world_club,43,1879-03-15,15/3/1879,Old Etonians,6-2,Darwen,FA Cup 4th round 2nd replay,"Kennington Oval, London",,ufcc_full_results.html
 world_club,44,1879-03-22,22/3/1879,Old Etonians,2-1,Nottingham Forest,FA Cup semi-final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,45,1879-03-29,29/3/1879,Old Etonians,1-0,Clapham Rovers,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
+world_club,46,,Not played,Old Etonians,w/o,Barnes,FA Cup 1st round,,,ufcc_full_results.html
 world_club,47,1880-01-24,24/1/1880,Old Etonians,3-1,Wanderers,FA Cup 3rd round,"Dutchman's Playing Fields, Eton",,ufcc_full_results.html
 world_club,48,1880-02-07,7/2/1880,Old Etonians,5-1,West End,FA Cup 4th round,"Dutchman's Playing Fields, Eton",,ufcc_full_results.html
 world_club,49,1880-02-21,21/2/1880,Clapham Rovers,1-0,Old Etonians,FA Cup 5th round,London,,ufcc_full_results.html
@@ -69,6 +76,7 @@ world_club,74,1883-12-01,1/12/1883,Darwen,1-2,Blackburn Olympic,FA Cup 2nd round
 world_club,75,1884-01-19,19/1/1884,Blackburn Olympic,6-0,Old Wykehamists,FA Cup 4th round,"Hole-i'th'-Wall, Blackburn",,ufcc_full_results.html
 world_club,76,1884-02-09,9/2/1884,Blackburn Olympic,9-1,Northwich Victoria,FA Cup 5th round,"Hole-i'th'-Wall, Blackburn",,ufcc_full_results.html
 world_club,77,1884-03-01,1/3/1884,"Queen's Park, Glasgow",4-1,Blackburn Olympic,FA Cup semi-final,"Trent Bridge, Nottingham",,ufcc_full_results.html
+world_club,78,,not played,"Queen's Park, Glasgow",w/o,Vale of Leven,Scottish FA Cup final,,,ufcc_full_results.html
 world_club,79,1884-03-29,29/3/1884,Blackburn Rovers,2-1,"Queen's Park, Glasgow",FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,80,1884-10-13,13/10/1884,Blackburn Rovers,11-0,Rossendale,FA Cup 1st round,"Leamington Street, Blackburn",,ufcc_full_results.html
 world_club,81,1884-12-06,6/12/1884,Blackburn Rovers,3-2,Blackburn Olympic,FA Cup 2nd round,"Leamington Street, Blackburn",,ufcc_full_results.html
@@ -85,6 +93,7 @@ world_club,91,1886-02-27,27/2/1886,Brentwood,1-3,Blackburn Rovers,FA Cup 6th rou
 world_club,92,1886-03-13,13/3/1886,Blackburn Rovers,2-1,Swifts,FA Cup semi-final,"Derby Cricket Ground, Derby",,ufcc_full_results.html
 world_club,93,1886-04-03,3/4/1886,Blackburn Rovers,0-0,West Bromwich Albion,FA Cup final,"Kennington Oval, London",,ufcc_full_results.html
 world_club,94,1886-04-10,10/4/1886,Blackburn Rovers,2-0,West Bromwich Albion,FA Cup final replay,"Racecourse Ground, Derby",,ufcc_full_results.html
+world_club,95,,not played,Blackburn Rovers,w/o,Halliwell,FA Cup 1st round,,,ufcc_full_results.html
 world_club,96,1886-11-20,20/11/1886,Renton,2-2 (aet),Blackburn Rovers,FA Cup 2nd round,"Tontine Park, Dumbartonshire",,ufcc_full_results.html
 world_club,97,1886-12-04,4/12/1886,Blackburn Rovers,0-2,Renton,FA Cup 2nd round replay,"Leamington Street, Blackburn",,ufcc_full_results.html
 world_club,98,1886-12-11,11/12/1886,Renton,0-2,Preston North End,FA Cup 3rd round,"Tontine Park, Dumbartonshire",,ufcc_full_results.html
@@ -122,6 +131,7 @@ world_club,129,1889-01-19,19/1/1889,Burnley,1-0,Derby County,Football League,"Tu
 world_club,130,1889-02-02,2/2/1889,Burnley,4-3,Old Westminsters,FA Cup 1st round,"Turf Moor, Burnley",,ufcc_full_results.html
 world_club,131,1889-02-04,4/2/1889,Blackburn Rovers,4-2,Burnley,Football League,"Leamington Street, Blackburn",,ufcc_full_results.html
 world_club,132,1889-02-09,9/2/1889,Blackburn Rovers,5-0,Accrington,FA Cup 1st round replay,"Leamington Street, Blackburn",,ufcc_full_results.html
+world_club,133,,Not played,Blackburn Rovers,w/o,Swifts,FA Cup 2nd round,,,ufcc_full_results.html
 world_club,134,1889-03-02,2/3/1889,Blackburn Rovers,8-1,Aston Villa,FA Cup 3rd round,"Leamington Street, Blackburn",,ufcc_full_results.html
 world_club,135,1889-03-16,16/3/1889,Blackburn Rovers,1-1,Wolverhampton Wanderers,FA Cup semi-final,"Gresty Road, Crewe",,ufcc_full_results.html
 world_club,136,1889-03-23,23/3/1889,Wolverhampton Wanderers,3-1,Blackburn Rovers,FA Cup semi-final replay,"Gresty Road, Crewe",,ufcc_full_results.html
@@ -1167,7 +1177,7 @@ world_club,1176,1920-04-10,10/4/1920,Huddersfield Town,4-1,Barnsley,Division Two
 world_club,1177,1920-04-12,12/4/1920,Huddersfield Town,5-0,Stockport County,Division Two,"Leeds Road, Huddersfield",,ufcc_full_results_1910_-_1920.html
 world_club,1178,1920-04-14,14/4/1920,Huddersfield Town,2-0,Wolverhampton Wanderers,Division Two,"Leeds Road, Huddersfield",,ufcc_full_results_1910_-_1920.html
 world_club,1179,1920-04-17,17/4/1920,Nottingham Forest,1-2,Huddersfield Town,Division Two,"City Ground, Nottingham",,ufcc_full_results_1910_-_1920.html
-world_club,1180,1920-04-24,24/4/1920,Aston Villa,1-0 (aet),Huddersfield Town,FA Cup final,Stamford Bridge London,,ufcc_full_results_1910_-_1920.html
+world_club,1180,1920-04-24,24/4/1920,Aston Villa,1-0(aet),Huddersfield Town,FA Cup final,Stamford Bridge London,,ufcc_full_results_1910_-_1920.html
 world_club,1181,1920-04-26,26/4/1920,Aston Villa,0-1,Manchester City,Division One,"Villa Park, Birmingham",,ufcc_full_results_1910_-_1920.html
 world_club,1182,1920-05-01,1/5/1920,Manchester City,2-2,Aston Villa,Division One,"Hyde Road, Manchester",,ufcc_full_results_1910_-_1920.html
 world_club,1183,1920-08-28,28/8/1920,Liverpool,4-2,Manchester City,Division One,"Anfield, Liverpool",,ufcc_full_results_1920_-_1930.html
@@ -2057,6 +2067,7 @@ world_club,2066,1945-11-24,24/11/1945,Ipswich Town,5-0,Wisbech Town,FA Cup 1st r
 world_club,2067,1945-12-08,8/12/1945,Queen's Park Rangers,4-0,Ipswich Town,FA Cup 2nd round 1st leg,"Loftus Road, London",,ufcc_full_results_1940_-_1950.html
 world_club,2068,1945-12-15,15/12/1945,Ipswich Town,0-2,Queen's Park Rangers,FA Cup 2nd round 2nd leg,"Portman Road, Ipswich",,ufcc_full_results_1940_-_1950.html
 world_club,2069,1946-01-05,5/1/1946,Queen's Park Rangers,0-0,Crystal Palace,FA Cup 3rd round 1st leg,"Loftus Road, London",,ufcc_full_results_1940_-_1950.html
+world_club,2070,1946-01-09,9/1/1946,Crystal Palace,0a0 (aet),Queen's Park Rangers,FA Cup 3rd round 2nd leg,"Selhurst Park, London",,ufcc_full_results_1940_-_1950.html
 world_club,2071,1946-01-16,16/1/1946,Queen's Park Rangers,1-0,Crystal Palace,FA Cup 3rd round replay,"Craven Cottage, London",,ufcc_full_results_1940_-_1950.html
 world_club,2072,1946-01-26,26/1/1946,Southampton,0-1,Queen's Park Rangers,FA Cup 4th round 1st leg,"The Dell, Southampton",,ufcc_full_results_1940_-_1950.html
 world_club,2073,1946-01-30,30/1/1946,Queen's Park Rangers,4-3,Southampton,FA Cup 4th round 2nd leg,"Loftus Road, London",,ufcc_full_results_1940_-_1950.html
@@ -2754,7 +2765,22 @@ world_club,2764,1961-12-02,2/12/1961,FC Kaiserslautern,4-1,TuS Neuendorf,West Ge
 world_club,2765,1961-12-10,10/12/1961,VfR Kaiserslautern,2-4,FC Kaiserslautern,West German Oberliga Sud-West,"Waldstadion on Erbsenberg, Kaiserslautern",,ufcc_full_results_1960_-_1970.html
 world_club,2766,1961-12-17,17/12/1961,FC Kaiserslautern,4-0,SV Saar 05 Saarbrucken,West German Oberliga Sud-West,"Fritz Walter Stadion, Kaiserslautern",,ufcc_full_results_1960_-_1970.html
 world_club,2767,1961-12-26,26/12/1961,VfB Theley,2-1,FC Kaiserslautern,Sudwestdeutscher Pokal 1 runde,"Schaumbergstadion, Tholey-Theley",,ufcc_full_results_1960_-_1970.html
+world_club,2768,,"6, 7/1/1962",FSV Schifferstadt,2-1,VfB Theley,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2769,,"13, 14/1/1962",FSV Schifferstadt,2-2,Hassia Bingen,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2770,,"20, 21/1/1962",FSV Schifferstadt,3-1,VfR Frankenthal,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
 world_club,2771,1962-01-28,28/1/1962,FSV Schifferstadt,5-1,Phonix Ludwigshafen,Sudwestdeutscher Pokal 2 runde,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2772,,"3, 4/2/1962",SV St. Ingbert,3-2,FSV Schifferstadt,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2773,,"17, 18/2/1962",SV St. Ingbert,2-0,FV Speyer,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2774,,"24, 25/2/1962",Germania Metternich,3-0,SV St. Ingbert,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2775,,"10, 11/3/1962",Germania Metternich,4-3,FV Speyer,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2776,,"17, 18/3/1962",Germania Metternich,3-1,SpVgg Weisnau,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2777,,"24, 25/3/1962",Germania Metternich,2-2,FV Engers,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2778,,"7, 8/4/1962",Germania Metternich,2-0,1. FC 03 Sobernheim,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2779,,"14, 15/4/1962",SV Niederlahnstein,3-2,Germania Metternich,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2780,,"21, 22, 23/4/1962",SV St. Ingbert,1-0,SV Niederlahnstein,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2781,,"5, 6/5/1962",VfR Frankenthal,5-1,SV St. Ingbert,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2782,,"12, 13/5/1962",VfR Frankenthal,4-2,VfB Theley,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
+world_club,2783,,"19, 20/5/1962",VfR Frankenthal,3-2,SV Volklingen,2 Oberliga Sudwest,tbc,,ufcc_full_results_1960_-_1970.html
 world_club,2784,1962-08-19,19/8/1962,TuRa Ludwigshafen,3-0,VfR Frankenthal,Oberliga Sudwest,"Stadion an der Bayreuther Strasse, Ludwigshafen",,ufcc_full_results_1960_-_1970.html
 world_club,2785,1962-08-26,26/8/1962,Sportfreunde Saarbrucken,1-1,TuRa Ludwigshafen,Oberliga Sudwest,"Saarwiesen-Stadion, Saarbrucken",,ufcc_full_results_1960_-_1970.html
 world_club,2786,1962-09-02,2/9/1962,TuRa Ludwigshafen,3-6,FC Saarbrucken,Oberliga Sudwest,"Stadion an der Bayreuther Strasse, Ludwigshafen",,ufcc_full_results_1960_-_1970.html
@@ -2768,6 +2794,9 @@ world_club,2793,1962-11-04,4/11/1962,SC Ludwigshafen,0-2,FC Saarbrucken,Oberliga
 world_club,2794,1962-11-11,11/11/1962,FC Saarbrucken,1-1,FK Pirmasens,Oberliga Sudwest,"Ludwigsparkstadion, Saarbrucken",,ufcc_full_results_1960_-_1970.html
 world_club,2795,1962-11-17,17/11/1962,FC Saarbrucken,2-4,VfR Wormatia Worms,Oberliga Sudwest,"Ludwigsparkstadion, Saarbrucken",,ufcc_full_results_1960_-_1970.html
 world_club,2796,1962-11-18,18/11/1962,FVgg Mombach,2-1,VfR Wormatia Worms,Sudwestdeutscher Pokal 1. Hauptrunde,"Bezirkssportanlage Mombach, Mainz-Mombach",,ufcc_full_results_1960_-_1970.html
+world_club,2797,,"1, 2/12/1962",FVgg Mombach,4-1,FSV Oggersheim,1. Amateurliga Suedwest,"Bezirkssportanlage Mombach, Mainz-Mombach",,ufcc_full_results_1960_-_1970.html
+world_club,2798,,"8, 9/12/1962",FVgg Mombach,5-2,VfR Baumholder,1. Amateurliga Suedwest,"Bezirkssportanlage Mombach, Mainz-Mombach",,ufcc_full_results_1960_-_1970.html
+world_club,2799,,"15, 16/12/1962",1. FC Kaiserslautern Amateure,2-1,FVgg Mombach,1. Amateurliga Suedwest,"Fritz-Walter-Stadion, Kaiserslautern",,ufcc_full_results_1960_-_1970.html
 world_club,2800,1963-01-27,27/1/1963,FC Bavaria Woerth 1913,1-1,1. FC Kaiserslautern Amateure,1. Amateurliga Suedwest,"Mozartstrasse, Woerth-am-Rhein",,ufcc_full_results_1960_-_1970.html
 world_club,2801,1963-02-10,10/2/1963,1. FC Kaiserslautern Amateure,6-3,SpVgg 08 Oberstein,1. Amateurliga Suedwest,"Fritz-Walter-Stadion, Kaiserslautern",,ufcc_full_results_1960_-_1970.html
 world_club,2802,1963-02-17,17/2/1963,1. FC 03 Sobernheim,5-0,1. FC Kaiserslautern Amateure,1. Amateurliga Suedwest,"Rosenbergstadion, Bad Sobernheim",,ufcc_full_results_1960_-_1970.html
@@ -3021,6 +3050,7 @@ world_club,3049,1969-10-19,19/10/1969,NK Omladinac Zadar,1-2,NK Troglav 1918 Liv
 world_club,3050,1969-10-26,26/10/1969,NK Troglav 1918 Livno,1-1,NK Metalac Sibenik,Yugoslavian Dalmatinska nogometna zona,"Zgona, Livno",,ufcc_full_results_1960_-_1970.html
 world_club,3051,1969-10-29,29/10/1969,NK Troglav 1918 Livno,3-2,NK Omladinac Zadar,Yugoslavian Jugokup za Dalmaciju 1/4 final,"Zgona, Livno",,ufcc_full_results_1960_-_1970.html
 world_club,3052,1969-11-02,2/11/1969,NK Urania Baska Voda,3-3,NK Troglav 1918 Livno,Yugoslavian Dalmatinska nogometna zona,"Športski centar Ante Jurišić, Ako",,ufcc_full_results_1960_-_1970.html
+world_club,3053,1969-11-05,5/11/1969,NK Troglav 1918 Livno,score unverified,NK Neretva *,Yugoslavian Jugokup za Dalmaciju 1/2 final,"Zgona, Livno",,ufcc_full_results_1960_-_1970.html
 world_club,3054,1969-11-09,9/11/1969,NK Omis,2-2,NK Neretva,Yugoslavian Dalmatinska nogometna zona,"Anđelko Marušić Ferata, Omis",,ufcc_full_results_1960_-_1970.html
 world_club,3055,1969-11-12,12/11/1969,NK Neretva (won 4-2 on pens),0-0,NK Metalac Sibenik,Yugoslavian Jugokup za Dalmaciju final,"Igraliste iza Vage, Metkovic",,ufcc_full_results_1960_-_1970.html
 world_club,3056,1969-11-16,16/11/1969,NK Neretva,1-1,NK Troglav 1918 Livno,Yugoslavian Dalmatinska nogometna zona,"Igraliste iza Vage, Metkovic",,ufcc_full_results_1960_-_1970.html
@@ -3128,8 +3158,10 @@ world_club,3157,1972-09-30,30/9/1972,FC Grenchen,1-3,FC Lausanne Sports,Swiss Na
 world_club,3158,1972-10-08,8/10/1972,FC Lausanne Sports,2-2,Grasshoppers,Swiss Nationalliga A,"Stade Olympique de la Pontaise, Lausanne",,ufcc_full_results_1970_-_1980.html
 world_club,3159,1972-10-14,14/10/1972,FC Basel,2-1,FC Lausanne Sports,Swiss Nationalliga A,"St Jakob Stadion, Basel",,ufcc_full_results_1970_-_1980.html
 world_club,3160,1972-10-28,28/10/1972,FC La Chaux-de-Fonds,2-3,FC Basel,Swiss Nationalliga A,"Stade Charriere, La Chaux-de-Fonds",,ufcc_full_results_1970_-_1980.html
+world_club,3161,,4-5/11/1972,FC Basel,6-0,FC Martigny-Sports,Swiss Cup 1/16 finals,"St Jakob Stadion, Basel",,ufcc_full_results_1970_-_1980.html
 world_club,3162,1972-11-11,11/11/1972,FC Basel,4-1,FC Winterthur,Swiss League Cup final,"Letzigrund, Zurich",,ufcc_full_results_1970_-_1980.html
 world_club,3163,1972-11-19,19/11/1972,FC Basel,2-0,BSC Young Boys,Swiss Nationalliga A,"St Jakob Stadion, Basel",,ufcc_full_results_1970_-_1980.html
+world_club,3164,,25-26/11/1972,BSC Young Boys,0-4,FC Basel,Swiss Cup 1/8 finals,"Stade de Suisse, Bern",,ufcc_full_results_1970_-_1980.html
 world_club,3165,1972-12-03,3/12/1972,FC Sion,2-1,FC Basel,Swiss Nationalliga A,"Stade Tourbillon, Sion",,ufcc_full_results_1970_-_1980.html
 world_club,3166,1972-12-10,10/12/1972,FC Sion,1-2,FC Winterthur,Swiss Nationalliga A,"Stade Tourbillon, Sion",,ufcc_full_results_1970_-_1980.html
 world_club,3167,1972-12-17,17/12/1972,FC Winterthur,2-1,FC Sion,Swiss Nationalliga A,"Schutzenwiese, Winterthur",,ufcc_full_results_1970_-_1980.html
@@ -3201,6 +3233,7 @@ world_club,3232,1974-10-02,2/10/1974,FC Sion,1-0,Malmo FF,European Cup-Winners-C
 world_club,3233,1974-10-05,5/10/1974,Neuchatel Xamax,0-1,FC Sion,Swiss Nationalliga A,"Stade de la Maladiere, Neuchatel",,ufcc_full_results_1970_-_1980.html
 world_club,3234,1974-10-12,12/10/1974,FC Sion,0-0,FC Lausanne-Sports,Swiss Nationalliga A,"Stade Tourbillon, Sion",,ufcc_full_results_1970_-_1980.html
 world_club,3235,1974-10-16,16/10/1974,FC Sion,1-2,FC Grenchen,Swiss Cup 1/8 finals,"Stade Tourbillon, Sion",,ufcc_full_results_1970_-_1980.html
+world_club,3236,,27-28/10/1974,FC Grenchen,2-5,Etoile Carouge FC,Swiss Nationalliga B,"Stadion Bruhl, Grenchen",,ufcc_full_results_1970_-_1980.html
 world_club,3237,1974-10-30,30/10/1974,Etoile Carouge FC,1-2,FC Basel,Swiss Cup 1/4 finals 1st leg,"Stadion Bruhl, Grenchen",,ufcc_full_results_1970_-_1980.html
 world_club,3238,1974-11-03,3/11/1974,FC Basel,2-1,Etoile Carouge FC,Swiss Cup 1/4 finals 2nd leg,"St Jakob Stadion, Basel",,ufcc_full_results_1970_-_1980.html
 world_club,3239,1974-11-10,10/11/1974,FC Lugano,2-0,FC Basel,Swiss Nationalliga A,"Cornaredo Stadium, Lugano",,ufcc_full_results_1970_-_1980.html
@@ -4560,7 +4593,9 @@ world_club,4592,2005-09-03,3/9/2005,US Marseille Endoume Catalans,1-2,Jura Sud F
 world_club,4593,2005-09-10,10/9/2005,Jura Sud Foot,3-0,AS Lyon-Duchere,French Championnat de France Amateur Group B,"Stade Municipal de Moirans, Lavans-les-Saint-Claude",,ufcc_full_results_2000_-_2010.html
 world_club,4594,2005-09-17,17/9/2005,SO Cassis Carnoux,1-1,Jura Sud Foot,French Championnat de France Amateur Group B,"Stade Marcel Cerdan, Cassis",,ufcc_full_results_2000_-_2010.html
 world_club,4595,2005-09-23,23/9/2005,Jura Sud Foot,0-0,AS Monaco B,French Championnat de France Amateur Group B,"Stade Municipal de Moirans, Lavans-les-Saint-Claude",,ufcc_full_results_2000_-_2010.html
+world_club,4596,2005-10-02,2/10/2005,Jura Sud Foot (Jura won the tie as they appeared in the 6eme tour),tbc,tbc,French Coupe de France 4eme tour,tbc,,ufcc_full_results_2000_-_2010.html
 world_club,4597,2005-10-08,8/10/2005,FC Sochaux B,2-2,Jura Sud Foot,French Championnat de France Amateur Group B,"Stade Rene Blum, Montbeliard",,ufcc_full_results_2000_-_2010.html
+world_club,4598,2005-10-16,16/10/2005,Jura Sud Foot (Jura won the tie as they appeared in the 6eme tour),tbc,tbc,French Coupe de France 5eme tour,tbc,,ufcc_full_results_2000_-_2010.html
 world_club,4599,2005-10-22,22/10/2005,Jura Sud Foot,1-0,FC Martigues,French Championnat de France Amateur Group B,"Stade Municipal de Moirans, Lavans-les-Saint-Claude",,ufcc_full_results_2000_-_2010.html
 world_club,4600,2005-10-30,30/10/2005,Entente Pays Maichois,0-3,Jura Sud Foot,French Coupe de France 6eme tour,tbc,,ufcc_full_results_2000_-_2010.html
 world_club,4601,2005-11-04,4/11/2005,Olympique Lyonnais B,2-0,Jura Sud Foot,French Championnat de France Amateur Group B,"Stade de Gerland, Lyon",,ufcc_full_results_2000_-_2010.html
@@ -4633,6 +4668,7 @@ world_club,4667,2007-09-29,29/9/2007,US Pont-de-Roide,1-2,ESTAC Troyes B,French 
 world_club,4668,2007-10-12,12/10/2007,ESTAC Troyes B,0-1,SR Colmar,French Championnat de France Amateur Second Division Group B,"Complexe Sportif de l'Aube, Troyes",,ufcc_full_results_2000_-_2010.html
 world_club,4669,2007-10-20,20/10/2007,SR Colmar,1-3,FC St-Louis Neuweg,French Coupe de France 5eme tour,"Sport Reunis de Colmar, Colmar",,ufcc_full_results_2000_-_2010.html
 world_club,4670,2007-10-27,27/10/2007,US Sarre-Union,4-0,FC St-Louis Neuweg,French Division d'Honneur Alsace,"Stade Omnisports, Sarre-Union",,ufcc_full_results_2000_-_2010.html
+world_club,4671,2007-11-04,4/11/2007,US Sarre-Union,tbc,SC Drulingen,French Coupe d'Alsace 5eme tour,"Stade Omnisports, Sarre-Union",,ufcc_full_results_2000_-_2010.html
 world_club,4672,2007-11-10,10/11/2007,FC Illhaeusern,0-4,US Sarre-Union,French Division d'Honneur Alsace,"Stade de L'Ill, Illhaeusern",,ufcc_full_results_2000_-_2010.html
 world_club,4673,2007-11-17,17/11/2007,US Reipertswiller,2-1,US Sarre-Union,French Division d'Honneur Alsace,"Stade de la Foret, Reipertswiller",,ufcc_full_results_2000_-_2010.html
 world_club,4674,2007-11-24,24/11/2007,FC Obermodern,1-1,US Reipertwiller (won 1-3 on pens.),French Coupe de France 7eme tour,"Club-House du Stade, Obermodern",,ufcc_full_results_2000_-_2010.html
@@ -4644,6 +4680,7 @@ world_club,4679,2008-03-01,1/3/2008,AS Sundhoffen,0-1,FCSR Haguenau B,French Div
 world_club,4680,2008-03-08,8/3/2008,FCSR Haguenau B,1-1,SR Colmar B,French Division d'Honneur Alsace,"Parc des Sports, Haguenau",,ufcc_full_results_2000_-_2010.html
 world_club,4681,2008-03-15,15/3/2008,SC Schiltigheim B,0-0,FCSR Haguenau B,French Division d'Honneur Alsace,"Stade de l'Aar, Schiltigheim",,ufcc_full_results_2000_-_2010.html
 world_club,4682,2008-03-29,29/3/2008,FCSR Haguenau B,1-0,FC Mulhouse B,French Division d'Honneur Alsace,"Parc des Sports, Haguenau",,ufcc_full_results_2000_-_2010.html
+world_club,4683,2008-04-02,2/4/2008,FCSR Haguenau B,tbc,US Turcs Bischwiller,French Coupe Credit Mutuel (Sector Haguenau) 1/4 final,"Parc des Sports, Haguenau",,ufcc_full_results_2000_-_2010.html
 world_club,4684,2008-04-06,6/4/2008,FC Herrlisheim,2-3,US Turcs Bischwiller,French Promotion d'Excellence Bas-Rhin Groupe A,tbc,,ufcc_full_results_2000_-_2010.html
 world_club,4685,2008-04-13,13/4/2008,US Turcs Bischwiller,2-0,AS Kilstett,French Promotion d'Excellence Bas-Rhin Groupe A,"Stade de Pins, Bischwiller",,ufcc_full_results_2000_-_2010.html
 world_club,4686,2008-04-20,20/4/2008,FC Obermodern,2-0,US Turcs Bischwiller,French Promotion d'Excellence Bas-Rhin Groupe A,"Siege Social, Obermodern",,ufcc_full_results_2000_-_2010.html
@@ -4843,7 +4880,7 @@ world_club,4879,2013-05-04,4/5/2013,AS Monaco,0-1,SM Caen,French Ligues 2,"Stade
 world_club,4880,2013-05-13,13/5/2013,SM Caen,0-1,FC Nantes,French Ligues 2,"Stade de Venoix - Claude-Mercier, Caen",,ufcc_full_result_2010_-_2020.html
 world_club,4881,2013-05-17,17/5/2013,FC Nantes,1-0,CS Sedan Ardennes,French Ligues 2,"Stade de la Beaujoire-Louis Fonteneau, Nantes",,ufcc_full_result_2010_-_2020.html
 world_club,4882,2013-05-24,24/5/2013,FC Istres,2-2,FC Nantes,French Ligues 2,"Stade Parsemain, Fos-sur-Mer",,ufcc_full_result_2010_-_2020.html
-world_club,4883,2013-08-10,10/8/2013,FC Nantes,2-0,SC Bastia ( match awarded to SC Bastia ),French Ligues 1,"Stade de la Beaujoire-Louis Fonteneau, Nantes",,ufcc_full_result_2010_-_2020.html
+world_club,4883,2013-08-10,10/8/2013,FC Nantes,2-0,SC Bastia (match awarded to SC Bastia),French Ligues 1,"Stade de la Beaujoire-Louis Fonteneau, Nantes",,ufcc_full_result_2010_-_2020.html
 world_club,4884,2013-08-17,17/8/2013,SC Bastia,2-0,Valenciennes FC,French Ligues 1,"Stade Armand-Cesari, Furiani",,ufcc_full_result_2010_-_2020.html
 world_club,4885,2013-08-24,24/8/2013,FC Girondins de Bordeaux,1-0,SC Bastia,French Ligues 1,"Stade du Parc Lescure, Bordeaux",,ufcc_full_result_2010_-_2020.html
 world_club,4886,2013-09-01,1/9/2013,AS Saint-Etienne,2-1,FC Girondins de Bordeaux,French Ligues 1,"Stade Geoffroy-Guichard, Saint-Etienne",,ufcc_full_result_2010_-_2020.html
@@ -5096,13 +5133,37 @@ world_club,5132,2020-02-23,23/2/2020,Stade Rennais FC,2-1,Nimes Olympique,French
 world_club,5133,2020-02-29,29/2/2020,Toulouse FC,0-2,Stade Rennais FC,French Ligues 1,"Stade de Toulouse, Toulouse",,ufcc_full_result_2010_-_2020.html
 world_club,5134,2020-03-05,5/3/2020,AS Saint-Etienne,2-1,Stade Rennais FC,French Coupe de France semi-final,"Stade Geoffrey-Guichard, Saint-Etienne",,ufcc_full_result_2010_-_2020.html
 world_club,5135,2020-03-08,8/3/2020,AS Saint-Etienne,1-1,FC Girondins de Bordeaux,French Ligues 1,"Stade Geoffrey-Guichard, Saint-Etienne",,ufcc_full_result_2010_-_2020.html
+world_club,5136,2020-07-24,24/7/2020,Paris Saint-Germain FC,1-0,AS Saint-Etienne,French Coupe de France final,"Stade de France, Paris",,ufcc_full_result_2010_-_2020.html
+world_club,5137,2020-07-31,31/7/2020,Paris Saint-Germain FC (won 6-5 on pens.),0-0,Olympique Lyonnais,French Coupe de la Ligues final,"Stade de France, Paris",,ufcc_full_result_2010_-_2020.html
+world_club,5138,2020-08-13,13/8/2020,Paris Saint-Germain FC,2-1,Atalanta Bergamasca Calcio,European Champions' League quarter-final,"Estadio de Luz, Lisbon",,ufcc_full_result_2010_-_2020.html
+world_club,5139,2020-08-17,17/8/2020,Paris Saint-Germain FC,3-0,RB Leipzig,European Champions' League semi-final,"Estadio de Luz, Lisbon",,ufcc_full_result_2010_-_2020.html
+world_club,5140,2020-08-23,23/8/2020,FC Bayern Munich,1-0,Paris Saint-Germain FC,European Champions' League final,"Estadio de Luz, Lisbon",,ufcc_full_result_2010_-_2020.html
+world_club,5141,2020-09-18,18/9/2020,FC Bayern Munich,8-0,FC Schalke 04,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5142,2020-09-24,24/9/2020,FC Bayern Munich,2-1,FC Sevilla,UEFA Super Cup,"Puskas Arena, Hungary",,ufcc_full_results_2020_-_2030.html
+world_club,5143,2020-09-27,27/9/2020,TSG 1899 Hoffenheim,4-1,FC Bayern Munich,German Bundesliga,"PreZero Arena, Hofferheim",,ufcc_full_results_2020_-_2030.html
 world_club,5144,2020-10-03,3/10/2020,Eintracht Frankfurt,2-1,TSG 1899 Hoffenheim,German Bundesliga,"Deutsche Bank Park, Frankfurt",,ufcc_full_results_2020_-_2030.html
 world_club,5145,2020-10-18,18/10/2020,1. FC Koln,1-1,Eintracht Frankfurt,German Bundesliga,"RheinEnergieStadion, Cologne",,ufcc_full_results_2020_-_2030.html
+world_club,5146,2020-10-24,24/10/2020,Bayern Munich,5-0,Eintracht Frankfurt,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5147,2020-10-27,27/10/2020,Lokomotiv Moscow,1-2,Bayern Munich,UEFA Champions League Group A Matchday 2,"RZD Arena, Moscow",,ufcc_full_results_2020_-_2030.html
+world_club,5148,2020-10-31,31/10/2020,1. FC Koln,1-2,Bayern Munich,German Bundesliga,"RheinEnergieStadion, Cologne",,ufcc_full_results_2020_-_2030.html
+world_club,5149,2020-11-03,3/11/2020,FC Red Bull Salzburg,2-6,Bayern Munich,UEFA Champions League Group A Matchday 3,"Red Bull Arena, Wals-Siezenheim, Salzburg",,ufcc_full_results_2020_-_2030.html
+world_club,5150,2020-11-07,7/11/2020,Borussia Dortmund,2-3,Bayern Munich,German Bundesliga,"Signal Iduna Park, Dortmund",,ufcc_full_results_2020_-_2030.html
+world_club,5151,2020-11-21,21/11/2020,Bayern Munich,1-1,SV Werder Bremen,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5152,2020-11-25,25/11/2020,Bayern Munich,3-1,FC Red Bull Salzburg,UEFA Champions League Group A Matchday 4,"Allianz Area, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5153,2020-11-28,28/11/2020,VfB Stuttgart,1-3,Bayern Munich,German Bundesliga,"Mercedes-Benz Arena, Stuttgart",,ufcc_full_results_2020_-_2030.html
+world_club,5154,2020-12-01,1/12/2020,Atletico Madrid,1-1,Bayern Munich,UEFA Champions League Group A Matchday 5,"Wanda Metropolitano Stadium, Madrid",,ufcc_full_results_2020_-_2030.html
+world_club,5155,2020-12-05,5/12/2020,Bayern Munich,3-3,RB Leipzig,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5156,2020-12-09,9/12/2020,Bayern Munich,2-0,Lokomotiv Moscow,UEFA Champions League Group A Matchday 6,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5157,2020-12-12,12/12/2020,1. FC Union Berlin,1-1,Bayern Munich,German Bundesliga,"Stadion an der Alten Forsterei, Berlin",,ufcc_full_results_2020_-_2030.html
+world_club,5158,2020-12-16,16/12/2020,Bayern Munich,2-1,VfL Wolfsburg,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5159,2020-12-19,19/12/2020,Bayer Leverkusen,1-2,Bayern Munich,German Bundesliga,"BayArena, Leverkusen",,ufcc_full_results_2020_-_2030.html
 world_club,5160,2021-01-03,3/1/2021,Bayern Munich,5-2,1. FSV Mainz 05,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5161,2021-01-08,8/1/2021,Borussia Moenchengladbach,3-2,Bayern Munich,German Bundesliga,"Borussia-Park, Moenchengladbach",,ufcc_full_results_2020_-_2030.html
+world_club,5162,2021-01-16,16/1/2021,VfB Stuttgart,2-2,Borussia Moenchengladbach,German Bundesliga,"Mercedes-Benz Arena, Stuttgart",,ufcc_full_results_2020_-_2030.html
+world_club,5163,2021-01-19,19/1/2021,Borussia Moenchengladbach,1-0,Werder Bremen,German Bundesliga,"Borussia-Park, Moenchengladbach",,ufcc_full_results_2020_-_2030.html
 world_club,5164,2021-01-22,22/1/2021,Borussia Moenchengladbach,4-2,Borussia Dortmund,German Bundesliga,"Borussia-Park, Moenchengladbach",,ufcc_full_results_2020_-_2030.html
+world_club,5165,2021-01-30,30/1/2021,1. FC Union Berlin,1-1,Borussia Moenchengladbach,German Bundesliga,"Stadion an der Alten Forsterei, Berlin",,ufcc_full_results_2020_-_2030.html
+world_club,5166,2021-02-03,3/2/2021,VfB Stuttgart,1-2,Borussia Moenchengladbach,German DFB Pokal 3rd round,"Mercedes-Benz Arena, Stuttgart",,ufcc_full_results_2020_-_2030.html
 world_club,5167,2021-02-06,6/2/2021,Borussia Moenchengladbach,1-2,1. FC Koln,German Bundesliga,"Borussia-Park, Moenchengladbach",,ufcc_full_results_2020_-_2030.html
 world_club,5168,2021-02-14,14/2/2021,Eintracht Frankfurt,2-0,1. FC Koln,German Bundesliga,"Deutsche Bank Park, Frankfurt",,ufcc_full_results_2020_-_2030.html
 world_club,5169,2021-02-20,20/2/2021,Eintracht Frankfurt,2-1,FC Bayern Munich,German Bundesliga,"Deutsche Bank Park, Frankfurt",,ufcc_full_results_2020_-_2030.html
@@ -5111,8 +5172,13 @@ world_club,5171,2021-03-07,7/3/2021,1. FC Koln,1-1,Werder Bremen,German Bundesli
 world_club,5172,2021-03-10,10/3/2021,DSC Arminia Bielefeld,0-2,Werder Bremen,German Bundesliga,"SchucoArena, Bielefeld",,ufcc_full_results_2020_-_2030.html
 world_club,5173,2021-03-13,13/3/2021,Werder Bremen,1-3,FC Bayern Munich,German Bundesliga,"Westerstadion, Bremen",,ufcc_full_results_2020_-_2030.html
 world_club,5174,2021-03-17,17/3/2021,FC Bayern Munich,2-1,SS Lazion,UEFA Champions League round of 16 2nd leg,"AllianzArena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5175,2021-03-20,20/3/2021,FC Bayern Munich,4-0,VfB Stuttgart,German Bundesliga,"AllianzArena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5176,2021-04-03,3/4/2021,RB Leipzig,0-1,FC Bayern Munich,German Bundesliga,"RedBullArena, Leipzig",,ufcc_full_results_2020_-_2030.html
+world_club,5177,2021-04-07,7/4/2021,FC Bayern Munich,2-3,Paris Saint-Germain FC,UEFA Champions League quarter-final 1st leg,"AllianzArena, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5178,2021-04-10,10/4/2021,RC Strasbourg Alsace,1-4,Paris Saint-Germain FC,French Ligues 1,"Stade de la Meinau, Strasbourg",,ufcc_full_results_2020_-_2030.html
 world_club,5179,2021-04-13,13/4/2021,Paris Saint-Germain FC,0-1,FC Bayern Munich,UEFA Champions League quarter-final 2nd leg,"Parc des Princes, Paris",,ufcc_full_results_2020_-_2030.html
+world_club,5180,2021-04-17,17/4/2021,VfL Wolfsburg,2-3,FC Bayern Munich,German Bundesliga,"Volkswagen Arena, Wolfsburg",,ufcc_full_results_2020_-_2030.html
+world_club,5181,2021-04-20,20/4/2021,FC Bayern Munich,2-0,Bayer 04 Leverkusen,German Bundesliga,"AllianzArea, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5182,2021-04-24,24/4/2021,1. FSV Mainz 05,2-1,FC Bayern Munich,German Bundesliga,"Opel Arena, Mainz",,ufcc_full_results_2020_-_2030.html
 world_club,5183,2021-05-03,3/5/2021,1. FSV Mainz 05,1-1,Hertha BSC,German Bundesliga,"Opel Arena, Mainz",,ufcc_full_results_2020_-_2030.html
 world_club,5184,2021-05-09,9/5/2021,Eintracht Frankfurt,1-1,1. FSV Mainz 05,German Bundesliga,"Deutsche Bank Park, Frankfurt",,ufcc_full_results_2020_-_2030.html
@@ -5120,8 +5186,16 @@ world_club,5185,2021-05-16,16/5/2021,1. FSV Mainz 05,1-3,Borussia Dortmund,Germa
 world_club,5186,2021-05-22,22/5/2021,Borussia Dortmund,3-1,Bayer 04 Leverkusen,German Bundesliga,"Signal Iduna Park, Dortmund",,ufcc_full_results_2020_-_2030.html
 world_club,5187,2021-08-07,7/8/2021,SV Wehen Wiesbaden,0-3,Borussia Dortmund,DFB Pokal 1. runde,"Brita-Arena, Wiesbaden",,ufcc_full_results_2020_-_2030.html
 world_club,5188,2021-08-14,14/8/2021,Borussia Dortmund,5-2,Eintracht Frankfurt,German Bundesliga,"Signal Iduna Park, Dortmund",,ufcc_full_results_2020_-_2030.html
+world_club,5189,2021-08-17,17/8/2021,Borussia Dortmund,1-3,FC Bayern Munich,German DFL Supercup,"Signal Iduna Park, Dortmund",,ufcc_full_results_2020_-_2030.html
 world_club,5190,2021-08-22,22/8/2021,FC Bayern Munich,3-2,1. FC Koln,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5191,2021-08-25,25/8/2021,Bremer SV,0-12,FC Bayern Munich,German DFB Pokal 1 runde,"Weserstadion, Bremen",,ufcc_full_results_2020_-_2030.html
 world_club,5192,2021-08-28,28/8/2021,FC Bayern Munich,5-0,Hertha BSC,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5193,2021-09-11,11/9/2021,RB Leipzig,1-4,FC Bayern Munich,German Bundesliga,"Red Bull Arena, Leipzig",,ufcc_full_results_2020_-_2030.html
+world_club,5194,2021-09-14,14/9/2021,FC Barcelona,0-3,FC Bayern Munich,UEFA Champions League Group E matchday 1,"Camp Nou, Barcelona",,ufcc_full_results_2020_-_2030.html
+world_club,5195,2021-09-18,18/9/2021,FC Bayern Munich,7-0,VFL Bochum,German Bundesliga,"Allianz Area, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5196,2021-09-24,24/9/2021,SpVgg Greuther Furth,1-3,FC Bayern Munich,German Bundesliga,"Sportpark Ronhog Thomas Sommer, Furth",,ufcc_full_results_2020_-_2030.html
+world_club,5197,2021-09-29,29/9/2021,FC Bayern Munich,5-0,FC Dynamo Kiev,UEFA Champions League Group E matchday 2,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
+world_club,5198,2021-10-03,3/10/2021,FC Bayern Munich,1-2,Eintracht Frankfurt,German Bundesliga,"Allianz Arena, Munich",,ufcc_full_results_2020_-_2030.html
 world_club,5199,2021-10-16,16/10/2021,Eintracht Frankfurt,1-2,Hertha BSC,German Bundesliga,"Deutsche Bank Park, Frankfurt",,ufcc_full_results_2020_-_2030.html
 world_club,5200,2021-10-23,23/10/2021,Hertha BSC,1-0,Borussia Moenchengladbach,German Bundesliga,"Olympiastadion, Berlin",,ufcc_full_results_2020_-_2030.html
 world_club,5201,2021-10-26,26/10/2021,SC Preussen 06 Munster,1-3,Hertha BSC,German DFB Pokal 1/16 runde,"Preussenstadion, Munster",,ufcc_full_results_2020_-_2030.html
