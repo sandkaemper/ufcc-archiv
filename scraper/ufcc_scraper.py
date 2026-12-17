@@ -31,6 +31,8 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
+import reigns as reign_calc
+
 BASE = "https://www.stevesfootballstats.uk/"
 START = BASE + "unofficial_football_club_championship_ufcc.html"
 HOST = "stevesfootballstats.uk"
@@ -397,9 +399,16 @@ def main() -> int:
             alerts.append(f"{version}: nur {len(rows)} statt bisher {before} Spiele erkannt, CSV nicht überschrieben")
             continue
         write_csv(path, RESULT_FIELDS, rows)
+        reigns, _ = reign_calc.compute(rows) if rows else ([], {})
+        write_csv(DATA_DIR / "reigns" / f"{version}.csv", reign_calc.REIGN_FIELDS, reigns)
+        write_csv(DATA_DIR / "reigns" / f"{version}_clubs.csv", reign_calc.CLUB_FIELDS, reign_calc.club_summary(reigns))
+        current = reigns[-1] if reigns else {}
         last = rows[-1] if rows else {}
         summary_versions[version] = {
             "matches": len(rows),
+            "reigns": len(reigns),
+            "current_champion": current.get("champion"),
+            "champion_since": current.get("won_on"),
             "last_match_no": last.get("match_no"),
             "last_match_date": last.get("date") or last.get("date_raw"),
             "last_match": f'{last.get("home")} {last.get("score")} {last.get("away")}' if last else None,

@@ -80,3 +80,26 @@ def test_special_rows():
     assert set(by_no) == {5141, 5, 8}
     assert by_no[5]["score"] == "w/o" and by_no[5]["date"] == "" and by_no[5]["home"] == "Wanderers"
     assert by_no[8]["home"] == "Queen's Park" and by_no[8]["away"] == "Rovers"
+
+
+def test_reigns():
+    import reigns as R
+
+    def m(no, home, score, away):
+        return {"match_no": str(no), "date": f"2020-01-{no:02d}", "date_raw": "", "home": home,
+                "score": score, "away": away, "competition": ""}
+
+    rows = [
+        m(1, "Arsenal", "2-0", "Chelsea"),
+        m(2, "Arsenal", "1-1", "Everton"),
+        m(3, "Liverpool", "3-1", "Arsenal"),
+        m(4, "Liverpool FC", "0-2", "West Browmich Albion"),
+        m(5, "West Bromwich Albion", "1-0", "Stoke City"),
+    ]
+    reigns, wins = R.compute(rows)
+    assert [r["champion"] for r in reigns] == ["Arsenal", "Liverpool", "West Browmich Albion"]
+    assert reigns[0]["title_matches"] == 2 and reigns[0]["lost_to"] == "Liverpool"
+    assert reigns[1]["won_from"] == "Arsenal" and reigns[1]["days"] == 1
+    assert reigns[2]["current"] == "ja"
+    assert not R.same_club("Rangers", "Queen's Park Rangers")
+    assert not R.same_club("Manchester United", "Manchester City")

@@ -13,6 +13,8 @@ tatsächlich etwas geändert hat. Die Git-Historie ist damit gleichzeitig ein
 | Ordner | Inhalt |
 | --- | --- |
 | `data/results/<version>.csv` | Alle Titelspiele einer Version: Spiel-Nr., Datum (ISO und Original), Heim, Ergebnis, Gast, Wettbewerb, Ort, Quellseite |
+| `data/reigns/<version>.csv` | Alle Regentschaften: Champion, gewonnen am/von, verloren am/an, Tage, Titelspiele, Verteidigungen |
+| `data/reigns/<version>_clubs.csv` | Je Verein: Anzahl Regentschaften, Tage als Champion gesamt, längste Regentschaft |
 | `data/standings/<seite>.csv` | Punktetabellen (Tabelle, Platz, Verein, Punkte); `table` unterscheidet mehrere Tabellen einer Seite |
 | `raw/<seite>.html` | Unveränderte Originalseiten, falls der Parser mal danebenliegt |
 | `meta/summary.json` | Aktuelle Titelträger, letztes Spiel je Version, Anzahl Spiele |
@@ -47,6 +49,8 @@ python scraper/ufcc_scraper.py
 Alle Daten stammen von Steve (stevesfootballstats.uk); dieses Repo ist nur eine private Sicherungskopie.
 
 ## Hinweise zu den Daten
+
+- Die Regentschaften werden aus den Ergebnislisten berechnet: Champion nach einem Spiel ist der Verein, der auch im nächsten Titelspiel antritt; sonst entscheidet das Ergebnis. Kleine Schreibvarianten („Bayern Munich“/„FC Bayern Munich“, Tippfehler) werden zusammengeführt. `uncertain = ja` markiert Fälle, in denen das nicht eindeutig war. Die Tage der laufenden Regentschaft zählen bis zum letzten Titelspiel.
 
 - Kampflose Spiele (`w/o`), unbestätigte oder offene Ergebnisse (`tbc`) sind enthalten; `date` ist dann ggf. leer, `date_raw` zeigt den Originaltext.
 - Lücken in der Spielnummerierung (z. B. englische Version 1238–1282, Tier 5 440–739) gibt es so auch auf der Website selbst.

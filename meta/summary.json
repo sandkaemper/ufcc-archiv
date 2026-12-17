@@ -26,64 +26,94 @@
   "versions": {
     "english": {
       "matches": 5994,
+      "reigns": 1945,
+      "current_champion": "Arsenal",
+      "champion_since": "2026-11-01",
       "last_match_no": 6039,
       "last_match_date": "2026-12-13",
       "last_match": "Arsenal 4-1 AFC Bournemouth"
     },
     "english_tier1": {
       "matches": 3843,
+      "reigns": 1389,
+      "current_champion": "Sheffield Wednesday",
+      "champion_since": "2000-05-14",
       "last_match_no": 3835,
       "last_match_date": "2000-05-14",
       "last_match": "Sheffield Wednesday 4-0 Leicester City"
     },
     "english_tier2": {
       "matches": 1488,
+      "reigns": 511,
+      "current_champion": "Stoke City",
+      "champion_since": "2026-12-12",
       "last_match_no": 1477,
       "last_match_date": "2026-12-12",
       "last_match": "Stoke City 1-0 West Bromwich Albion"
     },
     "english_tier3": {
       "matches": 1028,
+      "reigns": 382,
+      "current_champion": "Nottingham Forest",
+      "champion_since": "2008-04-01",
       "last_match_no": 1028,
       "last_match_date": "2008-05-03",
       "last_match": "Nottingham Forest 3-2 Yeovil Town"
     },
     "english_tier4": {
       "matches": 502,
+      "reigns": 154,
+      "current_champion": "Sheffield United",
+      "champion_since": "1982-04-21",
       "last_match_no": 481,
       "last_match_date": "1982-05-15",
       "last_match": "Darlington 0-2 Sheffield United"
     },
     "english_tier5": {
       "matches": 481,
+      "reigns": 156,
+      "current_champion": "Newport County AFC",
+      "champion_since": "2013-05-05",
       "last_match_no": 781,
       "last_match_date": "2013-05-05",
       "last_match": "Newport County AFC 2-0 Wrexham"
     },
     "scottish": {
       "matches": 6073,
+      "reigns": 1598,
+      "current_champion": "East Kilbride",
+      "champion_since": "2026-11-28",
       "last_match_no": 6031,
       "last_match_date": "2026-12-15",
       "last_match": "Cove Rangers 1-2 East Kilbride"
     },
     "wartime": {
       "matches": 250,
+      "reigns": 97,
+      "current_champion": "Brentford",
+      "champion_since": "1947-01-11",
       "last_match_no": 2176,
       "last_match_date": "1947-01-18",
       "last_match": "Brentford 4-1 Wolverhampton Wanderers"
     },
     "world_club": {
       "matches": 5459,
+      "reigns": 1835,
+      "current_champion": "Paris Saint-Germain FC",
+      "champion_since": "2026-10-20",
       "last_match_no": 5460,
       "last_match_date": "2026-12-16",
       "last_match": "Paris Saint-Germain FC 2-0 Mamelodi Sundowns FC"
     },
     "world_cup": {
       "matches": 212,
+      "reigns": 61,
+      "current_champion": "Spain",
+      "champion_since": "2026-07-14",
       "last_match_no": 212,
       "last_match_date": "2026-07-19",
       "last_match": "Spain 1-0 (aet) Argentina"
     }
   },
-  "data_changed_at": "2026-12-17T09:36:03+00:00"
+  "data_changed_at": "2026-12-17T09:46:27+00:00"
 }
