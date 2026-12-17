@@ -1,0 +1,72 @@
+name: UFCC-Daten aktualisieren
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # täglich 05:17 UTC (06:17 Uhr MEZ)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ufcc-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Abhängigkeiten installieren
+        run: pip install -r requirements.txt pytest
+
+      - name: Parser-Tests
+        run: python -m pytest -q tests
+
+      - name: Website abrufen und auswerten
+        id: scrape
+        run: python scraper/ufcc_scraper.py
+        continue-on-error: true
+
+      - name: Lebenszeichen (verhindert, dass GitHub den Zeitplan nach 60 Tagen ohne Commit pausiert)
+        run: |
+          last=$(git log -1 --format=%ct)
+          if [ $(( $(date +%s) - last )) -gt $(( 45 * 86400 )) ]; then
+            date -u +%Y-%m-%dT%H:%M:%SZ > meta/last_check.txt
+          fi
+
+      - name: Änderungen committen
+        run: |
+          git config user.name "ufcc-archiv-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A raw data meta
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen."
+          else
+            summary=$(python -c "import json;s=json.load(open('meta/summary.json'));v=s['versions'].get('world_club',{});print(f\"Stand {v.get('last_match_date')}: {v.get('last_match')}\")")
+            git commit -m "Daten-Update $(date -u +%Y-%m-%d)" -m "$summary"
+            git push
+          fi
+
+      - name: Geänderte Seiten bei der Wayback Machine sichern
+        if: always()
+        continue-on-error: true
+        run: |
+          [ -s meta/changed_pages.txt ] || exit 0
+          head -n 10 meta/changed_pages.txt | while read -r page; do
+            curl -s -o /dev/null -w "%{http_code} $page\n" -m 120 "https://web.archive.org/save/https://www.stevesfootballstats.uk/$page" || true
+            sleep 20
+          done
+
+      - name: Bei Auswertungsproblemen fehlschlagen (GitHub schickt dann eine Mail)
+        if: steps.scrape.outcome == 'failure'
+        run: |
+          echo "Der Scraper hat ein Problem gemeldet, siehe Schritt 'Website abrufen und auswerten'."
+          exit 1

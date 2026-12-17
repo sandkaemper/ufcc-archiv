@@ -1,0 +1,47 @@
+# UFCC-Archiv
+
+Private Sicherung der **Unofficial Football Club Championship (UFCC)** von
+[stevesfootballstats.uk](https://www.stevesfootballstats.uk/unofficial_football_club_championship_ufcc.html),
+inklusive der englischen (gesamt und Tier 1 bis 5), schottischen, Kriegs- und WM-Versionen.
+
+Eine GitHub Action ruft die Seiten **täglich** ab und committet nur, wenn sich
+tatsächlich etwas geändert hat. Die Git-Historie ist damit gleichzeitig ein
+Änderungsprotokoll.
+
+## Inhalt
+
+| Ordner | Inhalt |
+| --- | --- |
+| `data/results/<version>.csv` | Alle Titelspiele einer Version: Spiel-Nr., Datum (ISO und Original), Heim, Ergebnis, Gast, Wettbewerb, Ort, Quellseite |
+| `data/standings/<seite>.csv` | Punktetabellen (Platz, Verein, Punkte) |
+| `raw/<seite>.html` | Unveränderte Originalseiten, falls der Parser mal danebenliegt |
+| `meta/summary.json` | Aktuelle Titelträger, letztes Spiel je Version, Anzahl Spiele |
+| `meta/pages.json` | Alle gesicherten Seiten mit Zeitpunkt der letzten Änderung |
+
+Versionen: `world_club`, `english`, `english_tier1` … `english_tier5`, `scottish`, `wartime`, `world_cup`.
+
+## Wie es funktioniert
+
+- `scraper/ufcc_scraper.py` startet auf der UFCC-Hauptseite und folgt allen
+  Links auf UFCC-Unterseiten. Neue Jahrzehnt-Seiten (z. B. „2030 – 2040“) werden
+  so automatisch mitgenommen.
+- Ergebniszeilen werden am Muster *Nummer, Datum, …, Ergebnis, …* erkannt, nicht
+  an festen Spaltenpositionen. Das macht den Parser robust gegen kleine
+  Layout-Änderungen.
+- Erkennt der Parser plötzlich deutlich weniger Spiele als vorher, überschreibt er
+  die CSV nicht, sichert aber das Roh-HTML und lässt den Lauf fehlschlagen. GitHub
+  schickt dann eine Benachrichtigung.
+- Geänderte Seiten werden zusätzlich bei der Wayback Machine (archive.org) gesichert.
+
+## Manuell starten
+
+Reiter **Actions** → „UFCC-Daten aktualisieren“ → **Run workflow**.
+
+Lokal:
+
+```bash
+pip install -r requirements.txt
+python scraper/ufcc_scraper.py
+```
+
+Alle Daten stammen von Steve (stevesfootballstats.uk); dieses Repo ist nur eine private Sicherungskopie.
